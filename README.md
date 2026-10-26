@@ -172,7 +172,7 @@ Let's get started.
 | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
 | 0      | [Must Know](#module-0-must-know)                                                                                                                   | 1       |
 | 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 36      |
-| 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 33      |
+| 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 34      |
 | 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 18      |
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
 | 5      | [Modern LLM Architecture](#module-5-modern-llm-architecture)                                                                                       | 9       |
@@ -951,13 +951,14 @@ By the end of this module, we will be able to explain how a neural network train
 24. [How does Object Detection work?](https://outcomeschool.com/blog/object-detection)
 25. [How does Semantic Segmentation work?](https://outcomeschool.com/blog/semantic-segmentation)
 26. [How does a face recognition system work?](https://outcomeschool.com/blog/face-recognition)
-27. [What is a Recurrent Neural Network (RNN)?](https://outcomeschool.com/blog/recurrent-neural-network)
-28. [How do LSTM and GRU work?](https://outcomeschool.com/blog/lstm-and-gru)
-29. [What is Teacher Forcing in Sequence Models?](https://outcomeschool.com/blog/teacher-forcing)
-30. [How does OCR with Deep Learning work?](https://outcomeschool.com/blog/optical-character-recognition-ocr)
-31. [What is a graph neural network?](https://outcomeschool.com/blog/graph-neural-network-gnn)
-32. [How does PyTorch work?](https://outcomeschool.com/blog/how-does-pytorch-work)
-33. [How Does The Machine Learning Library TensorFlow Work?](https://outcomeschool.com/blog/how-does-the-machine-learning-library-tensorflow-work)
+27. [How does human pose estimation work?](https://outcomeschool.com/blog/human-pose-estimation)
+28. [What is a Recurrent Neural Network (RNN)?](https://outcomeschool.com/blog/recurrent-neural-network)
+29. [How do LSTM and GRU work?](https://outcomeschool.com/blog/lstm-and-gru)
+30. [What is Teacher Forcing in Sequence Models?](https://outcomeschool.com/blog/teacher-forcing)
+31. [How does OCR with Deep Learning work?](https://outcomeschool.com/blog/optical-character-recognition-ocr)
+32. [What is a graph neural network?](https://outcomeschool.com/blog/graph-neural-network-gnn)
+33. [How does PyTorch work?](https://outcomeschool.com/blog/how-does-pytorch-work)
+34. [How Does The Machine Learning Library TensorFlow Work?](https://outcomeschool.com/blog/how-does-the-machine-learning-library-tensorflow-work)
 
 ---
 
@@ -1429,13 +1430,35 @@ We will cover the following:
 
 Let's get started: [How does a face recognition system work?](https://outcomeschool.com/blog/face-recognition)
 
-### 2.27 What is a Recurrent Neural Network (RNN)?
+### 2.27 How does human pose estimation work?
+
+In this blog, we will learn about how Human Pose Estimation works. We will also see what a keypoint is, how a computer finds the keypoints in a picture, how it connects them into a skeleton, the difference between top-down and bottom-up approaches, 2D vs 3D pose estimation, and where it is used and where it struggles.
+
+We will cover the following:
+
+- What is Human Pose Estimation?
+- Why do we need Human Pose Estimation?
+- What is a keypoint?
+- The central idea
+- How the computer sees an image
+- Step 1: Detecting the keypoints
+- Step 2: Connecting the keypoints
+- Heatmaps: how the computer marks each keypoint
+- Top-down vs Bottom-up approaches
+- 2D vs 3D Pose Estimation
+- A simple step-by-step walkthrough
+- Where Human Pose Estimation is used
+- Challenges in Human Pose Estimation
+
+Let's get started: [How does human pose estimation work?](https://outcomeschool.com/blog/human-pose-estimation)
+
+### 2.28 What is a Recurrent Neural Network (RNN)?
 
 In this blog, we will learn about the Recurrent Neural Network.
 
 Let's get started: [What is a Recurrent Neural Network (RNN)?](https://outcomeschool.com/blog/recurrent-neural-network)
 
-### 2.28 How do LSTM and GRU work?
+### 2.29 How do LSTM and GRU work?
 
 In this blog, we will learn about how LSTM and GRU work. We will also see how a simple Recurrent Neural Network reads a sequence and why it forgets things, what gates are, how the three gates of an LSTM work together, how a GRU does the same job with fewer gates, how to use both in code, and when to use which one.
 
@@ -1460,7 +1483,7 @@ We will cover the following:
 
 Let's get started: [How do LSTM and GRU work?](https://outcomeschool.com/blog/lstm-and-gru)
 
-### 2.29 What is Teacher Forcing in Sequence Models?
+### 2.30 What is Teacher Forcing in Sequence Models?
 
 In this blog, we will learn about Teacher Forcing in Sequence Models. We will also see how sequence models generate output, why training them is hard, how teacher forcing works with a step-by-step example, what exposure bias is, and how scheduled sampling reduces it.
 
@@ -1475,7 +1498,7 @@ We will cover the following:
 
 Let's get started: [What is Teacher Forcing in Sequence Models?](https://outcomeschool.com/blog/teacher-forcing)
 
-### 2.30 How does OCR with Deep Learning work?
+### 2.31 How does OCR with Deep Learning work?
 
 In this blog, we will learn about how OCR with Deep Learning works. We will also see why we need it, why the old way failed, how the full pipeline detects and recognizes text one character at a time, how the model is trained, and where OCR is used in the real world.
 
@@ -1494,7 +1517,7 @@ We will cover the following:
 
 Let's get started: [How does OCR with Deep Learning work?](https://outcomeschool.com/blog/optical-character-recognition-ocr)
 
-### 2.31 What is a graph neural network?
+### 2.32 What is a graph neural network?
 
 In this blog, we will learn about Graph Neural Networks. We will also see what a graph is, what nodes and edges are, why we need a Graph Neural Network, how it learns through message passing, and where we use it.
 
@@ -1510,7 +1533,7 @@ We will cover the following:
 
 Let's get started: [What is a graph neural network?](https://outcomeschool.com/blog/graph-neural-network-gnn)
 
-### 2.32 How does PyTorch work?
+### 2.33 How does PyTorch work?
 
 In this blog, we will learn about how PyTorch works. We will also see what a tensor is, how the computation graph and autograd work together to train a model, and why PyTorch uses the GPU to become one of the most popular tools in the real world.
 
@@ -1527,7 +1550,7 @@ We will cover the following:
 
 Let's get started: [How does PyTorch work?](https://outcomeschool.com/blog/how-does-pytorch-work)
 
-### 2.33 How Does The Machine Learning Library TensorFlow Work?
+### 2.34 How Does The Machine Learning Library TensorFlow Work?
 
 In this blog, we will learn how the Machine Learning library TensorFlow works.
 
