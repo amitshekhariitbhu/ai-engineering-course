@@ -171,7 +171,7 @@ Let's get started.
 | Module | Topic                                                                                                                                              | Lessons |
 | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
 | 0      | [Must Know](#module-0-must-know)                                                                                                                   | 1       |
-| 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 38      |
+| 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 39      |
 | 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 34      |
 | 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 18      |
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
@@ -284,6 +284,7 @@ By the end of this module, we will know how a model learns from data, how we mea
 36. [What is Explainable AI?](https://outcomeschool.com/blog/explainable-ai-xai)
 37. [What is a p-value and how is it interpreted?](https://outcomeschool.com/blog/p-value)
 38. [How does SMOTE handle imbalanced datasets?](https://outcomeschool.com/blog/smote-for-imbalanced-datasets)
+39. [How does domain adaptation work?](https://outcomeschool.com/blog/domain-adaptation)
 
 ---
 
@@ -945,6 +946,29 @@ We will cover the following:
 - Important points to remember
 
 Let's get started: [How does SMOTE handle imbalanced datasets?](https://outcomeschool.com/blog/smote-for-imbalanced-datasets)
+
+### 1.39 How does domain adaptation work?
+
+In this blog, we will learn about Domain Adaptation. We will also see why we need it, what the source and target domains are, how we align them through fine-tuning, feature alignment, and adversarial methods, how it is used in LLMs, and where it works well and where it struggles.
+
+We will cover the following:
+
+- What is a Domain?
+- What is Domain Adaptation?
+- Why do we need Domain Adaptation?
+- The two parts: Source and Target
+- The core idea: align the two domains
+- Types of Domain Adaptation (based on labels)
+- How does Domain Adaptation work, step by step
+- Approach 1: Fine-tuning on the target
+- Approach 2: Feature alignment
+- Approach 3: Adversarial Domain Adaptation
+- A simple code example
+- Domain Adaptation in modern AI and LLMs
+- Real-world applications
+- Common challenges
+
+Let's get started: [How does domain adaptation work?](https://outcomeschool.com/blog/domain-adaptation)
 
 **Videos and more resources for Module 1:**
 
