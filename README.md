@@ -137,7 +137,7 @@ In this AI Engineering Course, we will learn:
 - **RAG and Vector Search:** vector databases, ANN search, HNSW, Product Quantization, semantic search, inverted index, BM25, hybrid search, rerankers, ColBERT, chunking, Contextual Retrieval, HyDE, query rewriting, multi-query retrieval, caching, Agentic RAG, GraphRAG, and Vectorless RAG.
 - **AI Agents:** function calling, the agent loop, ReAct, Plan-and-Execute, Reflection, memory, MCP, Agent Skills, multi-agent systems, SubAgents, orchestration, computer-use agents, browser agents, human-in-the-loop agents, and deep research agents.
 - **Agentic Engineering:** harness engineering, loop engineering, graph engineering, LangChain, LangGraph, Claude Code, and Cursor.
-- **LLM Inference Engineering:** prefill vs decode, KV cache, paged attention, continuous batching, speculative decoding, Medusa, EAGLE, quantization, GGUF, llama.cpp, Ollama, vLLM, SGLang, and TensorRT-LLM.
+- **LLM Inference Engineering:** prefill vs decode, KV cache, paged attention, continuous batching, speculative decoding, Medusa, EAGLE, quantization, pruning, GGUF, llama.cpp, Ollama, vLLM, SGLang, and TensorRT-LLM.
 - **Evaluation and Observability:** LLM evaluation, LLM as a judge, AI agent evaluation, and agent observability.
 - **AI Safety and Security:** guardrails, prompt injection, jailbreaking, watermarking, and data poisoning.
 - **Multimodal AI and Generative Models:** Vision Transformers, image embeddings, diffusion models, GANs, VAEs, and Super-Resolution.
@@ -182,7 +182,7 @@ Let's get started.
 | 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 23      |
 | 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 21      |
 | 11     | [Agentic Engineering and Agent Frameworks](#module-11-agentic-engineering-and-agent-frameworks)                                                    | 8       |
-| 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 19      |
+| 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 20      |
 | 13     | [Evaluation and Observability](#module-13-evaluation-and-observability)                                                                            | 6       |
 | 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 5       |
 | 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 10      |
@@ -4368,12 +4368,13 @@ By the end of this module, we will understand TTFT, TPOT, and throughput, and kn
 11. [What is Medusa? Multi-Head Speculative Decoding Explained](https://outcomeschool.com/blog/decoding-medusa)
 12. [What is EAGLE? Feature-Level Speculative Decoding Explained](https://outcomeschool.com/blog/decoding-eagle)
 13. [How does Model Quantization work?](https://outcomeschool.com/blog/how-does-model-quantization-work)
-14. [How does GGUF work?](https://outcomeschool.com/blog/how-does-gguf-work)
-15. [How does llama.cpp run LLMs on everyday hardware?](https://outcomeschool.com/blog/how-does-llama-cpp-run-llms-on-everyday-hardware)
-16. [How does Ollama work?](https://outcomeschool.com/blog/how-does-ollama-work)
-17. [How does vLLM work?](https://outcomeschool.com/blog/how-does-vllm-work)
-18. [How does SGLang work?](https://outcomeschool.com/blog/how-does-sglang-work)
-19. [How does TensorRT-LLM work?](https://outcomeschool.com/blog/how-does-tensorrt-llm-work)
+14. [How does Model Pruning work?](https://outcomeschool.com/blog/model-pruning)
+15. [How does GGUF work?](https://outcomeschool.com/blog/how-does-gguf-work)
+16. [How does llama.cpp run LLMs on everyday hardware?](https://outcomeschool.com/blog/how-does-llama-cpp-run-llms-on-everyday-hardware)
+17. [How does Ollama work?](https://outcomeschool.com/blog/how-does-ollama-work)
+18. [How does vLLM work?](https://outcomeschool.com/blog/how-does-vllm-work)
+19. [How does SGLang work?](https://outcomeschool.com/blog/how-does-sglang-work)
+20. [How does TensorRT-LLM work?](https://outcomeschool.com/blog/how-does-tensorrt-llm-work)
 
 ---
 
@@ -4629,7 +4630,28 @@ We will cover the following:
 
 Let's get started: [How does Model Quantization work?](https://outcomeschool.com/blog/how-does-model-quantization-work)
 
-### 12.14 How does GGUF work?
+### 12.14 How does Model Pruning work?
+
+In this blog, we will learn about how Model Pruning works. We will also see why we need it, how weights decide what to cut, how unstructured and structured pruning work, why we fine-tune after pruning, and when to use Model Pruning.
+
+We will cover the following:
+
+- What is Model Pruning?
+- Why do we need Model Pruning?
+- Weights and how a Model stores them
+- How does Model Pruning work?
+- Unstructured Pruning
+- Structured Pruning
+- A step-by-step numeric walkthrough
+- Magnitude-based Pruning with a simple example
+- Fine-tuning after Pruning
+- One-shot Pruning vs Iterative Pruning
+- Advantages and Disadvantages
+- When to use Model Pruning
+
+Let's get started: [How does Model Pruning work?](https://outcomeschool.com/blog/model-pruning)
+
+### 12.15 How does GGUF work?
 
 In this blog, we will learn about how GGUF works. We will also see what problem it solves, what is stored inside a GGUF file, how quantization makes big models fit on a normal laptop, and where it is used in real tools.
 
@@ -4648,7 +4670,7 @@ We will cover the following:
 
 Let's get started: [How does GGUF work?](https://outcomeschool.com/blog/how-does-gguf-work)
 
-### 12.15 How does llama.cpp run LLMs on everyday hardware?
+### 12.16 How does llama.cpp run LLMs on everyday hardware?
 
 In this blog, we will learn about how llama.cpp runs large language models on everyday hardware. We will also see what llama.cpp is, why it was created, how it shrinks huge models with quantization, how it loads them quickly, and how it shares work between the CPU and the GPU.
 
@@ -4669,7 +4691,7 @@ We will cover the following:
 
 Let's get started: [How does llama.cpp run LLMs on everyday hardware?](https://outcomeschool.com/blog/how-does-llama-cpp-run-llms-on-everyday-hardware)
 
-### 12.16 How does Ollama work?
+### 12.17 How does Ollama work?
 
 In this blog, we will learn about how Ollama works. We will also see what running an LLM locally means, how quantization and the GGUF format make big models fit on a laptop, how the client and server talk to each other, what happens step by step when we run a model, and how we can use Ollama from our code.
 
@@ -4689,7 +4711,7 @@ We will cover the following:
 
 Let's get started: [How does Ollama work?](https://outcomeschool.com/blog/how-does-ollama-work)
 
-### 12.17 How does vLLM work?
+### 12.18 How does vLLM work?
 
 In this blog, we will learn about how vLLM works. We will also see why we need it, how it manages memory so cleverly, and where it is used in the real world to serve large language models to many users at once.
 
@@ -4709,7 +4731,7 @@ We will cover the following:
 
 Let's get started: [How does vLLM work?](https://outcomeschool.com/blog/how-does-vllm-work)
 
-### 12.18 How does SGLang work?
+### 12.19 How does SGLang work?
 
 In this blog, we will learn about how SGLang works. We will also see what problem it solves, how it makes serving large language models faster, and the clever ideas that make it special.
 
@@ -4730,7 +4752,7 @@ We will cover the following:
 
 Let's get started: [How does SGLang work?](https://outcomeschool.com/blog/how-does-sglang-work)
 
-### 12.19 How does TensorRT-LLM work?
+### 12.20 How does TensorRT-LLM work?
 
 In this blog, we will learn about how TensorRT-LLM works, NVIDIA's own engine that squeezes the highest possible speed out of an NVIDIA GPU when it runs a large language model. We will also see what inference means, what a GPU kernel is, why a normal model run wastes a lot of the GPU's time, how TensorRT-LLM prepares the model ahead of time instead of figuring things out on the fly, how kernel fusion, quantization, the paged KV cache, in-flight batching, CUDA graphs, and speculative decoding each add speed, how one model is spread across many GPUs, and where it works well and where it fails.
 
@@ -7511,7 +7533,7 @@ Yes. Module 9 of this AI Engineering Course covers RAG from the basics to the ad
 
 ### Does this AI Engineering Course cover LLM Inference Optimization?
 
-Yes. Module 12 of this AI Engineering Course covers LLM Inference Engineering: prefill vs decode, prefill-decode disaggregation, KV cache, KV cache compression, paged attention, continuous batching, speculative decoding, Medusa, EAGLE, quantization, GGUF, llama.cpp, Ollama, vLLM, SGLang, and TensorRT-LLM.
+Yes. Module 12 of this AI Engineering Course covers LLM Inference Engineering: prefill vs decode, prefill-decode disaggregation, KV cache, KV cache compression, paged attention, continuous batching, speculative decoding, Medusa, EAGLE, quantization, pruning, GGUF, llama.cpp, Ollama, vLLM, SGLang, and TensorRT-LLM.
 
 ### Will this AI Engineering Course help me crack AI Engineer interviews?
 
