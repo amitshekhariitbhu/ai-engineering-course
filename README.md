@@ -171,7 +171,7 @@ Let's get started.
 | Module | Topic                                                                                                                                              | Lessons |
 | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
 | 0      | [Must Know](#module-0-must-know)                                                                                                                   | 1       |
-| 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 32      |
+| 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 33      |
 | 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 30      |
 | 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 18      |
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
@@ -276,8 +276,9 @@ By the end of this module, we will know how a model learns from data, how we mea
 28. [What is Contrastive Learning? How It Works Step by Step](https://outcomeschool.com/blog/contrastive-learning)
 29. [How does Self-Supervised Learning work?](https://outcomeschool.com/blog/self-supervised-learning)
 30. [How does Semi-Supervised Learning work?](https://outcomeschool.com/blog/semi-supervised-learning)
-31. [How does a Recommendation System work?](https://outcomeschool.com/blog/recommendation-system)
-32. [What is Explainable AI?](https://outcomeschool.com/blog/explainable-ai-xai)
+31. [How does Active Learning pick which data to label?](https://outcomeschool.com/blog/active-learning)
+32. [How does a Recommendation System work?](https://outcomeschool.com/blog/recommendation-system)
+33. [What is Explainable AI?](https://outcomeschool.com/blog/explainable-ai-xai)
 
 ---
 
@@ -802,7 +803,26 @@ We will cover the following:
 
 Let's get started: [How does Semi-Supervised Learning work?](https://outcomeschool.com/blog/semi-supervised-learning)
 
-### 1.31 How does a Recommendation System work?
+### 1.31 How does Active Learning pick which data to label?
+
+In this blog, we will learn about how Active Learning picks which data to label. We will also see why labeling everything is wasteful, how the model itself helps choose the most useful examples, the exact strategies used to pick them, and when to use it.
+
+We will cover the following:
+
+- What is Active Learning?
+- The problem Active Learning solves
+- How the picking loop works
+- Strategy 1: Uncertainty Sampling
+- Strategy 2: Margin Sampling
+- Strategy 3: Entropy Sampling
+- Strategy 4: Query by Committee
+- Strategy 5: Diversity Sampling
+- A simple walkthrough with numbers
+- When to use Active Learning
+
+Let's get started: [How does Active Learning pick which data to label?](https://outcomeschool.com/blog/active-learning)
+
+### 1.32 How does a Recommendation System work?
 
 In this blog, we will learn about how a Recommendation System works. We will also see the main techniques behind it, the problems that arise, and how big platforms like Netflix and YouTube put it all together.
 
@@ -821,7 +841,7 @@ We will cover the following:
 
 Let's get started: [How does a Recommendation System work?](https://outcomeschool.com/blog/recommendation-system)
 
-### 1.32 What is Explainable AI?
+### 1.33 What is Explainable AI?
 
 In this blog, we will learn about Explainable AI. We will also see the problem of the black box, why explanations are important, the difference between global and local explanations, the common methods, the accuracy and explainability trade-off, and where it is used.
 
