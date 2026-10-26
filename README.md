@@ -185,7 +185,7 @@ Let's get started.
 | 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 19      |
 | 13     | [Evaluation and Observability](#module-13-evaluation-and-observability)                                                                            | 5       |
 | 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 5       |
-| 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 9       |
+| 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 10      |
 | 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 18      |
 | 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 19      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
@@ -4771,6 +4771,7 @@ By the end of this module, we will know how models see images and how they gener
 7. [What are Generative Adversarial Networks (GANs) and How Do They Work?](https://outcomeschool.com/blog/generative-adversarial-networks)
 8. [What are Variational Autoencoders (VAEs) and How Do They Work?](https://outcomeschool.com/blog/variational-autoencoders)
 9. [How does Super-Resolution work?](https://outcomeschool.com/blog/super-resolution)
+10. [How does text-to-video generation work?](https://outcomeschool.com/blog/text-to-video-generation)
 
 ---
 
@@ -4950,6 +4951,27 @@ We will cover the following:
 - Real-world use cases of Super-Resolution
 
 Let's get started: [How does Super-Resolution work?](https://outcomeschool.com/blog/super-resolution)
+
+### 15.10 How does text-to-video generation work?
+
+In this blog, we will learn about how text-to-video generation works. We will also see what a video really is for a computer, how the model understands our sentence, why it works in a small compressed space instead of on raw pixels, how diffusion turns noise into a video, how the model keeps the frames consistent over time, and where it works well and where it fails.
+
+We will cover the following:
+
+- What is text-to-video generation?
+- What is a video for a computer?
+- Why is video harder than an image?
+- The big picture: the main parts
+- Part 1: Understanding the text
+- Part 2: Compressing the video into a latent space
+- Part 3: Diffusion - turning noise into a video
+- Part 4: Keeping the frames consistent over time
+- Part 5: Decoding back to real frames
+- How is such a model trained?
+- A simple example in code
+- Where it works well and where it fails
+
+Let's get started: [How does text-to-video generation work?](https://outcomeschool.com/blog/text-to-video-generation)
 
 ---
 
