@@ -171,7 +171,7 @@ Let's get started.
 | Module | Topic                                                                                                                                              | Lessons |
 | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
 | 0      | [Must Know](#module-0-must-know)                                                                                                                   | 1       |
-| 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 40      |
+| 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 41      |
 | 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 34      |
 | 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 18      |
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
@@ -286,6 +286,7 @@ By the end of this module, we will know how a model learns from data, how we mea
 38. [How does SMOTE handle imbalanced datasets?](https://outcomeschool.com/blog/smote-for-imbalanced-datasets)
 39. [How does domain adaptation work?](https://outcomeschool.com/blog/domain-adaptation)
 40. [How does a Hidden Markov Model work?](https://outcomeschool.com/blog/hidden-markov-model-hmm)
+41. [How does the ARIMA model forecast a time series?](https://outcomeschool.com/blog/arima-time-series-forecasting)
 
 ---
 
@@ -989,6 +990,26 @@ We will cover the following:
 - Where do we use HMMs?
 
 Let's get started: [How does a Hidden Markov Model work?](https://outcomeschool.com/blog/hidden-markov-model-hmm)
+
+### 1.41 How does the ARIMA model forecast a time series?
+
+In this blog, we will learn about the ARIMA model and how it forecasts a time series. We will also see what a time series is, what each of the AR, I, and MA parts does, how they work together, how to choose the p, d, q values, and when to use ARIMA.
+
+We will cover the following:
+
+- What is a time series?
+- What is forecasting?
+- What is the ARIMA model?
+- ARIMA = AR + I + MA
+- AR: The AutoRegressive part
+- I: The Integrated part
+- MA: The Moving Average part
+- How ARIMA puts it all together
+- The p, d, q values
+- A simple code example
+- When to use ARIMA
+
+Let's get started: [How does the ARIMA model forecast a time series?](https://outcomeschool.com/blog/arima-time-series-forecasting)
 
 **Videos and more resources for Module 1:**
 
