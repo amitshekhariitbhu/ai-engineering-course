@@ -189,7 +189,7 @@ Let's get started.
 | 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 18      |
 | 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 19      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
-| 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 19      |
+| 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 20      |
 | 20     | [Frontier Ideas in AI](#module-20-frontier-ideas-in-ai)                                                                                            | 3       |
 | 21     | [Prepare for AI Engineering Interviews](#module-21-prepare-for-ai-engineering-interviews)                                                          | 1       |
 
@@ -6158,6 +6158,7 @@ By the end of this module, we will be able to build a voice agent that speaks na
 17. [How do you debug a bad voice agent call with traces and recordings?](https://outcomeschool.com/blog/debugging-voice-agent-calls)
 18. [How do guardrails keep a voice agent safe on live calls?](https://outcomeschool.com/blog/voice-agent-guardrails)
 19. [How do you scale a voice AI agent to thousands of concurrent calls?](https://outcomeschool.com/blog/scaling-voice-agents)
+20. [What drives the cost per minute of a voice AI agent?](https://outcomeschool.com/blog/voice-agent-cost-per-minute)
 
 ---
 
@@ -6566,6 +6567,29 @@ We will cover the following:
 - Load testing before real users arrive
 
 Let's get started: [How do you scale a voice AI agent to thousands of concurrent calls?](https://outcomeschool.com/blog/scaling-voice-agents)
+
+---
+
+### 19.20 What drives the cost per minute of a voice AI agent?
+
+In this blog, we will learn about what drives the cost per minute of a voice AI agent. We will also see how a voice AI agent handles one call, how the five parts are charged and added up for one minute, why a longer call costs more per minute, which hidden things add to the bill, how speech-to-speech models are charged, and how to reduce the cost per minute.
+
+We will cover the following:
+
+- What is the cost per minute of a voice AI agent?
+- How does a voice AI agent handle a call?
+- Cost 1: The phone line
+- Cost 2: Speech-to-Text
+- Cost 3: The LLM
+- Cost 4: Text-to-Speech
+- Cost 5: Orchestration and hosting
+- How much does one minute cost?
+- Why does a longer call cost more per minute?
+- The hidden drivers of cost
+- What about speech-to-speech models?
+- How to reduce the cost per minute
+
+Let's get started: [What drives the cost per minute of a voice AI agent?](https://outcomeschool.com/blog/voice-agent-cost-per-minute)
 
 ---
 
