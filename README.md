@@ -130,7 +130,7 @@ In this AI Engineering Course, we will learn:
 - **Deep Learning:** gradient descent, backpropagation, cross-entropy, dropout, normalization, CNNs, RNNs, Graph Neural Networks, PyTorch, and TensorFlow.
 - **The Transformer architecture:** tokenization, BPE, embeddings, self attention, the math behind Q, K, and V, multi-head attention, causal masking, RoPE, and the feed-forward network.
 - **How LLMs generate text:** temperature, top-k and top-p sampling, greedy decoding and beam search, logprobs, constrained decoding, token streaming, the context window, and the lost in the middle problem.
-- **Modern LLM architecture:** Mixture of Experts (MoE), Grouped Query Attention (GQA), Multi-Head Latent Attention (MLA), sliding window attention, attention sinks, Flash Attention, SwiGLU, and DeepSeek-V4.
+- **Modern LLM architecture:** Mixture of Experts (MoE), Grouped Query Attention (GQA), Multi-Head Latent Attention (MLA), sliding window attention, attention sinks, linear attention, Flash Attention, SwiGLU, and DeepSeek-V4.
 - **Types of language models:** SLMs, Large Reasoning Models, Recursive Language Models, Diffusion Language Models, and System One Models.
 - **Fine-tuning and alignment:** fine-tuning, instruction tuning, LoRA, prefix tuning, knowledge distillation, continual learning, RLHF, InstructGPT, PPO, DPO, and GRPO.
 - **Prompt Engineering and Context Engineering:** in-context learning, chain-of-thought, self-consistency, tree of thoughts, prompt chaining, prompt caching, context compaction, and system prompts.
@@ -175,7 +175,7 @@ Let's get started.
 | 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 34      |
 | 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 18      |
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
-| 5      | [Modern LLM Architecture](#module-5-modern-llm-architecture)                                                                                       | 9       |
+| 5      | [Modern LLM Architecture](#module-5-modern-llm-architecture)                                                                                       | 10      |
 | 6      | [Types of Language Models](#module-6-types-of-language-models)                                                                                     | 5       |
 | 7      | [Training, Fine-Tuning, and Alignment](#module-7-training-fine-tuning-and-alignment)                                                               | 19      |
 | 8      | [Prompt Engineering and Context Engineering](#module-8-prompt-engineering-and-context-engineering)                                                 | 10      |
@@ -2172,9 +2172,10 @@ By the end of this module, we will be able to read the architecture section of a
 4. [How does Multi-Head Latent Attention work?](https://outcomeschool.com/blog/multi-head-latent-attention-mla)
 5. [How does Sliding Window Attention work?](https://outcomeschool.com/blog/how-does-sliding-window-attention-work)
 6. [How do Attention Sinks work?](https://outcomeschool.com/blog/how-do-attention-sinks-work)
-7. [What is Flash Attention and Why Is It So Fast?](https://outcomeschool.com/blog/decoding-flash-attention)
-8. [How does SwiGLU work?](https://outcomeschool.com/blog/swiglu)
-9. [What is DeepSeek-V4 and How Does It Work? Architecture Explained](https://outcomeschool.com/blog/decoding-deepseek-v4)
+7. [How does Linear Attention work?](https://outcomeschool.com/blog/linear-attention)
+8. [What is Flash Attention and Why Is It So Fast?](https://outcomeschool.com/blog/decoding-flash-attention)
+9. [How does SwiGLU work?](https://outcomeschool.com/blog/swiglu)
+10. [What is DeepSeek-V4 and How Does It Work? Architecture Explained](https://outcomeschool.com/blog/decoding-deepseek-v4)
 
 ---
 
@@ -2290,7 +2291,28 @@ We will cover the following:
 
 Let's get started: [How do Attention Sinks work?](https://outcomeschool.com/blog/how-do-attention-sinks-work)
 
-### 5.7 What is Flash Attention and Why Is It So Fast?
+### 5.7 How does Linear Attention work?
+
+In this blog, we will learn about how Linear Attention works. We will also see how normal attention works with queries, keys, and values, why it becomes slow on long text, how a small change in the order of multiplication removes that slowness, how Linear Attention becomes a running memory while generating text, what we lose in the process, and how modern versions fix these problems.
+
+We will cover the following:
+
+- What is attention?
+- Query, Key, and Value
+- How does normal attention work?
+- The problem: quadratic cost
+- The key idea behind Linear Attention
+- What is a feature map?
+- How does Linear Attention work?
+- Linear Attention as a running memory
+- Linear Attention in code
+- Normal Attention vs Linear Attention
+- What do we lose?
+- Modern versions of Linear Attention
+
+Let's get started: [How does Linear Attention work?](https://outcomeschool.com/blog/linear-attention)
+
+### 5.8 What is Flash Attention and Why Is It So Fast?
 
 In this blog, we will learn about Flash Attention by decoding it piece by piece - understanding why standard attention is slow, what makes Flash Attention fast, how it uses GPU memory cleverly, and why it is used in almost every modern Large Language Model (LLM).
 
@@ -2309,7 +2331,7 @@ We will cover the following:
 
 Let's get started: [What is Flash Attention and Why Is It So Fast?](https://outcomeschool.com/blog/decoding-flash-attention)
 
-### 5.8 How does SwiGLU work?
+### 5.9 How does SwiGLU work?
 
 In this blog, we will learn about how SwiGLU works. We will also see where it sits inside a Transformer, what an activation function is, how ReLU, Sigmoid, and Swish work, what a gate and a Gated Linear Unit are, how they join together to make SwiGLU, and why models like LLaMA use it.
 
@@ -2331,7 +2353,7 @@ We will cover the following:
 
 Let's get started: [How does SwiGLU work?](https://outcomeschool.com/blog/swiglu)
 
-### 5.9 What is DeepSeek-V4 and How Does It Work? Architecture Explained
+### 5.10 What is DeepSeek-V4 and How Does It Work? Architecture Explained
 
 In this blog, we will learn about DeepSeek-V4, the new family of open Mixture-of-Experts language models that natively supports a one-million-token context with dramatically lower inference cost.
 
