@@ -189,7 +189,7 @@ Let's get started.
 | 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 17      |
 | 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 19      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
-| 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 15      |
+| 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 16      |
 | 20     | [Frontier Ideas in AI](#module-20-frontier-ideas-in-ai)                                                                                            | 3       |
 | 21     | [Prepare for AI Engineering Interviews](#module-21-prepare-for-ai-engineering-interviews)                                                          | 1       |
 
@@ -6036,6 +6036,7 @@ By the end of this module, we will be able to build a voice agent that speaks na
 13. [How does a voice agent match its tone and emotion to the user?](https://outcomeschool.com/blog/emotion-matching-in-voice-agents)
 14. [How do you evaluate a voice AI agent?](https://outcomeschool.com/blog/voice-agent-evaluation)
 15. [How do simulated callers test a voice agent automatically?](https://outcomeschool.com/blog/simulated-caller-testing)
+16. [What metrics matter for a production voice agent?](https://outcomeschool.com/blog/voice-agent-metrics)
 
 ---
 
@@ -6362,6 +6363,26 @@ We will cover the following:
 - Where simulated callers work well and where they fail
 
 Let's get started: [How do simulated callers test a voice agent automatically?](https://outcomeschool.com/blog/simulated-caller-testing)
+
+### 19.16 What metrics matter for a production voice agent?
+
+In this blog, we will learn about what metrics matter for a production voice agent. We will also see why one number is never enough, how we measure latency with percentiles, how word error rate tells us how well the agent hears, how we measure turn-taking, answer quality, and voice quality, which business, reliability, and cost metrics tell us whether the caller got their work done, and how we collect all of them from every call.
+
+We will cover the following:
+
+- What is a production voice agent?
+- Why one number is not enough
+- Latency metrics
+- Why we use percentiles instead of the average
+- Speech recognition metrics
+- Turn-taking and interruption metrics
+- Answer quality metrics
+- Voice quality metrics
+- Business outcome metrics
+- Reliability and cost metrics
+- How we collect these metrics
+
+Let's get started: [What metrics matter for a production voice agent?](https://outcomeschool.com/blog/voice-agent-metrics)
 
 ---
 
