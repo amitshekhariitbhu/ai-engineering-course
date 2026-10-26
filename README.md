@@ -187,7 +187,7 @@ Let's get started.
 | 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 5       |
 | 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 10      |
 | 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 20      |
-| 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 21      |
+| 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 22      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
 | 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 31      |
 | 20     | [Frontier Ideas in AI](#module-20-frontier-ideas-in-ai)                                                                                            | 4       |
@@ -5691,6 +5691,7 @@ By the end of this module, we will understand how a voice agent holds a natural 
 19. [How does a voice agent add its own backchannels like "okay" and "got it"?](https://outcomeschool.com/blog/agent-side-backchannels)
 20. [How does Voice Activity Projection (VAP) predict who speaks next?](https://outcomeschool.com/blog/voice-activity-projection-vap)
 21. [How do you train a turn detection model on conversation data?](https://outcomeschool.com/blog/turn-detection-model-training)
+22. [How does a full-duplex model learn to stay silent?](https://outcomeschool.com/blog/silence-in-full-duplex-models)
 
 ---
 
@@ -6119,6 +6120,28 @@ We will cover the following:
 - How the trained model is used in a voice AI
 
 Let's get started: [How do you train a turn detection model on conversation data?](https://outcomeschool.com/blog/turn-detection-model-training)
+
+---
+
+### 17.22 How does a full-duplex model learn to stay silent?
+
+In this blog, we will learn about how a full-duplex model learns to stay silent. We will also see what full-duplex means, why staying silent is hard for a model that is always running, how silence becomes something the model can output, how two-channel conversation data teaches it when to be quiet, how state tokens make the decision explicit, and where this works well and where it fails.
+
+We will cover the following:
+
+- What is a full-duplex model?
+- The problem: a model that never stops running
+- Silence as an output
+- Two streams: one for listening, one for speaking
+- How the training data teaches silence
+- Which steps the model is graded on
+- The balance problem: too much silence
+- State tokens: making the decision explicit
+- Pauses, backchannels, and noise
+- How we check if the model stays silent at the right time
+- Where it works well and where it fails
+
+Let's get started: [How does a full-duplex model learn to stay silent?](https://outcomeschool.com/blog/silence-in-full-duplex-models)
 
 ---
 
