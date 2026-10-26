@@ -189,7 +189,7 @@ Let's get started.
 | 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 18      |
 | 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 19      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
-| 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 24      |
+| 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 25      |
 | 20     | [Frontier Ideas in AI](#module-20-frontier-ideas-in-ai)                                                                                            | 4       |
 | 21     | [Prepare for AI Engineering Interviews](#module-21-prepare-for-ai-engineering-interviews)                                                          | 1       |
 
@@ -6276,19 +6276,20 @@ By the end of this module, we will be able to build a voice agent that speaks na
 9. [How do pronunciation dictionaries fix how TTS says names and brands?](https://outcomeschool.com/blog/pronunciation-dictionaries-for-tts)
 10. [How does an ASR model produce partial and final transcripts?](https://outcomeschool.com/blog/partial-and-final-transcripts)
 11. [How does keyword boosting help ASR recognize domain words?](https://outcomeschool.com/blog/keyword-boosting-in-asr)
-12. [What is a Spoken Language Model?](https://outcomeschool.com/blog/spoken-language-model)
-13. [How does an LLM learn to understand speech with an audio encoder and adapter?](https://outcomeschool.com/blog/audio-encoder-and-adapter)
-14. [Why do speech LLMs lose reasoning ability compared to text LLMs?](https://outcomeschool.com/blog/speech-llm-reasoning-gap)
-15. [How does a voice agent handle accents and noisy environments?](https://outcomeschool.com/blog/accents-and-noise-in-voice-agents)
-16. [How does a voice agent detect and switch the user's language mid-call?](https://outcomeschool.com/blog/language-switching-in-voice-agents)
-17. [How does a voice agent match its tone and emotion to the user?](https://outcomeschool.com/blog/emotion-matching-in-voice-agents)
-18. [How do you evaluate a voice AI agent?](https://outcomeschool.com/blog/voice-agent-evaluation)
-19. [How do simulated callers test a voice agent automatically?](https://outcomeschool.com/blog/simulated-caller-testing)
-20. [What metrics matter for a production voice agent?](https://outcomeschool.com/blog/voice-agent-metrics)
-21. [How do you debug a bad voice agent call with traces and recordings?](https://outcomeschool.com/blog/debugging-voice-agent-calls)
-22. [How do guardrails keep a voice agent safe on live calls?](https://outcomeschool.com/blog/voice-agent-guardrails)
-23. [How do you scale a voice AI agent to thousands of concurrent calls?](https://outcomeschool.com/blog/scaling-voice-agents)
-24. [What drives the cost per minute of a voice AI agent?](https://outcomeschool.com/blog/voice-agent-cost-per-minute)
+12. [How does chunked attention make a speech encoder stream?](https://outcomeschool.com/blog/chunked-attention-in-speech-encoders)
+13. [What is a Spoken Language Model?](https://outcomeschool.com/blog/spoken-language-model)
+14. [How does an LLM learn to understand speech with an audio encoder and adapter?](https://outcomeschool.com/blog/audio-encoder-and-adapter)
+15. [Why do speech LLMs lose reasoning ability compared to text LLMs?](https://outcomeschool.com/blog/speech-llm-reasoning-gap)
+16. [How does a voice agent handle accents and noisy environments?](https://outcomeschool.com/blog/accents-and-noise-in-voice-agents)
+17. [How does a voice agent detect and switch the user's language mid-call?](https://outcomeschool.com/blog/language-switching-in-voice-agents)
+18. [How does a voice agent match its tone and emotion to the user?](https://outcomeschool.com/blog/emotion-matching-in-voice-agents)
+19. [How do you evaluate a voice AI agent?](https://outcomeschool.com/blog/voice-agent-evaluation)
+20. [How do simulated callers test a voice agent automatically?](https://outcomeschool.com/blog/simulated-caller-testing)
+21. [What metrics matter for a production voice agent?](https://outcomeschool.com/blog/voice-agent-metrics)
+22. [How do you debug a bad voice agent call with traces and recordings?](https://outcomeschool.com/blog/debugging-voice-agent-calls)
+23. [How do guardrails keep a voice agent safe on live calls?](https://outcomeschool.com/blog/voice-agent-guardrails)
+24. [How do you scale a voice AI agent to thousands of concurrent calls?](https://outcomeschool.com/blog/scaling-voice-agents)
+25. [What drives the cost per minute of a voice AI agent?](https://outcomeschool.com/blog/voice-agent-cost-per-minute)
 
 ---
 
@@ -6535,7 +6536,29 @@ Let's get started: [How does keyword boosting help ASR recognize domain words?](
 
 ---
 
-### 19.12 What is a Spoken Language Model?
+### 19.12 How does chunked attention make a speech encoder stream?
+
+In this blog, we will learn about how chunked attention makes a speech encoder stream. We will also see why normal full attention cannot stream, why looking only at the past hurts accuracy, how an attention mask creates chunks, how caching keeps the work small, and how one model can be trained to work with many chunk sizes.
+
+We will cover the following:
+
+- What is a speech encoder?
+- How does attention work inside a speech encoder?
+- Why full attention cannot stream
+- Approach 1: Causal attention
+- Approach 2: Chunked attention
+- How the attention mask creates chunks
+- Caching the past chunks
+- Limiting the left context
+- The convolution problem in Conformer
+- Dynamic chunk training
+- Choosing the chunk size
+
+Let's get started: [How does chunked attention make a speech encoder stream?](https://outcomeschool.com/blog/chunked-attention-in-speech-encoders)
+
+---
+
+### 19.13 What is a Spoken Language Model?
 
 In this blog, we will learn about what a Spoken Language Model is. We will also see how it differs from a text LLM, how speech is turned into speech tokens, how the model predicts the next speech token and turns it back into sound, the main types of Spoken Language Models, and where they work well and where they struggle.
 
@@ -6555,7 +6578,7 @@ Let's get started: [What is a Spoken Language Model?](https://outcomeschool.com/
 
 ---
 
-### 19.13 How does an LLM learn to understand speech with an audio encoder and adapter?
+### 19.14 How does an LLM learn to understand speech with an audio encoder and adapter?
 
 In this blog, we will learn about how an LLM learns to understand speech with an audio encoder and adapter. We will also see why an LLM cannot hear sound on its own, how sound becomes a picture-like spectrogram, how the audio encoder turns that spectrogram into vectors, how the adapter makes those vectors fit the LLM, how the whole system is trained step by step, and where this approach works well and where it fails.
 
@@ -6574,7 +6597,7 @@ Let's get started: [How does an LLM learn to understand speech with an audio enc
 
 ---
 
-### 19.14 Why do speech LLMs lose reasoning ability compared to text LLMs?
+### 19.15 Why do speech LLMs lose reasoning ability compared to text LLMs?
 
 In this blog, we will learn about why speech LLMs lose reasoning ability compared to text LLMs. We will also see what the modality gap is, why speech is a long and noisy input, how speech training makes the model forget, why speech data has very less reasoning in it, why speaking out loud leaves no room to think, and how modern speech LLMs fix this problem.
 
@@ -6593,7 +6616,7 @@ Let's get started: [Why do speech LLMs lose reasoning ability compared to text L
 
 ---
 
-### 19.15 How does a voice agent handle accents and noisy environments?
+### 19.16 How does a voice agent handle accents and noisy environments?
 
 In this blog, we will learn about how a voice agent handles accents and noisy environments. We will also see why accents and noise confuse a voice agent, how the sound is cleaned before the agent listens, how the agent avoids treating background noise as the caller's turn, how the speech recognition model learns to understand many voices, how the agent uses context and confidence to recover from mistakes, and where this works well and where it still fails.
 
@@ -6612,7 +6635,7 @@ Let's get started: [How does a voice agent handle accents and noisy environments
 
 ---
 
-### 19.16 How does a voice agent detect and switch the user's language mid-call?
+### 19.17 How does a voice agent detect and switch the user's language mid-call?
 
 In this blog, we will learn about how a voice agent detects and switches the user's language mid-call. We will also see why a fixed language breaks the call, the different ways to find the spoken language, how a confidence score protects us from wrong switches, what changes inside the agent during a switch, how mixed-language speech is handled, and where this works well and where it fails.
 
@@ -6634,7 +6657,7 @@ Let's get started: [How does a voice agent detect and switch the user's language
 
 ---
 
-### 19.17 How does a voice agent match its tone and emotion to the user?
+### 19.18 How does a voice agent match its tone and emotion to the user?
 
 In this blog, we will learn about how a voice agent matches its tone and emotion to the user. We will also see why matching does not mean copying, how the agent detects emotion from the words and the voice, how it decides the tone of its reply, how it speaks that reply with the right feeling, how it keeps the tone steady across a call, and where it works well and where it fails.
 
@@ -6656,7 +6679,7 @@ We will cover the following:
 
 Let's get started: [How does a voice agent match its tone and emotion to the user?](https://outcomeschool.com/blog/emotion-matching-in-voice-agents)
 
-### 19.18 How do you evaluate a voice AI agent?
+### 19.19 How do you evaluate a voice AI agent?
 
 In this blog, we will learn about how we evaluate a voice AI agent. We will also see why it is harder than evaluating a chat agent, the five checks we run on every call, how we test it with simulated callers before launch, how we evaluate real calls after launch, and where it works well and where it fails.
 
@@ -6677,7 +6700,7 @@ We will cover the following:
 
 Let's get started: [How do you evaluate a voice AI agent?](https://outcomeschool.com/blog/voice-agent-evaluation)
 
-### 19.19 How do simulated callers test a voice agent automatically?
+### 19.20 How do simulated callers test a voice agent automatically?
 
 In this blog, we will learn about how simulated callers test a voice agent automatically. We will also see why testing a voice agent by hand is so hard, what a simulated caller is made of, how one test call runs from start to end, how the call gets graded, how we make the callers sound like real people, and where simulated callers work well and where they fail.
 
@@ -6695,7 +6718,7 @@ We will cover the following:
 
 Let's get started: [How do simulated callers test a voice agent automatically?](https://outcomeschool.com/blog/simulated-caller-testing)
 
-### 19.20 What metrics matter for a production voice agent?
+### 19.21 What metrics matter for a production voice agent?
 
 In this blog, we will learn about what metrics matter for a production voice agent. We will also see why one number is never enough, how we measure latency with percentiles, how word error rate tells us how well the agent hears, how we measure turn-taking, answer quality, and voice quality, which business, reliability, and cost metrics tell us whether the caller got their work done, and how we collect all of them from every call.
 
@@ -6715,7 +6738,7 @@ We will cover the following:
 
 Let's get started: [What metrics matter for a production voice agent?](https://outcomeschool.com/blog/voice-agent-metrics)
 
-### 19.21 How do you debug a bad voice agent call with traces and recordings?
+### 19.22 How do you debug a bad voice agent call with traces and recordings?
 
 In this blog, we will learn about how to debug a bad voice agent call with traces and recordings. We will also see what makes a call bad, what a recording and a trace are, what we must save at each step and how to add it in code, how to line up the recording with the trace, how to find the real cause of common bad calls, and how to turn a bad call into a test so that it does not happen again.
 
@@ -6736,7 +6759,7 @@ Let's get started: [How do you debug a bad voice agent call with traces and reco
 
 ---
 
-### 19.22 How do guardrails keep a voice agent safe on live calls?
+### 19.23 How do guardrails keep a voice agent safe on live calls?
 
 In this blog, we will learn about how guardrails keep a voice agent safe on live calls. We will also see why a live call is harder to protect than a chat, where the guardrails sit in the voice pipeline, how input, output, and action guardrails work, how they stay fast enough for a real conversation, and what the agent does when a guardrail stops something.
 
@@ -6756,7 +6779,7 @@ Let's get started: [How do guardrails keep a voice agent safe on live calls?](ht
 
 ---
 
-### 19.23 How do you scale a voice AI agent to thousands of concurrent calls?
+### 19.24 How do you scale a voice AI agent to thousands of concurrent calls?
 
 In this blog, we will learn about how we scale a voice AI agent to thousands of concurrent calls. We will also see why a voice call is different from a normal web request, how one worker handles a few calls, how a dispatcher sends each new call to the right worker, how we add and remove workers without dropping live calls, why the STT, LLM, and TTS services often become the limit, and how we test the whole system before real users arrive.
 
@@ -6779,7 +6802,7 @@ Let's get started: [How do you scale a voice AI agent to thousands of concurrent
 
 ---
 
-### 19.24 What drives the cost per minute of a voice AI agent?
+### 19.25 What drives the cost per minute of a voice AI agent?
 
 In this blog, we will learn about what drives the cost per minute of a voice AI agent. We will also see how a voice AI agent handles one call, how the five parts are charged and added up for one minute, why a longer call costs more per minute, which hidden things add to the bill, how speech-to-speech models are charged, and how to reduce the cost per minute.
 
