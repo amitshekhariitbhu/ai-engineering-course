@@ -186,7 +186,7 @@ Let's get started.
 | 13     | [Evaluation and Observability](#module-13-evaluation-and-observability)                                                                            | 6       |
 | 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 5       |
 | 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 11      |
-| 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 21      |
+| 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 22      |
 | 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 24      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
 | 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 36      |
@@ -5464,20 +5464,21 @@ By the end of this module, we will be able to design an AI system end to end, fr
 5. [How does an NPU work?](https://outcomeschool.com/blog/neural-processing-unit-npu)
 6. [How does distributed training work?](https://outcomeschool.com/blog/distributed-training)
 7. [How does Mixed Precision Training work?](https://outcomeschool.com/blog/mixed-precision-training)
-8. [Cloud vs On-device Model Deployment](https://outcomeschool.com/blog/cloud-vs-on-device-model-deployment)
-9. [How does Federated Learning train without raw data?](https://outcomeschool.com/blog/federated-learning)
-10. [How does Model Serving work?](https://outcomeschool.com/blog/model-serving)
-11. [How does a Model Registry work?](https://outcomeschool.com/blog/model-registry)
-12. [How does a feature store work?](https://outcomeschool.com/blog/feature-store)
-13. [How do data drift and concept drift differ?](https://outcomeschool.com/blog/data-drift-vs-concept-drift)
-14. [How does shadow deployment work?](https://outcomeschool.com/blog/shadow-deployment)
-15. [How do LLMOps and MLOps differ?](https://outcomeschool.com/blog/llmops-vs-mlops)
-16. [Android TensorFlow Lite Machine Learning Example](https://outcomeschool.com/blog/android-tensorflow-lite-machine-learning-example)
-17. [What is LLM Routing? How to Send Each Query to the Right LLM](https://outcomeschool.com/blog/llm-routing)
-18. [How does an LLM Gateway work?](https://outcomeschool.com/blog/llm-gateway)
-19. [What is System Design?](https://outcomeschool.com/blog/system-design)
-20. [HTTP Request vs HTTP Long-Polling vs WebSocket vs Server-Sent Events](https://outcomeschool.com/blog/http-request-long-polling-websocket-sse)
-21. [How do Voice And Video Call Work?](https://outcomeschool.com/blog/voice-and-video-call)
+8. [How does Gradient Checkpointing trade compute for memory?](https://outcomeschool.com/blog/gradient-checkpointing)
+9. [Cloud vs On-device Model Deployment](https://outcomeschool.com/blog/cloud-vs-on-device-model-deployment)
+10. [How does Federated Learning train without raw data?](https://outcomeschool.com/blog/federated-learning)
+11. [How does Model Serving work?](https://outcomeschool.com/blog/model-serving)
+12. [How does a Model Registry work?](https://outcomeschool.com/blog/model-registry)
+13. [How does a feature store work?](https://outcomeschool.com/blog/feature-store)
+14. [How do data drift and concept drift differ?](https://outcomeschool.com/blog/data-drift-vs-concept-drift)
+15. [How does shadow deployment work?](https://outcomeschool.com/blog/shadow-deployment)
+16. [How do LLMOps and MLOps differ?](https://outcomeschool.com/blog/llmops-vs-mlops)
+17. [Android TensorFlow Lite Machine Learning Example](https://outcomeschool.com/blog/android-tensorflow-lite-machine-learning-example)
+18. [What is LLM Routing? How to Send Each Query to the Right LLM](https://outcomeschool.com/blog/llm-routing)
+19. [How does an LLM Gateway work?](https://outcomeschool.com/blog/llm-gateway)
+20. [What is System Design?](https://outcomeschool.com/blog/system-design)
+21. [HTTP Request vs HTTP Long-Polling vs WebSocket vs Server-Sent Events](https://outcomeschool.com/blog/http-request-long-polling-websocket-sse)
+22. [How do Voice And Video Call Work?](https://outcomeschool.com/blog/voice-and-video-call)
 
 ---
 
@@ -5632,7 +5633,24 @@ We will cover the following:
 
 Let's get started: [How does Mixed Precision Training work?](https://outcomeschool.com/blog/mixed-precision-training)
 
-### 16.8 Cloud vs On-device Model Deployment
+### 16.8 How does Gradient Checkpointing trade compute for memory?
+
+In this blog, we will learn about how gradient checkpointing trades compute for memory. We will also see what happens in the forward pass and the backward pass, why we save activations, why memory becomes a problem, how gradient checkpointing works step by step, how to use it in code, and when to use it.
+
+We will cover the following:
+
+- Forward pass and backward pass
+- Why do we save activations
+- The memory problem
+- What is gradient checkpointing?
+- A step-by-step walkthrough
+- The compute and memory trade
+- A small code example
+- When should we use gradient checkpointing
+
+Let's get started: [How does Gradient Checkpointing trade compute for memory?](https://outcomeschool.com/blog/gradient-checkpointing)
+
+### 16.9 Cloud vs On-device Model Deployment
 
 In this blog, we will learn about Cloud vs On-device Model Deployment, the two places where an AI model can actually run and do its work. We will also see how Cloud Deployment and On-device Deployment differ from each other, how each one works with simple examples, why one of them is very powerful but far away while the other one is very close but limited, what the hybrid approach is, and when to use which one.
 
@@ -5657,7 +5675,7 @@ We will cover the following:
 
 Let's get started: [Cloud vs On-device Model Deployment](https://outcomeschool.com/blog/cloud-vs-on-device-model-deployment)
 
-### 16.9 How does Federated Learning train without raw data?
+### 16.10 How does Federated Learning train without raw data?
 
 In this blog, we will learn about how federated learning trains a model without ever collecting our raw data. We will also see why training on private data is a problem, how one training round works step by step, how the averaging happens in code, how the updates are kept private in real systems, and where it is used.
 
@@ -5674,7 +5692,7 @@ We will cover the following:
 
 Let's get started: [How does Federated Learning train without raw data?](https://outcomeschool.com/blog/federated-learning)
 
-### 16.10 How does Model Serving work?
+### 16.11 How does Model Serving work?
 
 In this blog, we will learn about how Model Serving works. We will also see why we need it, what happens step by step when a request comes in, how batching and replicas make it fast and scalable, online serving vs batch serving, and how monitoring and versioning keep it reliable.
 
@@ -5693,7 +5711,7 @@ We will cover the following:
 
 Let's get started: [How does Model Serving work?](https://outcomeschool.com/blog/model-serving)
 
-### 16.11 How does a Model Registry work?
+### 16.12 How does a Model Registry work?
 
 In this blog, we will learn about how a Model Registry works. We will also see what problem it solves, what it stores about each model version, how lineage tracks where a model came from, how stages like Staging and Production help us, how it connects to serving, and how a real tool like MLflow does it.
 
@@ -5710,7 +5728,7 @@ We will cover the following:
 
 Let's get started: [How does a Model Registry work?](https://outcomeschool.com/blog/model-registry)
 
-### 16.12 How does a feature store work?
+### 16.13 How does a feature store work?
 
 In this blog, we will learn about how a feature store works. We will also see the problem before feature stores, how the offline store and the online store serve training and live predictions, the training-serving skew problem, point-in-time correctness, and when to use a feature store.
 
@@ -5728,7 +5746,7 @@ We will cover the following:
 
 Let's get started: [How does a feature store work?](https://outcomeschool.com/blog/feature-store)
 
-### 16.13 How do data drift and concept drift differ?
+### 16.14 How do data drift and concept drift differ?
 
 In this blog, we will learn about how Data Drift and Concept Drift differ. We will also see what drift is, what each kind of drift means, how they differ, how to detect them, and how to fix them.
 
@@ -5743,7 +5761,7 @@ We will cover the following:
 
 Let's get started: [How do data drift and concept drift differ?](https://outcomeschool.com/blog/data-drift-vs-concept-drift)
 
-### 16.14 How does shadow deployment work?
+### 16.15 How does shadow deployment work?
 
 In this blog, we will learn about Shadow Deployment. We will also see why we need it, how it works step by step, how it is used for machine learning models, what we measure during it, how it compares with other strategies, and when to use it.
 
@@ -5760,7 +5778,7 @@ We will cover the following:
 
 Let's get started: [How does shadow deployment work?](https://outcomeschool.com/blog/shadow-deployment)
 
-### 16.15 How do LLMOps and MLOps differ?
+### 16.16 How do LLMOps and MLOps differ?
 
 In this blog, we will learn about how LLMOps and MLOps differ. We will also see what MLOps does at each step of the life of a model, what LLMOps does at each step of the life of an LLM app, why MLOps is not enough for LLMs, where the two overlap, and when to use which one.
 
@@ -5778,13 +5796,13 @@ We will cover the following:
 
 Let's get started: [How do LLMOps and MLOps differ?](https://outcomeschool.com/blog/llmops-vs-mlops)
 
-### 16.16 Android TensorFlow Lite Machine Learning Example
+### 16.17 Android TensorFlow Lite Machine Learning Example
 
 In this blog, we will see Android TensorFlow Lite Machine Learning example.
 
 Let's get started: [Android TensorFlow Lite Machine Learning Example](https://outcomeschool.com/blog/android-tensorflow-lite-machine-learning-example)
 
-### 16.17 What is LLM Routing? How to Send Each Query to the Right LLM
+### 16.18 What is LLM Routing? How to Send Each Query to the Right LLM
 
 In this blog, we will learn about LLM Routing, why it matters, and how to send each user query to the right LLM based on cost, latency, and quality.
 
@@ -5803,7 +5821,7 @@ We will cover the following:
 
 Let's get started: [What is LLM Routing? How to Send Each Query to the Right LLM](https://outcomeschool.com/blog/llm-routing)
 
-### 16.18 How does an LLM Gateway work?
+### 16.19 How does an LLM Gateway work?
 
 In this blog, we will learn about how an LLM Gateway works. We will also see the problem we face when many apps talk to many LLM providers directly, what happens to a request step by step inside the gateway, how routing, fallback, caching, rate limiting, and cost tracking work, a simple example with code, and when we need a gateway and when we do not.
 
@@ -5828,7 +5846,7 @@ Let's get started: [How does an LLM Gateway work?](https://outcomeschool.com/blo
 
 **Supporting lessons for AI System Design:**
 
-### 16.19 What is System Design?
+### 16.20 What is System Design?
 
 In this blog, we will learn what is System Design.
 
@@ -5840,7 +5858,7 @@ We will cover the following:
 
 Let's get started: [What is System Design?](https://outcomeschool.com/blog/system-design)
 
-### 16.20 HTTP Request vs HTTP Long-Polling vs WebSocket vs Server-Sent Events
+### 16.21 HTTP Request vs HTTP Long-Polling vs WebSocket vs Server-Sent Events
 
 In this blog, we are going to learn the **HTTP Request** vs **Http Long-Polling** vs **WebSocket** vs **Server-Sent Events(SSE)**.
 
@@ -5854,7 +5872,7 @@ We will cover the following:
 
 Let's get started: [HTTP Request vs HTTP Long-Polling vs WebSocket vs Server-Sent Events](https://outcomeschool.com/blog/http-request-long-polling-websocket-sse)
 
-### 16.21 How do Voice And Video Call Work?
+### 16.22 How do Voice And Video Call Work?
 
 This blog is all about how voice and video call works on a high level.
 
