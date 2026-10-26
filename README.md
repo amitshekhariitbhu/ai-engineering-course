@@ -171,7 +171,7 @@ Let's get started.
 | Module | Topic                                                                                                                                              | Lessons |
 | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
 | 0      | [Must Know](#module-0-must-know)                                                                                                                   | 1       |
-| 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 36      |
+| 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 37      |
 | 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 34      |
 | 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 18      |
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
@@ -282,6 +282,7 @@ By the end of this module, we will know how a model learns from data, how we mea
 34. [How does a Recommendation System work?](https://outcomeschool.com/blog/recommendation-system)
 35. [How does learning to rank work?](https://outcomeschool.com/blog/learning-to-rank)
 36. [What is Explainable AI?](https://outcomeschool.com/blog/explainable-ai-xai)
+37. [What is a p-value and how is it interpreted?](https://outcomeschool.com/blog/p-value)
 
 ---
 
@@ -909,6 +910,23 @@ We will cover the following:
 - Where it is used
 
 Let's get started: [What is Explainable AI?](https://outcomeschool.com/blog/explainable-ai-xai)
+
+### 1.37 What is a p-value and how is it interpreted?
+
+In this blog, we will learn about the p-value and how it is interpreted. We will also see what a hypothesis is, a simple coin example, how the significance level alpha works, what a p-value is not, a machine learning example, and the common mistakes we must avoid.
+
+We will cover the following:
+
+- What is a hypothesis?
+- What is a p-value?
+- A simple coin example
+- How is a p-value interpreted?
+- The significance level (alpha)
+- What a p-value is NOT
+- A machine learning example
+- Common mistakes engineers make
+
+Let's get started: [What is a p-value and how is it interpreted?](https://outcomeschool.com/blog/p-value)
 
 **Videos and more resources for Module 1:**
 
