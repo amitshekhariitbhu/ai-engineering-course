@@ -183,7 +183,7 @@ Let's get started.
 | 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 20      |
 | 11     | [Agentic Engineering and Agent Frameworks](#module-11-agentic-engineering-and-agent-frameworks)                                                    | 8       |
 | 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 19      |
-| 13     | [Evaluation and Observability](#module-13-evaluation-and-observability)                                                                            | 5       |
+| 13     | [Evaluation and Observability](#module-13-evaluation-and-observability)                                                                            | 6       |
 | 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 5       |
 | 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 10      |
 | 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 18      |
@@ -4598,8 +4598,9 @@ By the end of this module, we will be able to build an evaluation suite and trac
 1. [What is LLM Evaluation? Metrics, Benchmarks, and Methods Explained](https://outcomeschool.com/blog/llm-evaluation)
 2. [What is perplexity in a language model?](https://outcomeschool.com/blog/perplexity-in-language-models)
 3. [What is LLM as a Judge? How to Use an LLM to Evaluate LLM Outputs](https://outcomeschool.com/blog/llm-as-a-judge)
-4. [How to Evaluate AI Agents? Metrics, Methods, and Best Practices](https://outcomeschool.com/blog/ai-agent-evaluation)
-5. [What is AI Agent Observability? Traces, Spans, and Metrics Explained](https://outcomeschool.com/blog/ai-agent-observability)
+4. [How do you evaluate a RAG system?](https://outcomeschool.com/blog/rag-evaluation)
+5. [How to Evaluate AI Agents? Metrics, Methods, and Best Practices](https://outcomeschool.com/blog/ai-agent-evaluation)
+6. [What is AI Agent Observability? Traces, Spans, and Metrics Explained](https://outcomeschool.com/blog/ai-agent-observability)
 
 ---
 
@@ -4660,7 +4661,25 @@ We will cover the following:
 
 Let's get started: [What is LLM as a Judge? How to Use an LLM to Evaluate LLM Outputs](https://outcomeschool.com/blog/llm-as-a-judge)
 
-### 13.4 How to Evaluate AI Agents? Metrics, Methods, and Best Practices
+### 13.4 How do you evaluate a RAG system?
+
+In this blog, we will learn about how to evaluate a RAG system. We will also see why testing a few questions by hand is not enough, how to build a test set, how to measure the retrieval part with metrics like Recall@K and MRR, how to measure the answer part with Faithfulness and Answer Correctness, how an LLM can act as a judge, and how to use all of this to improve the system step by step.
+
+We will cover the following:
+
+- Why do we need to evaluate a RAG system?
+- The two parts we must evaluate
+- Building a test set
+- Evaluating the retrieval part
+- Evaluating the generation part
+- LLM-as-a-judge
+- The RAG Triad
+- Other things to measure
+- Putting it all together with an example
+
+Let's get started: [How do you evaluate a RAG system?](https://outcomeschool.com/blog/rag-evaluation)
+
+### 13.5 How to Evaluate AI Agents? Metrics, Methods, and Best Practices
 
 In this blog, we will learn about AI Agent Evaluation. We will also see why it is different from LLM Evaluation, the types of evaluation we can do, the key metrics we must track, the methods we can use, and the best practices to follow.
 
@@ -4684,7 +4703,7 @@ We will cover the following:
 
 Let's get started: [How to Evaluate AI Agents? Metrics, Methods, and Best Practices](https://outcomeschool.com/blog/ai-agent-evaluation)
 
-### 13.5 What is AI Agent Observability? Traces, Spans, and Metrics Explained
+### 13.6 What is AI Agent Observability? Traces, Spans, and Metrics Explained
 
 In this blog, we will learn about AI Agent Observability. We will also see why we need it, how it is different from normal software monitoring, what we must observe inside an agent, the key concepts like traces and spans, the metrics we must track, the tools we can use, and the best practices to follow.
 
