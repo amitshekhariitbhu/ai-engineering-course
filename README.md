@@ -130,7 +130,7 @@ In this AI Engineering Course, we will learn:
 - **Deep Learning:** gradient descent, backpropagation, cross-entropy, dropout, normalization, CNNs, RNNs, Graph Neural Networks, PyTorch, and TensorFlow.
 - **The Transformer architecture:** tokenization, BPE, embeddings, self attention, the math behind Q, K, and V, multi-head attention, causal masking, RoPE, and the feed-forward network.
 - **How LLMs generate text:** temperature, top-k and top-p sampling, greedy decoding and beam search, logprobs, constrained decoding, token streaming, the context window, and the lost in the middle problem.
-- **Modern LLM architecture:** Mixture of Experts (MoE), Grouped Query Attention (GQA), Multi-Head Latent Attention (MLA), sliding window attention, attention sinks, linear attention, Flash Attention, SwiGLU, and DeepSeek-V4.
+- **Modern LLM architecture:** Mixture of Experts (MoE), Grouped Query Attention (GQA), Multi-Head Latent Attention (MLA), sliding window attention, attention sinks, linear attention, Flash Attention, SwiGLU, Multi-Token Prediction (MTP), and DeepSeek-V4.
 - **Types of language models:** SLMs, Large Reasoning Models, Recursive Language Models, Diffusion Language Models, and System One Models.
 - **Fine-tuning and alignment:** fine-tuning, instruction tuning, LoRA, prefix tuning, knowledge distillation, model merging, continual learning, RLHF, InstructGPT, PPO, DPO, and GRPO.
 - **Prompt Engineering and Context Engineering:** in-context learning, chain-of-thought, self-consistency, tree of thoughts, prompt chaining, prompt caching, context compaction, and system prompts.
@@ -175,7 +175,7 @@ Let's get started.
 | 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 34      |
 | 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 18      |
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
-| 5      | [Modern LLM Architecture](#module-5-modern-llm-architecture)                                                                                       | 10      |
+| 5      | [Modern LLM Architecture](#module-5-modern-llm-architecture)                                                                                       | 11      |
 | 6      | [Types of Language Models](#module-6-types-of-language-models)                                                                                     | 5       |
 | 7      | [Training, Fine-Tuning, and Alignment](#module-7-training-fine-tuning-and-alignment)                                                               | 20      |
 | 8      | [Prompt Engineering and Context Engineering](#module-8-prompt-engineering-and-context-engineering)                                                 | 10      |
@@ -2235,7 +2235,8 @@ By the end of this module, we will be able to read the architecture section of a
 7. [How does Linear Attention work?](https://outcomeschool.com/blog/linear-attention)
 8. [What is Flash Attention and Why Is It So Fast?](https://outcomeschool.com/blog/decoding-flash-attention)
 9. [How does SwiGLU work?](https://outcomeschool.com/blog/swiglu)
-10. [What is DeepSeek-V4 and How Does It Work? Architecture Explained](https://outcomeschool.com/blog/decoding-deepseek-v4)
+10. [Multi-Token Prediction (MTP)](https://outcomeschool.com/blog/multi-token-prediction-mtp)
+11. [What is DeepSeek-V4 and How Does It Work? Architecture Explained](https://outcomeschool.com/blog/decoding-deepseek-v4)
 
 ---
 
@@ -2413,7 +2414,26 @@ We will cover the following:
 
 Let's get started: [How does SwiGLU work?](https://outcomeschool.com/blog/swiglu)
 
-### 5.10 What is DeepSeek-V4 and How Does It Work? Architecture Explained
+### 5.10 Multi-Token Prediction (MTP)
+
+In this blog, we will learn about Multi-Token Prediction (MTP), a way of training an LLM to guess several upcoming tokens at each position instead of only the very next token.
+
+We will cover the following:
+
+- How does a normal LLM learn?
+- The problem with predicting only the next token
+- What is Multi-Token Prediction?
+- How does MTP work during training?
+- Design 1: Parallel heads (Meta)
+- Design 2: Sequential modules (DeepSeek-V3)
+- How does MTP make generation faster?
+- MTP in code
+- Next-Token Prediction vs Multi-Token Prediction
+- Where MTP works well and where it fails
+
+Let's get started: [Multi-Token Prediction (MTP)](https://outcomeschool.com/blog/multi-token-prediction-mtp)
+
+### 5.11 What is DeepSeek-V4 and How Does It Work? Architecture Explained
 
 In this blog, we will learn about DeepSeek-V4, the new family of open Mixture-of-Experts language models that natively supports a one-million-token context with dramatically lower inference cost.
 
