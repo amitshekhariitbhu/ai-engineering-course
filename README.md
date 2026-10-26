@@ -189,7 +189,7 @@ Let's get started.
 | 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 22      |
 | 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 24      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
-| 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 36      |
+| 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 37      |
 | 20     | [Frontier Ideas in AI](#module-20-frontier-ideas-in-ai)                                                                                            | 4       |
 | 21     | [Prepare for AI Engineering Interviews](#module-21-prepare-for-ai-engineering-interviews)                                                          | 1       |
 
@@ -6922,7 +6922,8 @@ By the end of this module, we will be able to build a voice agent that speaks na
 33. [How do guardrails keep a voice agent safe on live calls?](https://outcomeschool.com/blog/voice-agent-guardrails)
 34. [How do you scale a voice AI agent to thousands of concurrent calls?](https://outcomeschool.com/blog/scaling-voice-agents)
 35. [How do you serve a speech LLM with low latency?](https://outcomeschool.com/blog/speech-llm-serving)
-36. [What drives the cost per minute of a voice AI agent?](https://outcomeschool.com/blog/voice-agent-cost-per-minute)
+36. [How does speculative decoding speed up speech token generation?](https://outcomeschool.com/blog/speculative-decoding-for-speech-tokens)
+37. [What drives the cost per minute of a voice AI agent?](https://outcomeschool.com/blog/voice-agent-cost-per-minute)
 
 ---
 
@@ -7668,7 +7669,26 @@ Let's get started: [How do you serve a speech LLM with low latency?](https://out
 
 ---
 
-### 19.36 What drives the cost per minute of a voice AI agent?
+### 19.36 How does speculative decoding speed up speech token generation?
+
+In this blog, we will learn about how speculative decoding speeds up speech token generation. We will also see why speech token generation is slow, how a draft model guesses and a main model verifies, why the normal checking rule struggles with speech tokens, how a tolerance rule fixes it, how draft heads can replace a separate draft model, and where it works well and where it fails.
+
+We will cover the following:
+
+- What are speech tokens?
+- Why is speech token generation slow?
+- What is speculative decoding?
+- How does speculative decoding work step by step?
+- Why does the normal checking rule struggle with speech tokens?
+- How does a tolerance rule fix it?
+- Draft heads instead of a separate draft model
+- Where it works well and where it fails
+
+Let's get started: [How does speculative decoding speed up speech token generation?](https://outcomeschool.com/blog/speculative-decoding-for-speech-tokens)
+
+---
+
+### 19.37 What drives the cost per minute of a voice AI agent?
 
 In this blog, we will learn about what drives the cost per minute of a voice AI agent. We will also see how a voice AI agent handles one call, how the five parts are charged and added up for one minute, why a longer call costs more per minute, which hidden things add to the bill, how speech-to-speech models are charged, and how to reduce the cost per minute.
 
