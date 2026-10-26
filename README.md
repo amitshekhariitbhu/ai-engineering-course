@@ -171,7 +171,7 @@ Let's get started.
 | Module | Topic                                                                                                                                              | Lessons |
 | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
 | 0      | [Must Know](#module-0-must-know)                                                                                                                   | 1       |
-| 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 37      |
+| 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 38      |
 | 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 34      |
 | 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 18      |
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
@@ -283,6 +283,7 @@ By the end of this module, we will know how a model learns from data, how we mea
 35. [How does learning to rank work?](https://outcomeschool.com/blog/learning-to-rank)
 36. [What is Explainable AI?](https://outcomeschool.com/blog/explainable-ai-xai)
 37. [What is a p-value and how is it interpreted?](https://outcomeschool.com/blog/p-value)
+38. [How does SMOTE handle imbalanced datasets?](https://outcomeschool.com/blog/smote-for-imbalanced-datasets)
 
 ---
 
@@ -927,6 +928,23 @@ We will cover the following:
 - Common mistakes engineers make
 
 Let's get started: [What is a p-value and how is it interpreted?](https://outcomeschool.com/blog/p-value)
+
+### 1.38 How does SMOTE handle imbalanced datasets?
+
+In this blog, we will learn about how SMOTE handles imbalanced datasets. We will also see what an imbalanced dataset is, why it is a problem, why the naive approach of copying examples fails, how SMOTE works step by step, a visual walkthrough of interpolation, and how to use SMOTE in code.
+
+We will cover the following:
+
+- What is an imbalanced dataset?
+- Why imbalanced datasets are a problem
+- What is SMOTE?
+- The naive approach and why it fails
+- How SMOTE works step by step
+- A visual walkthrough of interpolation
+- SMOTE in code
+- Important points to remember
+
+Let's get started: [How does SMOTE handle imbalanced datasets?](https://outcomeschool.com/blog/smote-for-imbalanced-datasets)
 
 **Videos and more resources for Module 1:**
 
