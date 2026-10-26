@@ -187,7 +187,7 @@ Let's get started.
 | 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 5       |
 | 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 11      |
 | 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 20      |
-| 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 23      |
+| 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 24      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
 | 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 35      |
 | 20     | [Frontier Ideas in AI](#module-20-frontier-ideas-in-ai)                                                                                            | 4       |
@@ -5883,6 +5883,7 @@ By the end of this module, we will understand how a voice agent holds a natural 
 21. [How do you train a turn detection model on conversation data?](https://outcomeschool.com/blog/turn-detection-model-training)
 22. [How does a full-duplex model learn to stay silent?](https://outcomeschool.com/blog/silence-in-full-duplex-models)
 23. [How do speech models predict backchannels like "mm-hmm"?](https://outcomeschool.com/blog/backchannel-prediction)
+24. [How does GRPO reinforcement learning improve a full-duplex speech model?](https://outcomeschool.com/blog/grpo-for-full-duplex-speech-models)
 
 ---
 
@@ -6353,6 +6354,28 @@ We will cover the following:
 - Where it works well and where it fails
 
 Let's get started: [How do speech models predict backchannels like "mm-hmm"?](https://outcomeschool.com/blog/backchannel-prediction)
+
+---
+
+### 17.24 How does GRPO reinforcement learning improve a full-duplex speech model?
+
+In this blog, we will learn about how GRPO reinforcement learning improves a full-duplex speech model. We will also see why normal training is not enough for timing, how GRPO compares a group of tries instead of judging each one alone, how simple timing rules become a reward, why plain GRPO damages the words the model says, how separating "when to speak" from "what to say" fixes it, and where this works well and where it fails.
+
+We will cover the following:
+
+- What is a full-duplex speech model?
+- Why normal training is not enough
+- What is reinforcement learning?
+- What is GRPO?
+- How GRPO works step by step
+- Turning good timing into a reward
+- The problem with plain GRPO
+- Separating when to speak from what to say
+- Staying close to the original model
+- What improves and what it costs
+- Where it works well and where it fails
+
+Let's get started: [How does GRPO reinforcement learning improve a full-duplex speech model?](https://outcomeschool.com/blog/grpo-for-full-duplex-speech-models)
 
 ---
 
