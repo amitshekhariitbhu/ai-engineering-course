@@ -171,7 +171,7 @@ Let's get started.
 | Module | Topic                                                                                                                                              | Lessons |
 | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
 | 0      | [Must Know](#module-0-must-know)                                                                                                                   | 1       |
-| 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 34      |
+| 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 35      |
 | 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 32      |
 | 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 18      |
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
@@ -279,7 +279,8 @@ By the end of this module, we will know how a model learns from data, how we mea
 31. [How does Semi-Supervised Learning work?](https://outcomeschool.com/blog/semi-supervised-learning)
 32. [How does Active Learning pick which data to label?](https://outcomeschool.com/blog/active-learning)
 33. [How does a Recommendation System work?](https://outcomeschool.com/blog/recommendation-system)
-34. [What is Explainable AI?](https://outcomeschool.com/blog/explainable-ai-xai)
+34. [How does learning to rank work?](https://outcomeschool.com/blog/learning-to-rank)
+35. [What is Explainable AI?](https://outcomeschool.com/blog/explainable-ai-xai)
 
 ---
 
@@ -856,7 +857,25 @@ We will cover the following:
 
 Let's get started: [How does a Recommendation System work?](https://outcomeschool.com/blog/recommendation-system)
 
-### 1.34 What is Explainable AI?
+### 1.34 How does learning to rank work?
+
+In this blog, we will learn about how learning to rank works. We will also see why ordering search results is hard, how a computer learns the best order from examples, and the main approaches used in real search systems.
+
+We will cover the following:
+
+- What is ranking?
+- Why simple sorting is not enough
+- What is learning to rank?
+- The training data we need
+- Features: how we describe each result
+- The three main approaches
+- A simple step-by-step example
+- How we measure if the ranking is good
+- Where learning to rank is used
+
+Let's get started: [How does learning to rank work?](https://outcomeschool.com/blog/learning-to-rank)
+
+### 1.35 What is Explainable AI?
 
 In this blog, we will learn about Explainable AI. We will also see the problem of the black box, why explanations are important, the difference between global and local explanations, the common methods, the accuracy and explainability trade-off, and where it is used.
 
