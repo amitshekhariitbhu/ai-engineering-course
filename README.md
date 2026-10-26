@@ -185,7 +185,7 @@ Let's get started.
 | 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 20      |
 | 13     | [Evaluation and Observability](#module-13-evaluation-and-observability)                                                                            | 6       |
 | 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 5       |
-| 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 10      |
+| 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 11      |
 | 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 20      |
 | 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 22      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
@@ -5078,6 +5078,7 @@ By the end of this module, we will know how models see images and how they gener
 8. [What are Variational Autoencoders (VAEs) and How Do They Work?](https://outcomeschool.com/blog/variational-autoencoders)
 9. [How does Super-Resolution work?](https://outcomeschool.com/blog/super-resolution)
 10. [How does text-to-video generation work?](https://outcomeschool.com/blog/text-to-video-generation)
+11. [How does NeRF (Neural Radiance Fields) work?](https://outcomeschool.com/blog/neural-radiance-fields-nerf)
 
 ---
 
@@ -5278,6 +5279,31 @@ We will cover the following:
 - Where it works well and where it fails
 
 Let's get started: [How does text-to-video generation work?](https://outcomeschool.com/blog/text-to-video-generation)
+
+### 15.11 How does NeRF (Neural Radiance Fields) work?
+
+In this blog, we will learn about how NeRF (Neural Radiance Fields) works. We will also see the problem NeRF solves, what a radiance field is, what goes into and comes out of its neural network, how volume rendering turns these answers into an image, how NeRF learns from photos, and where it works well and where it fails.
+
+We will cover the following:
+
+- What is NeRF?
+- The problem NeRF solves
+- The central idea behind NeRF
+- What is a radiance field?
+- What is a neural network here?
+- The 5D input and what it means
+- The two outputs: color and density
+- How NeRF builds an image: volume rendering
+- Sending rays into the scene
+- Sampling points along a ray
+- Mixing the points into one final color
+- How NeRF learns: training
+- Positional encoding and why we need it
+- The full flow of NeRF
+- Where NeRF is used
+- Limitations of NeRF
+
+Let's get started: [How does NeRF (Neural Radiance Fields) work?](https://outcomeschool.com/blog/neural-radiance-fields-nerf)
 
 ---
 
