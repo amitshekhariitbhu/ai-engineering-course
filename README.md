@@ -140,7 +140,7 @@ In this AI Engineering Course, we will learn:
 - **LLM Inference Engineering:** prefill vs decode, KV cache, paged attention, continuous batching, speculative decoding, Medusa, EAGLE, quantization, GGUF, llama.cpp, Ollama, vLLM, SGLang, and TensorRT-LLM.
 - **Evaluation and Observability:** LLM evaluation, LLM as a judge, AI agent evaluation, and agent observability.
 - **AI Safety and Security:** guardrails, prompt injection, jailbreaking, watermarking, and data poisoning.
-- **Multimodal AI and Generative Models:** Vision Transformers, image embeddings, diffusion models, GANs, and VAEs.
+- **Multimodal AI and Generative Models:** Vision Transformers, image embeddings, diffusion models, GANs, VAEs, and Super-Resolution.
 - **AI Infrastructure and System Design:** GPUs, CUDA kernels, TPUs, LPUs, cloud vs on-device deployment, model serving, LLM routing, and system design.
 - **Voice AI Agents:** voice agent architecture, turn-taking, barge-in, latency budgets, streaming TTS, voice agent system prompts, function calling in voice agents, and structured inputs in voice agents.
 - **Frontier Ideas in AI:** JEPA, world models, and recursive self-improvement.
@@ -185,7 +185,7 @@ Let's get started.
 | 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 19      |
 | 13     | [Evaluation and Observability](#module-13-evaluation-and-observability)                                                                            | 5       |
 | 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 5       |
-| 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 8       |
+| 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 9       |
 | 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 17      |
 | 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 19      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
@@ -4629,6 +4629,7 @@ By the end of this module, we will know how models see images and how they gener
 6. [How does flow matching train a generative model?](https://outcomeschool.com/blog/flow-matching)
 7. [What are Generative Adversarial Networks (GANs) and How Do They Work?](https://outcomeschool.com/blog/generative-adversarial-networks)
 8. [What are Variational Autoencoders (VAEs) and How Do They Work?](https://outcomeschool.com/blog/variational-autoencoders)
+9. [How does Super-Resolution work?](https://outcomeschool.com/blog/super-resolution)
 
 ---
 
@@ -4788,6 +4789,26 @@ We will cover the following:
 - Where Variational Autoencoders are used
 
 Let's get started: [What are Variational Autoencoders (VAEs) and How Do They Work?](https://outcomeschool.com/blog/variational-autoencoders)
+
+---
+
+### 15.9 How does Super-Resolution work?
+
+In this blog, we will learn about how Super-Resolution works. We will see why we need it, why the simple approach of just stretching an image fails, how a Super-Resolution model is trained to add real detail, and where it is used in the real world.
+
+We will cover the following:
+
+- What is Super-Resolution?
+- Why do we need Super-Resolution?
+- The naive approach and why it fails
+- How does Super-Resolution actually work?
+- Training a Super-Resolution model
+- A simple worked example
+- The loss function and what it teaches the model
+- A small code example
+- Real-world use cases of Super-Resolution
+
+Let's get started: [How does Super-Resolution work?](https://outcomeschool.com/blog/super-resolution)
 
 ---
 
