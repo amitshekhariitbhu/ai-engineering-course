@@ -189,7 +189,7 @@ Let's get started.
 | 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 17      |
 | 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 19      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
-| 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 18      |
+| 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 19      |
 | 20     | [Frontier Ideas in AI](#module-20-frontier-ideas-in-ai)                                                                                            | 3       |
 | 21     | [Prepare for AI Engineering Interviews](#module-21-prepare-for-ai-engineering-interviews)                                                          | 1       |
 
@@ -6118,6 +6118,7 @@ By the end of this module, we will be able to build a voice agent that speaks na
 16. [What metrics matter for a production voice agent?](https://outcomeschool.com/blog/voice-agent-metrics)
 17. [How do you debug a bad voice agent call with traces and recordings?](https://outcomeschool.com/blog/debugging-voice-agent-calls)
 18. [How do guardrails keep a voice agent safe on live calls?](https://outcomeschool.com/blog/voice-agent-guardrails)
+19. [How do you scale a voice AI agent to thousands of concurrent calls?](https://outcomeschool.com/blog/scaling-voice-agents)
 
 ---
 
@@ -6503,6 +6504,29 @@ We will cover the following:
 - Guardrails in code
 
 Let's get started: [How do guardrails keep a voice agent safe on live calls?](https://outcomeschool.com/blog/voice-agent-guardrails)
+
+---
+
+### 19.19 How do you scale a voice AI agent to thousands of concurrent calls?
+
+In this blog, we will learn about how we scale a voice AI agent to thousands of concurrent calls. We will also see why a voice call is different from a normal web request, how one worker handles a few calls, how a dispatcher sends each new call to the right worker, how we add and remove workers without dropping live calls, why the STT, LLM, and TTS services often become the limit, and how we test the whole system before real users arrive.
+
+We will cover the following:
+
+- What are concurrent calls?
+- Why is a voice call different from a web request?
+- The building block: a worker
+- How many calls can one worker handle?
+- The dispatcher: sending each call to the right worker
+- Scaling the workers up and down
+- Removing a worker without dropping live calls
+- The limits of STT, LLM, and TTS
+- Phone lines also have a limit
+- Keeping the call state outside the worker
+- Running in more than one region
+- Load testing before real users arrive
+
+Let's get started: [How do you scale a voice AI agent to thousands of concurrent calls?](https://outcomeschool.com/blog/scaling-voice-agents)
 
 ---
 
