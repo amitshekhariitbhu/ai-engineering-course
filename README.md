@@ -189,7 +189,7 @@ Let's get started.
 | 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 21      |
 | 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 24      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
-| 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 35      |
+| 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 36      |
 | 20     | [Frontier Ideas in AI](#module-20-frontier-ideas-in-ai)                                                                                            | 4       |
 | 21     | [Prepare for AI Engineering Interviews](#module-21-prepare-for-ai-engineering-interviews)                                                          | 1       |
 
@@ -6880,7 +6880,8 @@ By the end of this module, we will be able to build a voice agent that speaks na
 32. [How do you debug a bad voice agent call with traces and recordings?](https://outcomeschool.com/blog/debugging-voice-agent-calls)
 33. [How do guardrails keep a voice agent safe on live calls?](https://outcomeschool.com/blog/voice-agent-guardrails)
 34. [How do you scale a voice AI agent to thousands of concurrent calls?](https://outcomeschool.com/blog/scaling-voice-agents)
-35. [What drives the cost per minute of a voice AI agent?](https://outcomeschool.com/blog/voice-agent-cost-per-minute)
+35. [How do you serve a speech LLM with low latency?](https://outcomeschool.com/blog/speech-llm-serving)
+36. [What drives the cost per minute of a voice AI agent?](https://outcomeschool.com/blog/voice-agent-cost-per-minute)
 
 ---
 
@@ -7604,7 +7605,29 @@ Let's get started: [How do you scale a voice AI agent to thousands of concurrent
 
 ---
 
-### 19.35 What drives the cost per minute of a voice AI agent?
+### 19.35 How do you serve a speech LLM with low latency?
+
+In this blog, we will learn about how we serve a speech LLM with low latency. We will also see where the waiting time comes from in a voice conversation, how streaming the input and the output remove most of that waiting, how the server keeps the audio faster than real time, how it reuses the past conversation, how it handles a user who interrupts, and which trade-offs we must accept.
+
+We will cover the following:
+
+- What is a speech LLM?
+- What does low latency mean in a voice conversation?
+- Where does the waiting time come from?
+- Streaming the input while the user speaks
+- Detecting the end of the turn quickly
+- Getting the first audio out fast
+- Staying faster than real time
+- Reusing the conversation with the KV cache
+- Handling interruptions
+- Sending the audio over the network
+- The trade-offs we must accept
+
+Let's get started: [How do you serve a speech LLM with low latency?](https://outcomeschool.com/blog/speech-llm-serving)
+
+---
+
+### 19.36 What drives the cost per minute of a voice AI agent?
 
 In this blog, we will learn about what drives the cost per minute of a voice AI agent. We will also see how a voice AI agent handles one call, how the five parts are charged and added up for one minute, why a longer call costs more per minute, which hidden things add to the bill, how speech-to-speech models are charged, and how to reduce the cost per minute.
 
