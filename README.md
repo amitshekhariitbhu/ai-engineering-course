@@ -187,7 +187,7 @@ Let's get started.
 | 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 5       |
 | 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 10      |
 | 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 19      |
-| 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 20      |
+| 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 21      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
 | 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 31      |
 | 20     | [Frontier Ideas in AI](#module-20-frontier-ideas-in-ai)                                                                                            | 4       |
@@ -5672,6 +5672,7 @@ By the end of this module, we will understand how a voice agent holds a natural 
 18. [How does a voice agent handle the user and agent talking at the same time?](https://outcomeschool.com/blog/overlapping-speech-in-voice-agents)
 19. [How does a voice agent add its own backchannels like "okay" and "got it"?](https://outcomeschool.com/blog/agent-side-backchannels)
 20. [How does Voice Activity Projection (VAP) predict who speaks next?](https://outcomeschool.com/blog/voice-activity-projection-vap)
+21. [How do you train a turn detection model on conversation data?](https://outcomeschool.com/blog/turn-detection-model-training)
 
 ---
 
@@ -6078,6 +6079,28 @@ We will cover the following:
 - Where VAP works well and where it fails
 
 Let's get started: [How does Voice Activity Projection (VAP) predict who speaks next?](https://outcomeschool.com/blog/voice-activity-projection-vap)
+
+---
+
+### 17.21 How do you train a turn detection model on conversation data?
+
+In this blog, we will learn about how to train a turn detection model on conversation data. We will also see why waiting for silence is not enough, how we turn real conversations into "finished" and "not finished" examples, what the model sees as input, how the training works step by step, how we measure the model, and how it is used in a real voice AI.
+
+We will cover the following:
+
+- What is turn detection?
+- Why waiting for silence is not enough
+- What does the model learn to predict?
+- Collecting conversation data
+- Creating "finished" examples
+- Creating "not finished" examples
+- Adding context from the previous turn
+- Choosing the input: text or audio
+- Training the model
+- Picking the threshold and measuring the model
+- How the trained model is used in a voice AI
+
+Let's get started: [How do you train a turn detection model on conversation data?](https://outcomeschool.com/blog/turn-detection-model-training)
 
 ---
 
