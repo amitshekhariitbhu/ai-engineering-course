@@ -134,7 +134,7 @@ In this AI Engineering Course, we will learn:
 - **Types of language models:** SLMs, Large Reasoning Models, Recursive Language Models, Diffusion Language Models, and System One Models.
 - **Fine-tuning and alignment:** fine-tuning, instruction tuning, LoRA, prefix tuning, knowledge distillation, continual learning, RLHF, InstructGPT, PPO, DPO, and GRPO.
 - **Prompt Engineering and Context Engineering:** in-context learning, chain-of-thought, self-consistency, tree of thoughts, prompt chaining, prompt caching, context compaction, and system prompts.
-- **RAG and Vector Search:** vector databases, ANN search, semantic search, inverted index, BM25, hybrid search, rerankers, ColBERT, chunking, Contextual Retrieval, HyDE, query rewriting, multi-query retrieval, caching, Agentic RAG, GraphRAG, and Vectorless RAG.
+- **RAG and Vector Search:** vector databases, ANN search, HNSW, semantic search, inverted index, BM25, hybrid search, rerankers, ColBERT, chunking, Contextual Retrieval, HyDE, query rewriting, multi-query retrieval, caching, Agentic RAG, GraphRAG, and Vectorless RAG.
 - **AI Agents:** function calling, the agent loop, ReAct, Plan-and-Execute, Reflection, memory, MCP, Agent Skills, multi-agent systems, SubAgents, orchestration, computer-use agents, browser agents, human-in-the-loop agents, and deep research agents.
 - **Agentic Engineering:** harness engineering, loop engineering, graph engineering, LangChain, LangGraph, Claude Code, and Cursor.
 - **LLM Inference Engineering:** prefill vs decode, KV cache, paged attention, continuous batching, speculative decoding, Medusa, EAGLE, quantization, GGUF, llama.cpp, Ollama, vLLM, SGLang, and TensorRT-LLM.
@@ -179,7 +179,7 @@ Let's get started.
 | 6      | [Types of Language Models](#module-6-types-of-language-models)                                                                                     | 5       |
 | 7      | [Training, Fine-Tuning, and Alignment](#module-7-training-fine-tuning-and-alignment)                                                               | 18      |
 | 8      | [Prompt Engineering and Context Engineering](#module-8-prompt-engineering-and-context-engineering)                                                 | 10      |
-| 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 21      |
+| 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 22      |
 | 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 20      |
 | 11     | [Agentic Engineering and Agent Frameworks](#module-11-agentic-engineering-and-agent-frameworks)                                                    | 8       |
 | 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 19      |
@@ -2946,23 +2946,24 @@ By the end of this module, we will be able to build a production-grade RAG pipel
 2. [How does Cosine Similarity work?](https://outcomeschool.com/blog/cosine-similarity)
 3. [How does a Vector Database work?](https://outcomeschool.com/blog/how-does-a-vector-database-work)
 4. [How does Approximate Nearest Neighbor (ANN) search work?](https://outcomeschool.com/blog/how-does-approximate-nearest-neighbor-ann-search-work)
-5. [How does Semantic Search work?](https://outcomeschool.com/blog/how-does-semantic-search-work)
-6. [How does an Inverted Index work?](https://outcomeschool.com/blog/inverted-index)
-7. [How does BM25 work?](https://outcomeschool.com/blog/bm25)
-8. [How do sparse and dense embeddings differ?](https://outcomeschool.com/blog/sparse-vs-dense-embeddings)
-9. [How does Hybrid Search work?](https://outcomeschool.com/blog/how-does-hybrid-search-work)
-10. [How does a Reranker work?](https://outcomeschool.com/blog/how-does-a-reranker-work)
-11. [What is ColBERT? Late Interaction Retrieval Explained](https://outcomeschool.com/blog/decoding-colbert)
-12. [How does RAG work?](https://outcomeschool.com/blog/retrieval-augmented-generation-rag)
-13. [How to Chunk Documents for RAG? Chunking Strategies Explained](https://outcomeschool.com/blog/chunking-strategies-for-rag)
-14. [How does Contextual Retrieval work?](https://outcomeschool.com/blog/how-does-contextual-retrieval-work)
-15. [How does HyDE work in RAG?](https://outcomeschool.com/blog/how-does-hyde-work)
-16. [How do Query Rewriting and Multi-Query Retrieval work?](https://outcomeschool.com/blog/how-do-query-rewriting-and-multi-query-retrieval-work)
-17. [How does an Embedding Cache work?](https://outcomeschool.com/blog/how-does-an-embedding-cache-work)
-18. [How does Semantic Caching work?](https://outcomeschool.com/blog/how-does-semantic-caching-work)
-19. [What is Agentic RAG? How It Works and When to Use It](https://outcomeschool.com/blog/agentic-rag)
-20. [What is GraphRAG? How Knowledge Graphs Improve RAG](https://outcomeschool.com/blog/graphrag)
-21. [What is Vectorless RAG? RAG Without Embeddings or a Vector Database](https://outcomeschool.com/blog/vectorless-rag)
+5. [How does HNSW work?](https://outcomeschool.com/blog/hierarchical-navigable-small-world-hnsw)
+6. [How does Semantic Search work?](https://outcomeschool.com/blog/how-does-semantic-search-work)
+7. [How does an Inverted Index work?](https://outcomeschool.com/blog/inverted-index)
+8. [How does BM25 work?](https://outcomeschool.com/blog/bm25)
+9. [How do sparse and dense embeddings differ?](https://outcomeschool.com/blog/sparse-vs-dense-embeddings)
+10. [How does Hybrid Search work?](https://outcomeschool.com/blog/how-does-hybrid-search-work)
+11. [How does a Reranker work?](https://outcomeschool.com/blog/how-does-a-reranker-work)
+12. [What is ColBERT? Late Interaction Retrieval Explained](https://outcomeschool.com/blog/decoding-colbert)
+13. [How does RAG work?](https://outcomeschool.com/blog/retrieval-augmented-generation-rag)
+14. [How to Chunk Documents for RAG? Chunking Strategies Explained](https://outcomeschool.com/blog/chunking-strategies-for-rag)
+15. [How does Contextual Retrieval work?](https://outcomeschool.com/blog/how-does-contextual-retrieval-work)
+16. [How does HyDE work in RAG?](https://outcomeschool.com/blog/how-does-hyde-work)
+17. [How do Query Rewriting and Multi-Query Retrieval work?](https://outcomeschool.com/blog/how-do-query-rewriting-and-multi-query-retrieval-work)
+18. [How does an Embedding Cache work?](https://outcomeschool.com/blog/how-does-an-embedding-cache-work)
+19. [How does Semantic Caching work?](https://outcomeschool.com/blog/how-does-semantic-caching-work)
+20. [What is Agentic RAG? How It Works and When to Use It](https://outcomeschool.com/blog/agentic-rag)
+21. [What is GraphRAG? How Knowledge Graphs Improve RAG](https://outcomeschool.com/blog/graphrag)
+22. [What is Vectorless RAG? RAG Without Embeddings or a Vector Database](https://outcomeschool.com/blog/vectorless-rag)
 
 ---
 
@@ -3051,7 +3052,29 @@ We will cover the following:
 
 Let's get started: [How does Approximate Nearest Neighbor (ANN) search work?](https://outcomeschool.com/blog/how-does-approximate-nearest-neighbor-ann-search-work)
 
-### 9.5 How does Semantic Search work?
+### 9.5 How does HNSW work?
+
+In this blog, we will learn about how HNSW works. We will also see why checking every vector is too slow, how a graph of neighbors and layers borrowed from the skip list make search fast, how HNSW searches and adds vectors step by step, what the settings M, efConstruction, and efSearch control, and where it works well and where it fails.
+
+We will cover the following:
+
+- What is similarity search?
+- The problem: checking every vector is too slow
+- What is Approximate Nearest Neighbor search?
+- Idea 1: A graph of neighbors
+- The problem with a single graph
+- Idea 2: Layers, borrowed from the skip list
+- What is HNSW?
+- How does search work in HNSW?
+- How does HNSW add a new vector?
+- The important settings: M, efConstruction, and efSearch
+- HNSW in code
+- Brute force vs HNSW
+- Where HNSW works well and where it fails
+
+Let's get started: [How does HNSW work?](https://outcomeschool.com/blog/hierarchical-navigable-small-world-hnsw)
+
+### 9.6 How does Semantic Search work?
 
 In this blog, we will learn about how Semantic Search works. We will also see why we need it, how it actually works step by step, and where it is used in real systems like search engines, AI assistants, and recommendations.
 
@@ -3070,7 +3093,7 @@ We will cover the following:
 
 Let's get started: [How does Semantic Search work?](https://outcomeschool.com/blog/how-does-semantic-search-work)
 
-### 9.6 How does an Inverted Index work?
+### 9.7 How does an Inverted Index work?
 
 In this blog, we will learn about how an inverted index works. We will also see why search engines need it, how it is built step by step, how a search query uses it, how it handles multiple words and phrases, and where it is used in the real world.
 
@@ -3089,7 +3112,7 @@ We will cover the following:
 
 Let's get started: [How does an Inverted Index work?](https://outcomeschool.com/blog/inverted-index)
 
-### 9.7 How does BM25 work?
+### 9.8 How does BM25 work?
 
 In this blog, we will learn about how BM25 works. We will also see why simple word counting fails, how BM25 rewards rare words using IDF, how it limits a repeated word using saturation, how it treats long and short documents fairly using length normalization, a complete worked example with Python code, and where BM25 works well and where it fails.
 
@@ -3110,7 +3133,7 @@ We will cover the following:
 
 Let's get started: [How does BM25 work?](https://outcomeschool.com/blog/bm25)
 
-### 9.8 How do sparse and dense embeddings differ?
+### 9.9 How do sparse and dense embeddings differ?
 
 In this blog, we will learn about Sparse Embeddings vs Dense Embeddings. We will also see how they differ from each other, how each one decides that two things match, where each one wins and fails, how each one is stored and searched, learned sparse embeddings, hybrid search, and when to use which one.
 
@@ -3128,7 +3151,7 @@ We will cover the following:
 
 Let's get started: [How do sparse and dense embeddings differ?](https://outcomeschool.com/blog/sparse-vs-dense-embeddings)
 
-### 9.9 How does Hybrid Search work?
+### 9.10 How does Hybrid Search work?
 
 In this blog, we will learn about how Hybrid Search works. We will also see why we need it, the two kinds of search it combines, how their results are merged together, and where it is used in real systems like RAG.
 
@@ -3147,7 +3170,7 @@ We will cover the following:
 
 Let's get started: [How does Hybrid Search work?](https://outcomeschool.com/blog/how-does-hybrid-search-work)
 
-### 9.10 How does a Reranker work?
+### 9.11 How does a Reranker work?
 
 In this blog, we will learn about how a Reranker works. We will also see where it sits in a search and RAG pipeline, why we need it, and how it makes our answers more accurate.
 
@@ -3166,7 +3189,7 @@ We will cover the following:
 
 Let's get started: [How does a Reranker work?](https://outcomeschool.com/blog/how-does-a-reranker-work)
 
-### 9.11 What is ColBERT? Late Interaction Retrieval Explained
+### 9.12 What is ColBERT? Late Interaction Retrieval Explained
 
 In this blog, we are going to learn about ColBERT, a retrieval method that keeps the fine-grained, word-by-word matching of a slow BERT reranker but makes it fast enough to search millions of passages, using a clever trick called late interaction.
 
@@ -3191,7 +3214,7 @@ We will cover the following:
 
 Let's get started: [What is ColBERT? Late Interaction Retrieval Explained](https://outcomeschool.com/blog/decoding-colbert)
 
-### 9.12 How does RAG work?
+### 9.13 How does RAG work?
 
 In this blog, we will learn about how RAG works. We will also see why a plain LLM is not enough, how indexing, embeddings, retrieval, and generation work together, a complete walkthrough of the full flow, and why RAG works so well.
 
@@ -3209,7 +3232,7 @@ We will cover the following:
 
 Let's get started: [How does RAG work?](https://outcomeschool.com/blog/retrieval-augmented-generation-rag)
 
-### 9.13 How to Chunk Documents for RAG? Chunking Strategies Explained
+### 9.14 How to Chunk Documents for RAG? Chunking Strategies Explained
 
 In this blog, we will learn about Chunking Strategies for RAG, the art of cutting a big document into smaller pieces so that an AI system can find the right piece at the right time. We will also see what RAG is, why chunking is needed at all, what happens when we chunk badly, the most useful chunking strategies one by one, how to pick the chunk size and the overlap, and where each strategy works well and where it fails.
 
@@ -3236,7 +3259,7 @@ We will cover the following:
 
 Let's get started: [How to Chunk Documents for RAG? Chunking Strategies Explained](https://outcomeschool.com/blog/chunking-strategies-for-rag)
 
-### 9.14 How does Contextual Retrieval work?
+### 9.15 How does Contextual Retrieval work?
 
 In this blog, we will learn about how Contextual Retrieval works. It is a way to improve RAG by adding a short note to every chunk of a document before we store it. The note explains where the chunk comes from, so the system can find the right chunk even when the chunk alone does not say enough.
 
@@ -3257,7 +3280,7 @@ We will cover the following:
 
 Let's get started: [How does Contextual Retrieval work?](https://outcomeschool.com/blog/how-does-contextual-retrieval-work)
 
-### 9.15 How does HyDE work in RAG?
+### 9.16 How does HyDE work in RAG?
 
 In this blog, we will learn about how HyDE works in RAG, which is the clever trick of searching with a fake answer. We will also see why searching with the plain question is weak, why a fake answer searches better, how HyDE works step by step with a worked example, and when to use it in the real world.
 
@@ -3278,7 +3301,7 @@ We will cover the following:
 
 Let's get started: [How does HyDE work in RAG?](https://outcomeschool.com/blog/how-does-hyde-work)
 
-### 9.16 How do Query Rewriting and Multi-Query Retrieval work?
+### 9.17 How do Query Rewriting and Multi-Query Retrieval work?
 
 In this blog, we will learn about how Query Rewriting and Multi-Query Retrieval work, which are two simple ways to improve the search step of a RAG system. We will also see why the user's question is often not a good search query, how Reciprocal Rank Fusion (RRF) merges the results of many searches, and when to use which one.
 
@@ -3299,7 +3322,7 @@ We will cover the following:
 
 Let's get started: [How do Query Rewriting and Multi-Query Retrieval work?](https://outcomeschool.com/blog/how-do-query-rewriting-and-multi-query-retrieval-work)
 
-### 9.17 How does an Embedding Cache work?
+### 9.18 How does an Embedding Cache work?
 
 In this blog, we will learn about how an Embedding Cache works. We will also see what an embedding is, why an Embedding Cache saves us a lot of money and time, how the cache key is built, and where it is used in real systems like RAG and semantic search.
 
@@ -3319,7 +3342,7 @@ We will cover the following:
 
 Let's get started: [How does an Embedding Cache work?](https://outcomeschool.com/blog/how-does-an-embedding-cache-work)
 
-### 9.18 How does Semantic Caching work?
+### 9.19 How does Semantic Caching work?
 
 In this blog, we will learn about how Semantic Caching works. We will also see why traditional caching falls short for AI apps, how Semantic Caching uses embeddings and similarity to reuse past answers, and how setting the right threshold makes it work in the real world.
 
@@ -3338,7 +3361,7 @@ We will cover the following:
 
 Let's get started: [How does Semantic Caching work?](https://outcomeschool.com/blog/how-does-semantic-caching-work)
 
-### 9.19 What is Agentic RAG? How It Works and When to Use It
+### 9.20 What is Agentic RAG? How It Works and When to Use It
 
 In this blog, we will learn about Agentic RAG - what it is, why standard RAG falls short, the agentic RAG loop, the three building blocks, the common patterns, when to use it, and the limitations to keep in mind.
 
@@ -3362,7 +3385,7 @@ Let's get started: [What is Agentic RAG? How It Works and When to Use It](https:
 
 Watch the video: [Agentic RAG Explained](https://www.youtube.com/watch?v=6nSegpuWJVw)
 
-### 9.20 What is GraphRAG? How Knowledge Graphs Improve RAG
+### 9.21 What is GraphRAG? How Knowledge Graphs Improve RAG
 
 In this blog, we will learn about GraphRAG and how it improves retrieval by using a knowledge graph along with [vector search](https://outcomeschool.com/blog/how-does-a-vector-database-work).
 
@@ -3380,7 +3403,7 @@ We will cover the following:
 
 Let's get started: [What is GraphRAG? How Knowledge Graphs Improve RAG](https://outcomeschool.com/blog/graphrag)
 
-### 9.21 What is Vectorless RAG? RAG Without Embeddings or a Vector Database
+### 9.22 What is Vectorless RAG? RAG Without Embeddings or a Vector Database
 
 In this blog, we will learn about Vectorless RAG, a way of answering questions from our own documents without converting those documents into numbers and without using any vector database. We will also see how the normal RAG works, why the vector part creates problems, how a Vectorless RAG system reads a document the way a human reads a book, how the tree structure and the search happen step by step, what the advantages and disadvantages are, and when to use which one.
 
@@ -6729,7 +6752,7 @@ Yes. Module 10 and Module 11 of this AI Engineering Course cover AI Agents in de
 
 ### Does this AI Engineering Course cover RAG?
 
-Yes. Module 9 of this AI Engineering Course covers RAG from the basics to the advanced: embedding models, vector databases, ANN search, semantic search, inverted index, BM25, hybrid search, rerankers, ColBERT, chunking strategies, Contextual Retrieval, HyDE, query rewriting, multi-query retrieval, embedding cache, semantic caching, Agentic RAG, GraphRAG, and Vectorless RAG.
+Yes. Module 9 of this AI Engineering Course covers RAG from the basics to the advanced: embedding models, vector databases, ANN search, HNSW, semantic search, inverted index, BM25, hybrid search, rerankers, ColBERT, chunking strategies, Contextual Retrieval, HyDE, query rewriting, multi-query retrieval, embedding cache, semantic caching, Agentic RAG, GraphRAG, and Vectorless RAG.
 
 ### Does this AI Engineering Course cover LLM Inference Optimization?
 
