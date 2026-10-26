@@ -186,7 +186,7 @@ Let's get started.
 | 13     | [Evaluation and Observability](#module-13-evaluation-and-observability)                                                                            | 6       |
 | 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 5       |
 | 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 11      |
-| 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 20      |
+| 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 21      |
 | 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 24      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
 | 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 35      |
@@ -5471,12 +5471,13 @@ By the end of this module, we will be able to design an AI system end to end, fr
 12. [How does a feature store work?](https://outcomeschool.com/blog/feature-store)
 13. [How do data drift and concept drift differ?](https://outcomeschool.com/blog/data-drift-vs-concept-drift)
 14. [How does shadow deployment work?](https://outcomeschool.com/blog/shadow-deployment)
-15. [Android TensorFlow Lite Machine Learning Example](https://outcomeschool.com/blog/android-tensorflow-lite-machine-learning-example)
-16. [What is LLM Routing? How to Send Each Query to the Right LLM](https://outcomeschool.com/blog/llm-routing)
-17. [How does an LLM Gateway work?](https://outcomeschool.com/blog/llm-gateway)
-18. [What is System Design?](https://outcomeschool.com/blog/system-design)
-19. [HTTP Request vs HTTP Long-Polling vs WebSocket vs Server-Sent Events](https://outcomeschool.com/blog/http-request-long-polling-websocket-sse)
-20. [How do Voice And Video Call Work?](https://outcomeschool.com/blog/voice-and-video-call)
+15. [How do LLMOps and MLOps differ?](https://outcomeschool.com/blog/llmops-vs-mlops)
+16. [Android TensorFlow Lite Machine Learning Example](https://outcomeschool.com/blog/android-tensorflow-lite-machine-learning-example)
+17. [What is LLM Routing? How to Send Each Query to the Right LLM](https://outcomeschool.com/blog/llm-routing)
+18. [How does an LLM Gateway work?](https://outcomeschool.com/blog/llm-gateway)
+19. [What is System Design?](https://outcomeschool.com/blog/system-design)
+20. [HTTP Request vs HTTP Long-Polling vs WebSocket vs Server-Sent Events](https://outcomeschool.com/blog/http-request-long-polling-websocket-sse)
+21. [How do Voice And Video Call Work?](https://outcomeschool.com/blog/voice-and-video-call)
 
 ---
 
@@ -5759,13 +5760,31 @@ We will cover the following:
 
 Let's get started: [How does shadow deployment work?](https://outcomeschool.com/blog/shadow-deployment)
 
-### 16.15 Android TensorFlow Lite Machine Learning Example
+### 16.15 How do LLMOps and MLOps differ?
+
+In this blog, we will learn about how LLMOps and MLOps differ. We will also see what MLOps does at each step of the life of a model, what LLMOps does at each step of the life of an LLM app, why MLOps is not enough for LLMs, where the two overlap, and when to use which one.
+
+We will cover the following:
+
+- What is MLOps?
+- The life of a model in MLOps
+- What is LLMOps?
+- The life of an LLM app in LLMOps
+- Why MLOps is not enough for LLMs
+- Where MLOps and LLMOps overlap
+- Same problem, two different fixes
+- MLOps vs LLMOps: the differences
+- When to use which one
+
+Let's get started: [How do LLMOps and MLOps differ?](https://outcomeschool.com/blog/llmops-vs-mlops)
+
+### 16.16 Android TensorFlow Lite Machine Learning Example
 
 In this blog, we will see Android TensorFlow Lite Machine Learning example.
 
 Let's get started: [Android TensorFlow Lite Machine Learning Example](https://outcomeschool.com/blog/android-tensorflow-lite-machine-learning-example)
 
-### 16.16 What is LLM Routing? How to Send Each Query to the Right LLM
+### 16.17 What is LLM Routing? How to Send Each Query to the Right LLM
 
 In this blog, we will learn about LLM Routing, why it matters, and how to send each user query to the right LLM based on cost, latency, and quality.
 
@@ -5784,7 +5803,7 @@ We will cover the following:
 
 Let's get started: [What is LLM Routing? How to Send Each Query to the Right LLM](https://outcomeschool.com/blog/llm-routing)
 
-### 16.17 How does an LLM Gateway work?
+### 16.18 How does an LLM Gateway work?
 
 In this blog, we will learn about how an LLM Gateway works. We will also see the problem we face when many apps talk to many LLM providers directly, what happens to a request step by step inside the gateway, how routing, fallback, caching, rate limiting, and cost tracking work, a simple example with code, and when we need a gateway and when we do not.
 
@@ -5809,7 +5828,7 @@ Let's get started: [How does an LLM Gateway work?](https://outcomeschool.com/blo
 
 **Supporting lessons for AI System Design:**
 
-### 16.18 What is System Design?
+### 16.19 What is System Design?
 
 In this blog, we will learn what is System Design.
 
@@ -5821,7 +5840,7 @@ We will cover the following:
 
 Let's get started: [What is System Design?](https://outcomeschool.com/blog/system-design)
 
-### 16.19 HTTP Request vs HTTP Long-Polling vs WebSocket vs Server-Sent Events
+### 16.20 HTTP Request vs HTTP Long-Polling vs WebSocket vs Server-Sent Events
 
 In this blog, we are going to learn the **HTTP Request** vs **Http Long-Polling** vs **WebSocket** vs **Server-Sent Events(SSE)**.
 
@@ -5835,7 +5854,7 @@ We will cover the following:
 
 Let's get started: [HTTP Request vs HTTP Long-Polling vs WebSocket vs Server-Sent Events](https://outcomeschool.com/blog/http-request-long-polling-websocket-sse)
 
-### 16.20 How do Voice And Video Call Work?
+### 16.21 How do Voice And Video Call Work?
 
 This blog is all about how voice and video call works on a high level.
 
