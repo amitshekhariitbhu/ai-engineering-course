@@ -189,7 +189,7 @@ Let's get started.
 | 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 17      |
 | 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 19      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
-| 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 17      |
+| 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 18      |
 | 20     | [Frontier Ideas in AI](#module-20-frontier-ideas-in-ai)                                                                                            | 3       |
 | 21     | [Prepare for AI Engineering Interviews](#module-21-prepare-for-ai-engineering-interviews)                                                          | 1       |
 
@@ -6102,6 +6102,7 @@ By the end of this module, we will be able to build a voice agent that speaks na
 15. [How do simulated callers test a voice agent automatically?](https://outcomeschool.com/blog/simulated-caller-testing)
 16. [What metrics matter for a production voice agent?](https://outcomeschool.com/blog/voice-agent-metrics)
 17. [How do you debug a bad voice agent call with traces and recordings?](https://outcomeschool.com/blog/debugging-voice-agent-calls)
+18. [How do guardrails keep a voice agent safe on live calls?](https://outcomeschool.com/blog/voice-agent-guardrails)
 
 ---
 
@@ -6467,6 +6468,26 @@ We will cover the following:
 - Turning a bad call into a test
 
 Let's get started: [How do you debug a bad voice agent call with traces and recordings?](https://outcomeschool.com/blog/debugging-voice-agent-calls)
+
+---
+
+### 19.18 How do guardrails keep a voice agent safe on live calls?
+
+In this blog, we will learn about how guardrails keep a voice agent safe on live calls. We will also see why a live call is harder to protect than a chat, where the guardrails sit in the voice pipeline, how input, output, and action guardrails work, how they stay fast enough for a real conversation, and what the agent does when a guardrail stops something.
+
+We will cover the following:
+
+- What are guardrails in a voice agent?
+- Why is a live call harder to protect?
+- Where do guardrails sit in the voice pipeline?
+- Input guardrails
+- Output guardrails
+- Action guardrails
+- How do guardrails stay fast?
+- What happens when a guardrail stops something?
+- Guardrails in code
+
+Let's get started: [How do guardrails keep a voice agent safe on live calls?](https://outcomeschool.com/blog/voice-agent-guardrails)
 
 ---
 
