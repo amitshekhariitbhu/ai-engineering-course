@@ -177,7 +177,7 @@ Let's get started.
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
 | 5      | [Modern LLM Architecture](#module-5-modern-llm-architecture)                                                                                       | 11      |
 | 6      | [Types of Language Models](#module-6-types-of-language-models)                                                                                     | 5       |
-| 7      | [Training, Fine-Tuning, and Alignment](#module-7-training-fine-tuning-and-alignment)                                                               | 20      |
+| 7      | [Training, Fine-Tuning, and Alignment](#module-7-training-fine-tuning-and-alignment)                                                               | 21      |
 | 8      | [Prompt Engineering and Context Engineering](#module-8-prompt-engineering-and-context-engineering)                                                 | 10      |
 | 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 23      |
 | 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 21      |
@@ -2625,6 +2625,7 @@ By the end of this module, we will know when to fine-tune, how LoRA makes it che
 18. [What is Reward Hacking in Reinforcement Learning and How Do We Prevent It?](https://outcomeschool.com/blog/reward-hacking)
 19. [What is RLAIF? Reinforcement Learning from AI Feedback Explained](https://outcomeschool.com/blog/reinforcement-learning-from-ai-feedback-rlaif)
 20. [What is Reinforcement Learning with Verifiable Rewards (RLVR)?](https://outcomeschool.com/blog/reinforcement-learning-with-verifiable-rewards-rlvr)
+21. [What is AI alignment?](https://outcomeschool.com/blog/ai-alignment)
 
 ---
 
@@ -3018,6 +3019,27 @@ We will cover the following:
 - RLHF vs RLVR
 
 Let's get started: [What is Reinforcement Learning with Verifiable Rewards (RLVR)?](https://outcomeschool.com/blog/reinforcement-learning-with-verifiable-rewards-rlvr)
+
+### 7.21 What is AI alignment?
+
+In this blog, we will learn about AI alignment, the work of making an AI model do what people actually want it to do, and not just what they literally told it to do. We will also see why it is so hard to describe what we want, how reward hacking happens, the difference between outer and inner alignment, how alignment is done today with RLHF and Constitutional AI, the side effects it brings, and how we check and decide what "aligned" means.
+
+We will cover the following:
+
+- What is AI alignment?
+- The three gaps
+- What is reward hacking?
+- Outer alignment vs inner alignment
+- How is alignment done today?
+- What is RLHF?
+- What is Constitutional AI?
+- Alignment at the application layer
+- Side effects of alignment
+- What is scalable oversight?
+- How do we evaluate alignment?
+- Aligned with whom?
+
+Let's get started: [What is AI alignment?](https://outcomeschool.com/blog/ai-alignment)
 
 > **Note:** We have now learned how LLMs are trained, fine-tuned, and aligned. If you want to learn these in a more practical and in-depth way with me in live classes, check out our **paid** live program: [AI and Machine Learning](https://outcomeschool.com/program/ai-and-machine-learning) at Outcome School.
 
