@@ -187,7 +187,7 @@ Let's get started.
 | 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 5       |
 | 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 11      |
 | 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 20      |
-| 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 22      |
+| 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 23      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
 | 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 31      |
 | 20     | [Frontier Ideas in AI](#module-20-frontier-ideas-in-ai)                                                                                            | 4       |
@@ -5740,6 +5740,7 @@ By the end of this module, we will understand how a voice agent holds a natural 
 20. [How does Voice Activity Projection (VAP) predict who speaks next?](https://outcomeschool.com/blog/voice-activity-projection-vap)
 21. [How do you train a turn detection model on conversation data?](https://outcomeschool.com/blog/turn-detection-model-training)
 22. [How does a full-duplex model learn to stay silent?](https://outcomeschool.com/blog/silence-in-full-duplex-models)
+23. [How do speech models predict backchannels like "mm-hmm"?](https://outcomeschool.com/blog/backchannel-prediction)
 
 ---
 
@@ -6190,6 +6191,26 @@ We will cover the following:
 - Where it works well and where it fails
 
 Let's get started: [How does a full-duplex model learn to stay silent?](https://outcomeschool.com/blog/silence-in-full-duplex-models)
+
+---
+
+### 17.23 How do speech models predict backchannels like "mm-hmm"?
+
+In this blog, we will learn about how speech models predict backchannels like "mm-hmm". We will also see what a backchannel is, why a voice assistant needs it, which clues in our voice signal a backchannel moment, how a model learns from real conversations by predicting who will speak next, how it decides the right moment and the right sound, and where it works well and where it fails.
+
+We will cover the following:
+
+- What is a backchannel?
+- Why does a voice assistant need backchannels?
+- The difference between a backchannel and taking the turn
+- The clues hidden in a speaker's voice
+- How a model learns from real conversations
+- Predicting the future of the conversation
+- Deciding when and what to say
+- How full-duplex models learn backchannels
+- Where it works well and where it fails
+
+Let's get started: [How do speech models predict backchannels like "mm-hmm"?](https://outcomeschool.com/blog/backchannel-prediction)
 
 ---
 
