@@ -172,7 +172,7 @@ Let's get started.
 | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
 | 0      | [Must Know](#module-0-must-know)                                                                                                                   | 1       |
 | 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 34      |
-| 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 30      |
+| 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 31      |
 | 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 18      |
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
 | 5      | [Modern LLM Architecture](#module-5-modern-llm-architecture)                                                                                       | 8       |
@@ -914,9 +914,10 @@ By the end of this module, we will be able to explain how a neural network train
 25. [How does a face recognition system work?](https://outcomeschool.com/blog/face-recognition)
 26. [What is a Recurrent Neural Network (RNN)?](https://outcomeschool.com/blog/recurrent-neural-network)
 27. [How do LSTM and GRU work?](https://outcomeschool.com/blog/lstm-and-gru)
-28. [How does OCR with Deep Learning work?](https://outcomeschool.com/blog/optical-character-recognition-ocr)
-29. [How does PyTorch work?](https://outcomeschool.com/blog/how-does-pytorch-work)
-30. [How Does The Machine Learning Library TensorFlow Work?](https://outcomeschool.com/blog/how-does-the-machine-learning-library-tensorflow-work)
+28. [What is Teacher Forcing in Sequence Models?](https://outcomeschool.com/blog/teacher-forcing)
+29. [How does OCR with Deep Learning work?](https://outcomeschool.com/blog/optical-character-recognition-ocr)
+30. [How does PyTorch work?](https://outcomeschool.com/blog/how-does-pytorch-work)
+31. [How Does The Machine Learning Library TensorFlow Work?](https://outcomeschool.com/blog/how-does-the-machine-learning-library-tensorflow-work)
 
 ---
 
@@ -1396,7 +1397,22 @@ We will cover the following:
 
 Let's get started: [How do LSTM and GRU work?](https://outcomeschool.com/blog/lstm-and-gru)
 
-### 2.28 How does OCR with Deep Learning work?
+### 2.28 What is Teacher Forcing in Sequence Models?
+
+In this blog, we will learn about Teacher Forcing in Sequence Models. We will also see how sequence models generate output, why training them is hard, how teacher forcing works with a step-by-step example, what exposure bias is, and how scheduled sampling reduces it.
+
+We will cover the following:
+
+- How sequence models generate output
+- The problem during training
+- What is teacher forcing?
+- A step-by-step example
+- The catch: exposure bias
+- Scheduled sampling, a middle ground
+
+Let's get started: [What is Teacher Forcing in Sequence Models?](https://outcomeschool.com/blog/teacher-forcing)
+
+### 2.29 How does OCR with Deep Learning work?
 
 In this blog, we will learn about how OCR with Deep Learning works. We will also see why we need it, why the old way failed, how the full pipeline detects and recognizes text one character at a time, how the model is trained, and where OCR is used in the real world.
 
@@ -1415,7 +1431,7 @@ We will cover the following:
 
 Let's get started: [How does OCR with Deep Learning work?](https://outcomeschool.com/blog/optical-character-recognition-ocr)
 
-### 2.29 How does PyTorch work?
+### 2.30 How does PyTorch work?
 
 In this blog, we will learn about how PyTorch works. We will also see what a tensor is, how the computation graph and autograd work together to train a model, and why PyTorch uses the GPU to become one of the most popular tools in the real world.
 
@@ -1432,7 +1448,7 @@ We will cover the following:
 
 Let's get started: [How does PyTorch work?](https://outcomeschool.com/blog/how-does-pytorch-work)
 
-### 2.30 How Does The Machine Learning Library TensorFlow Work?
+### 2.31 How Does The Machine Learning Library TensorFlow Work?
 
 In this blog, we will learn how the Machine Learning library TensorFlow works.
 
