@@ -185,7 +185,7 @@ Let's get started.
 | 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 20      |
 | 13     | [Evaluation and Observability](#module-13-evaluation-and-observability)                                                                            | 6       |
 | 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 5       |
-| 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 11      |
+| 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 12      |
 | 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 22      |
 | 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 24      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
@@ -5221,6 +5221,7 @@ By the end of this module, we will know how models see images and how they gener
 9. [How does Super-Resolution work?](https://outcomeschool.com/blog/super-resolution)
 10. [How does text-to-video generation work?](https://outcomeschool.com/blog/text-to-video-generation)
 11. [How does NeRF (Neural Radiance Fields) work?](https://outcomeschool.com/blog/neural-radiance-fields-nerf)
+12. [How does deepfake detection spot AI-generated video?](https://outcomeschool.com/blog/deepfake-detection)
 
 ---
 
@@ -5446,6 +5447,28 @@ We will cover the following:
 - Limitations of NeRF
 
 Let's get started: [How does NeRF (Neural Radiance Fields) work?](https://outcomeschool.com/blog/neural-radiance-fields-nerf)
+
+### 15.12 How does deepfake detection spot AI-generated video?
+
+In this blog, we will learn about how deepfake detection spots AI-generated video. We will also see what a deepfake is, the clues that detectors look for, how a detector is trained, why deepfake detection is so hard, and where it is used.
+
+We will cover the following:
+
+- What is a deepfake?
+- Why deepfakes are a problem
+- The basic idea behind deepfake detection
+- Clue 1: Strange faces and blinking
+- Clue 2: Lighting and shadows that do not match
+- Clue 3: The face and the edges do not blend
+- Clue 4: Lips and sound that do not match
+- Clue 5: The heartbeat hidden in the skin
+- Clue 6: Fingerprints left by the AI
+- How a detector is trained
+- A simple step-by-step walkthrough
+- Why deepfake detection is so hard
+- Where deepfake detection is used
+
+Let's get started: [How does deepfake detection spot AI-generated video?](https://outcomeschool.com/blog/deepfake-detection)
 
 ---
 
