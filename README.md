@@ -187,7 +187,7 @@ Let's get started.
 | 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 5       |
 | 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 10      |
 | 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 19      |
-| 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 19      |
+| 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 20      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
 | 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 31      |
 | 20     | [Frontier Ideas in AI](#module-20-frontier-ideas-in-ai)                                                                                            | 4       |
@@ -5631,6 +5631,7 @@ By the end of this module, we will understand how a voice agent holds a natural 
 17. [How does a voice agent recover from a false interruption?](https://outcomeschool.com/blog/false-interruption-recovery)
 18. [How does a voice agent handle the user and agent talking at the same time?](https://outcomeschool.com/blog/overlapping-speech-in-voice-agents)
 19. [How does a voice agent add its own backchannels like "okay" and "got it"?](https://outcomeschool.com/blog/agent-side-backchannels)
+20. [How does Voice Activity Projection (VAP) predict who speaks next?](https://outcomeschool.com/blog/voice-activity-projection-vap)
 
 ---
 
@@ -6016,6 +6017,27 @@ We will cover the following:
 - Where it works well and where it fails
 
 Let's get started: [How does a voice agent add its own backchannels like "okay" and "got it"?](https://outcomeschool.com/blog/agent-side-backchannels)
+
+---
+
+### 17.20 How does Voice Activity Projection (VAP) predict who speaks next?
+
+In this blog, we will learn about how Voice Activity Projection (VAP) predicts who speaks next. We will also see why turn-taking is hard for a voice AI, why waiting for silence is not enough, how VAP turns the future into 256 patterns, how the model is built and trained without any human labels, how those patterns become decisions like "speak now" or "keep listening", and where it works well and where it fails.
+
+We will cover the following:
+
+- The problem of turn-taking
+- Why waiting for silence is not enough
+- What is Voice Activity Projection?
+- How VAP describes the future
+- The 256 possible futures
+- How the VAP model is built
+- How VAP is trained without labels
+- From predictions to decisions
+- A step-by-step example
+- Where VAP works well and where it fails
+
+Let's get started: [How does Voice Activity Projection (VAP) predict who speaks next?](https://outcomeschool.com/blog/voice-activity-projection-vap)
 
 ---
 
