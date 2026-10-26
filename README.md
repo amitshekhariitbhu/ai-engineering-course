@@ -143,7 +143,7 @@ In this AI Engineering Course, we will learn:
 - **Multimodal AI and Generative Models:** Vision Transformers, image embeddings, diffusion models, GANs, VAEs, and Super-Resolution.
 - **AI Infrastructure and System Design:** GPUs, CUDA kernels, TPUs, LPUs, cloud vs on-device deployment, model serving, LLM routing, and system design.
 - **Voice AI Agents:** voice agent architecture, turn-taking, barge-in, latency budgets, streaming TTS, voice agent system prompts, function calling in voice agents, and structured inputs in voice agents.
-- **Frontier Ideas in AI:** JEPA, world models, and recursive self-improvement.
+- **Frontier Ideas in AI:** JEPA, world models, recursive self-improvement, and mechanistic interpretability.
 - **AI Engineering interview preparation.**
 
 ## Prerequisites for This AI Engineering Course
@@ -190,7 +190,7 @@ Let's get started.
 | 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 19      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
 | 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 23      |
-| 20     | [Frontier Ideas in AI](#module-20-frontier-ideas-in-ai)                                                                                            | 3       |
+| 20     | [Frontier Ideas in AI](#module-20-frontier-ideas-in-ai)                                                                                            | 4       |
 | 21     | [Prepare for AI Engineering Interviews](#module-21-prepare-for-ai-engineering-interviews)                                                          | 1       |
 
 ## AI Engineering Learning Path
@@ -6750,6 +6750,7 @@ By the end of this module, we will understand where AI research is heading next.
 1. [What is Joint Embedding Predictive Architecture (JEPA) and How Does It Work?](https://outcomeschool.com/blog/joint-embedding-predictive-architecture-jepa)
 2. [How do World Models work?](https://outcomeschool.com/blog/how-do-world-models-work)
 3. [What is Recursive Self-Improvement (RSI)?](https://outcomeschool.com/blog/what-is-recursive-self-improvement-rsi)
+4. [How does Mechanistic Interpretability work?](https://outcomeschool.com/blog/mechanistic-interpretability)
 
 ---
 
@@ -6813,6 +6814,27 @@ We will cover the following:
 - Recursive Self-Improvement vs Normal Training
 
 Let's get started: [What is Recursive Self-Improvement (RSI)?](https://outcomeschool.com/blog/what-is-recursive-self-improvement-rsi)
+
+### 20.4 How does Mechanistic Interpretability work?
+
+In this blog, we will learn about how Mechanistic Interpretability works. We will also see why a neural network is called a black box, what features and circuits mean, why one neuron often does many jobs, how sparse autoencoders pull ideas apart, how researchers test their guesses by changing the insides of a model, and where this field works well and where it still fails.
+
+We will cover the following:
+
+- What is a neural network?
+- The black box problem
+- What is Mechanistic Interpretability?
+- Features: the ideas inside the model
+- Circuits: how features connect
+- The problem: one neuron, many jobs
+- Superposition: why it happens
+- Sparse Autoencoders: pulling ideas apart
+- Testing our guesses with interventions
+- A real example: induction heads
+- The full workflow
+- Where it works well and where it fails
+
+Let's get started: [How does Mechanistic Interpretability work?](https://outcomeschool.com/blog/mechanistic-interpretability)
 
 ---
 
