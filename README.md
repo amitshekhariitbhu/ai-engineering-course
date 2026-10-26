@@ -127,7 +127,7 @@ This AI Engineering Course is for:
 In this AI Engineering Course, we will learn:
 
 - **Machine Learning foundations:** supervised, unsupervised, and reinforcement learning, loss functions, regularization, precision and recall.
-- **Deep Learning:** gradient descent, backpropagation, cross-entropy, dropout, normalization, CNNs, RNNs, PyTorch, and TensorFlow.
+- **Deep Learning:** gradient descent, backpropagation, cross-entropy, dropout, normalization, CNNs, RNNs, Graph Neural Networks, PyTorch, and TensorFlow.
 - **The Transformer architecture:** tokenization, BPE, embeddings, self attention, the math behind Q, K, and V, multi-head attention, causal masking, RoPE, and the feed-forward network.
 - **How LLMs generate text:** temperature, top-k and top-p sampling, greedy decoding and beam search, logprobs, constrained decoding, token streaming, the context window, and the lost in the middle problem.
 - **Modern LLM architecture:** Mixture of Experts (MoE), Grouped Query Attention (GQA), Multi-Head Latent Attention (MLA), sliding window attention, attention sinks, Flash Attention, SwiGLU, and DeepSeek-V4.
@@ -172,7 +172,7 @@ Let's get started.
 | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
 | 0      | [Must Know](#module-0-must-know)                                                                                                                   | 1       |
 | 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 36      |
-| 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 32      |
+| 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 33      |
 | 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 18      |
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
 | 5      | [Modern LLM Architecture](#module-5-modern-llm-architecture)                                                                                       | 9       |
@@ -955,8 +955,9 @@ By the end of this module, we will be able to explain how a neural network train
 28. [How do LSTM and GRU work?](https://outcomeschool.com/blog/lstm-and-gru)
 29. [What is Teacher Forcing in Sequence Models?](https://outcomeschool.com/blog/teacher-forcing)
 30. [How does OCR with Deep Learning work?](https://outcomeschool.com/blog/optical-character-recognition-ocr)
-31. [How does PyTorch work?](https://outcomeschool.com/blog/how-does-pytorch-work)
-32. [How Does The Machine Learning Library TensorFlow Work?](https://outcomeschool.com/blog/how-does-the-machine-learning-library-tensorflow-work)
+31. [What is a graph neural network?](https://outcomeschool.com/blog/graph-neural-network-gnn)
+32. [How does PyTorch work?](https://outcomeschool.com/blog/how-does-pytorch-work)
+33. [How Does The Machine Learning Library TensorFlow Work?](https://outcomeschool.com/blog/how-does-the-machine-learning-library-tensorflow-work)
 
 ---
 
@@ -1493,7 +1494,23 @@ We will cover the following:
 
 Let's get started: [How does OCR with Deep Learning work?](https://outcomeschool.com/blog/optical-character-recognition-ocr)
 
-### 2.31 How does PyTorch work?
+### 2.31 What is a graph neural network?
+
+In this blog, we will learn about Graph Neural Networks. We will also see what a graph is, what nodes and edges are, why we need a Graph Neural Network, how it learns through message passing, and where we use it.
+
+We will cover the following:
+
+- What is a graph?
+- What are nodes and edges?
+- Why do we need a Graph Neural Network?
+- What is a Graph Neural Network?
+- How does a Graph Neural Network learn?
+- Message passing explained step by step
+- Where do we use Graph Neural Networks?
+
+Let's get started: [What is a graph neural network?](https://outcomeschool.com/blog/graph-neural-network-gnn)
+
+### 2.32 How does PyTorch work?
 
 In this blog, we will learn about how PyTorch works. We will also see what a tensor is, how the computation graph and autograd work together to train a model, and why PyTorch uses the GPU to become one of the most popular tools in the real world.
 
@@ -1510,7 +1527,7 @@ We will cover the following:
 
 Let's get started: [How does PyTorch work?](https://outcomeschool.com/blog/how-does-pytorch-work)
 
-### 2.32 How Does The Machine Learning Library TensorFlow Work?
+### 2.33 How Does The Machine Learning Library TensorFlow Work?
 
 In this blog, we will learn how the Machine Learning library TensorFlow works.
 
