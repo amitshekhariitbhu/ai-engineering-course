@@ -171,7 +171,7 @@ Let's get started.
 | Module | Topic                                                                                                                                              | Lessons |
 | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
 | 0      | [Must Know](#module-0-must-know)                                                                                                                   | 1       |
-| 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 39      |
+| 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 40      |
 | 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 34      |
 | 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 18      |
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
@@ -285,6 +285,7 @@ By the end of this module, we will know how a model learns from data, how we mea
 37. [What is a p-value and how is it interpreted?](https://outcomeschool.com/blog/p-value)
 38. [How does SMOTE handle imbalanced datasets?](https://outcomeschool.com/blog/smote-for-imbalanced-datasets)
 39. [How does domain adaptation work?](https://outcomeschool.com/blog/domain-adaptation)
+40. [How does a Hidden Markov Model work?](https://outcomeschool.com/blog/hidden-markov-model-hmm)
 
 ---
 
@@ -969,6 +970,25 @@ We will cover the following:
 - Common challenges
 
 Let's get started: [How does domain adaptation work?](https://outcomeschool.com/blog/domain-adaptation)
+
+### 1.40 How does a Hidden Markov Model work?
+
+In this blog, we will learn about how a Hidden Markov Model works. We will also see the hidden states and the visible observations, the three parts of an HMM, the three questions it answers, how the Forward, Backward, and Viterbi algorithms work, and where we use HMMs.
+
+We will cover the following:
+
+- What is a Hidden Markov Model?
+- Why do we need a Hidden Markov Model?
+- The two worlds: states and observations
+- The three parts of an HMM
+- A complete real-world example
+- The three questions an HMM answers
+- The Forward algorithm
+- The Backward algorithm
+- The Viterbi algorithm
+- Where do we use HMMs?
+
+Let's get started: [How does a Hidden Markov Model work?](https://outcomeschool.com/blog/hidden-markov-model-hmm)
 
 **Videos and more resources for Module 1:**
 
