@@ -172,7 +172,7 @@ Let's get started.
 | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
 | 0      | [Must Know](#module-0-must-know)                                                                                                                   | 1       |
 | 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 34      |
-| 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 31      |
+| 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 32      |
 | 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 18      |
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
 | 5      | [Modern LLM Architecture](#module-5-modern-llm-architecture)                                                                                       | 8       |
@@ -906,18 +906,19 @@ By the end of this module, we will be able to explain how a neural network train
 17. [What is KL Divergence? The Math Explained Step by Step](https://outcomeschool.com/blog/kl-divergence)
 18. [What is Dropout in Neural Networks and How Does It Work?](https://outcomeschool.com/blog/dropout-in-neural-networks)
 19. [How does early stopping work?](https://outcomeschool.com/blog/early-stopping)
-20. [Batch Normalization vs Layer Normalization](https://outcomeschool.com/blog/batch-normalization-vs-layer-normalization)
-21. [What is RMSNorm? Root Mean Square Layer Normalization Explained](https://outcomeschool.com/blog/rmsnorm-root-mean-square-layer-normalization)
-22. [Convolutional Neural Networks](https://outcomeschool.com/blog/convolutional-neural-network-cnn)
-23. [How does Object Detection work?](https://outcomeschool.com/blog/object-detection)
-24. [How does Semantic Segmentation work?](https://outcomeschool.com/blog/semantic-segmentation)
-25. [How does a face recognition system work?](https://outcomeschool.com/blog/face-recognition)
-26. [What is a Recurrent Neural Network (RNN)?](https://outcomeschool.com/blog/recurrent-neural-network)
-27. [How do LSTM and GRU work?](https://outcomeschool.com/blog/lstm-and-gru)
-28. [What is Teacher Forcing in Sequence Models?](https://outcomeschool.com/blog/teacher-forcing)
-29. [How does OCR with Deep Learning work?](https://outcomeschool.com/blog/optical-character-recognition-ocr)
-30. [How does PyTorch work?](https://outcomeschool.com/blog/how-does-pytorch-work)
-31. [How Does The Machine Learning Library TensorFlow Work?](https://outcomeschool.com/blog/how-does-the-machine-learning-library-tensorflow-work)
+20. [Hyperparameter tuning](https://outcomeschool.com/blog/hyperparameter-tuning)
+21. [Batch Normalization vs Layer Normalization](https://outcomeschool.com/blog/batch-normalization-vs-layer-normalization)
+22. [What is RMSNorm? Root Mean Square Layer Normalization Explained](https://outcomeschool.com/blog/rmsnorm-root-mean-square-layer-normalization)
+23. [Convolutional Neural Networks](https://outcomeschool.com/blog/convolutional-neural-network-cnn)
+24. [How does Object Detection work?](https://outcomeschool.com/blog/object-detection)
+25. [How does Semantic Segmentation work?](https://outcomeschool.com/blog/semantic-segmentation)
+26. [How does a face recognition system work?](https://outcomeschool.com/blog/face-recognition)
+27. [What is a Recurrent Neural Network (RNN)?](https://outcomeschool.com/blog/recurrent-neural-network)
+28. [How do LSTM and GRU work?](https://outcomeschool.com/blog/lstm-and-gru)
+29. [What is Teacher Forcing in Sequence Models?](https://outcomeschool.com/blog/teacher-forcing)
+30. [How does OCR with Deep Learning work?](https://outcomeschool.com/blog/optical-character-recognition-ocr)
+31. [How does PyTorch work?](https://outcomeschool.com/blog/how-does-pytorch-work)
+32. [How Does The Machine Learning Library TensorFlow Work?](https://outcomeschool.com/blog/how-does-the-machine-learning-library-tensorflow-work)
 
 ---
 
@@ -1253,7 +1254,30 @@ We will cover the following:
 
 Let's get started: [How does early stopping work?](https://outcomeschool.com/blog/early-stopping)
 
-### 2.20 Batch Normalization vs Layer Normalization
+### 2.20 Hyperparameter tuning
+
+In this blog, we will learn about Hyperparameter Tuning. We will also see what a hyperparameter is and how it differs from a parameter, how we measure it with a validation set and cross-validation, how it connects with overfitting and underfitting, how methods like Grid Search, Random Search, Bayesian Optimization, and Hyperband work, the best practices we must follow, and where tuning is used in the real world.
+
+We will cover the following:
+
+- What is a parameter?
+- What is a hyperparameter?
+- Parameters vs Hyperparameters
+- Examples of common hyperparameters
+- The validation set and cross-validation
+- Connection with overfitting and underfitting
+- Grid Search
+- Random Search
+- Bayesian Optimization
+- Hyperband and early stopping
+- Comparison of search methods
+- A small code example with GridSearchCV
+- Best practices
+- Real-world applications
+
+Let's get started: [Hyperparameter tuning](https://outcomeschool.com/blog/hyperparameter-tuning)
+
+### 2.21 Batch Normalization vs Layer Normalization
 
 In this blog, we are going to learn about Batch Normalization vs Layer Normalization. We will also see how Batch Normalization and Layer Normalization differ from each other and when to use which one.
 
@@ -1268,7 +1292,7 @@ We will cover the following:
 
 Let's get started: [Batch Normalization vs Layer Normalization](https://outcomeschool.com/blog/batch-normalization-vs-layer-normalization)
 
-### 2.21 What is RMSNorm? Root Mean Square Layer Normalization Explained
+### 2.22 What is RMSNorm? Root Mean Square Layer Normalization Explained
 
 In this blog, we will learn about RMSNorm, a faster and simpler alternative to [Layer Normalization](https://outcomeschool.com/blog/batch-normalization-vs-layer-normalization) that powers most modern Large Language Models like Llama, Mistral, Gemma, Qwen, PaLM, and DeepSeek.
 
@@ -1286,7 +1310,7 @@ We will cover the following:
 
 Let's get started: [What is RMSNorm? Root Mean Square Layer Normalization Explained](https://outcomeschool.com/blog/rmsnorm-root-mean-square-layer-normalization)
 
-### 2.22 Convolutional Neural Networks
+### 2.23 Convolutional Neural Networks
 
 In this blog, we will learn about Convolutional Neural Networks. We will also see why a normal neural network struggles with images, how a filter slides over an image to find patterns, what feature maps, stride, padding, and pooling are, how many layers work together to go from edges to whole objects, how to write a small CNN in code, and where CNNs work well and where they fail.
 
@@ -1309,7 +1333,7 @@ We will cover the following:
 
 Let's get started: [Convolutional Neural Networks](https://outcomeschool.com/blog/convolutional-neural-network-cnn)
 
-### 2.23 How does Object Detection work?
+### 2.24 How does Object Detection work?
 
 In this blog, we will learn about how Object Detection works. We will also see why the naive approach fails, how modern detection uses bounding boxes, anchor boxes, and confidence scores, how Non-Maximum Suppression and IoU clean up the extra boxes, how the model learns through training, and where object detection is used in the real world.
 
@@ -1331,7 +1355,7 @@ We will cover the following:
 
 Let's get started: [How does Object Detection work?](https://outcomeschool.com/blog/object-detection)
 
-### 2.24 How does Semantic Segmentation work?
+### 2.25 How does Semantic Segmentation work?
 
 In this blog, we will learn about how Semantic Segmentation works. We will also see how it differs from Image Classification and Object Detection, why we need it, how an encoder and a decoder label every pixel in an image, how the model learns, and where it is used in the real world.
 
@@ -1348,7 +1372,7 @@ We will cover the following:
 
 Let's get started: [How does Semantic Segmentation work?](https://outcomeschool.com/blog/semantic-segmentation)
 
-### 2.25 How does a face recognition system work?
+### 2.26 How does a face recognition system work?
 
 In this blog, we will learn about how a Face Recognition system works. We will also see how the system finds and aligns a face, how it turns the face into a faceprint, how it compares two faceprints, how it learns, the difference between one-to-one and one-to-many matching, and where it works well and where it fails.
 
@@ -1366,13 +1390,13 @@ We will cover the following:
 
 Let's get started: [How does a face recognition system work?](https://outcomeschool.com/blog/face-recognition)
 
-### 2.26 What is a Recurrent Neural Network (RNN)?
+### 2.27 What is a Recurrent Neural Network (RNN)?
 
 In this blog, we will learn about the Recurrent Neural Network.
 
 Let's get started: [What is a Recurrent Neural Network (RNN)?](https://outcomeschool.com/blog/recurrent-neural-network)
 
-### 2.27 How do LSTM and GRU work?
+### 2.28 How do LSTM and GRU work?
 
 In this blog, we will learn about how LSTM and GRU work. We will also see how a simple Recurrent Neural Network reads a sequence and why it forgets things, what gates are, how the three gates of an LSTM work together, how a GRU does the same job with fewer gates, how to use both in code, and when to use which one.
 
@@ -1397,7 +1421,7 @@ We will cover the following:
 
 Let's get started: [How do LSTM and GRU work?](https://outcomeschool.com/blog/lstm-and-gru)
 
-### 2.28 What is Teacher Forcing in Sequence Models?
+### 2.29 What is Teacher Forcing in Sequence Models?
 
 In this blog, we will learn about Teacher Forcing in Sequence Models. We will also see how sequence models generate output, why training them is hard, how teacher forcing works with a step-by-step example, what exposure bias is, and how scheduled sampling reduces it.
 
@@ -1412,7 +1436,7 @@ We will cover the following:
 
 Let's get started: [What is Teacher Forcing in Sequence Models?](https://outcomeschool.com/blog/teacher-forcing)
 
-### 2.29 How does OCR with Deep Learning work?
+### 2.30 How does OCR with Deep Learning work?
 
 In this blog, we will learn about how OCR with Deep Learning works. We will also see why we need it, why the old way failed, how the full pipeline detects and recognizes text one character at a time, how the model is trained, and where OCR is used in the real world.
 
@@ -1431,7 +1455,7 @@ We will cover the following:
 
 Let's get started: [How does OCR with Deep Learning work?](https://outcomeschool.com/blog/optical-character-recognition-ocr)
 
-### 2.30 How does PyTorch work?
+### 2.31 How does PyTorch work?
 
 In this blog, we will learn about how PyTorch works. We will also see what a tensor is, how the computation graph and autograd work together to train a model, and why PyTorch uses the GPU to become one of the most popular tools in the real world.
 
@@ -1448,7 +1472,7 @@ We will cover the following:
 
 Let's get started: [How does PyTorch work?](https://outcomeschool.com/blog/how-does-pytorch-work)
 
-### 2.31 How Does The Machine Learning Library TensorFlow Work?
+### 2.32 How Does The Machine Learning Library TensorFlow Work?
 
 In this blog, we will learn how the Machine Learning library TensorFlow works.
 
