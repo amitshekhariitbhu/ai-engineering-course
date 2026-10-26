@@ -133,7 +133,7 @@ In this AI Engineering Course, we will learn:
 - **Modern LLM architecture:** Mixture of Experts (MoE), Grouped Query Attention (GQA), sliding window attention, attention sinks, Flash Attention, SwiGLU, and DeepSeek-V4.
 - **Types of language models:** SLMs, Large Reasoning Models, Recursive Language Models, Diffusion Language Models, and System One Models.
 - **Fine-tuning and alignment:** fine-tuning, instruction tuning, LoRA, prefix tuning, knowledge distillation, continual learning, RLHF, InstructGPT, PPO, DPO, and GRPO.
-- **Prompt Engineering and Context Engineering:** in-context learning, chain-of-thought, tree of thoughts, prompt chaining, prompt caching, context compaction, and system prompts.
+- **Prompt Engineering and Context Engineering:** in-context learning, chain-of-thought, self-consistency, tree of thoughts, prompt chaining, prompt caching, context compaction, and system prompts.
 - **RAG and Vector Search:** vector databases, ANN search, semantic search, inverted index, BM25, hybrid search, rerankers, ColBERT, chunking, Contextual Retrieval, HyDE, query rewriting, multi-query retrieval, caching, Agentic RAG, GraphRAG, and Vectorless RAG.
 - **AI Agents:** function calling, the agent loop, ReAct, Plan-and-Execute, Reflection, memory, MCP, Agent Skills, multi-agent systems, SubAgents, orchestration, computer-use agents, browser agents, human-in-the-loop agents, and deep research agents.
 - **Agentic Engineering:** harness engineering, loop engineering, graph engineering, LangChain, LangGraph, Claude Code, and Cursor.
@@ -178,7 +178,7 @@ Let's get started.
 | 5      | [Modern LLM Architecture](#module-5-modern-llm-architecture)                                                                                       | 8       |
 | 6      | [Types of Language Models](#module-6-types-of-language-models)                                                                                     | 5       |
 | 7      | [Training, Fine-Tuning, and Alignment](#module-7-training-fine-tuning-and-alignment)                                                               | 18      |
-| 8      | [Prompt Engineering and Context Engineering](#module-8-prompt-engineering-and-context-engineering)                                                 | 9       |
+| 8      | [Prompt Engineering and Context Engineering](#module-8-prompt-engineering-and-context-engineering)                                                 | 10      |
 | 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 21      |
 | 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 20      |
 | 11     | [Agentic Engineering and Agent Frameworks](#module-11-agentic-engineering-and-agent-frameworks)                                                    | 8       |
@@ -2715,12 +2715,13 @@ By the end of this module, we will be able to design prompts and contexts that m
 1. [How does Prompt Engineering work?](https://outcomeschool.com/blog/prompt-engineering)
 2. [How does In-Context Learning work?](https://outcomeschool.com/blog/in-context-learning)
 3. [How does Chain-of-Thought (CoT) Prompting work?](https://outcomeschool.com/blog/how-does-chain-of-thought-prompting-work)
-4. [How does Tree of Thoughts work?](https://outcomeschool.com/blog/how-does-tree-of-thoughts-work)
-5. [How does Prompt Chaining work?](https://outcomeschool.com/blog/how-does-prompt-chaining-work)
-6. [How does Prompt Caching work?](https://outcomeschool.com/blog/how-does-prompt-caching-work)
-7. [What is Context Engineering?](https://outcomeschool.com/blog/context-engineering)
-8. [How does context compaction work?](https://outcomeschool.com/blog/how-does-context-compaction-work)
-9. [How does the System Prompt work?](https://outcomeschool.com/blog/system-prompt)
+4. [How does Self-Consistency Prompting work?](https://outcomeschool.com/blog/self-consistency-prompting)
+5. [How does Tree of Thoughts work?](https://outcomeschool.com/blog/how-does-tree-of-thoughts-work)
+6. [How does Prompt Chaining work?](https://outcomeschool.com/blog/how-does-prompt-chaining-work)
+7. [How does Prompt Caching work?](https://outcomeschool.com/blog/how-does-prompt-caching-work)
+8. [What is Context Engineering?](https://outcomeschool.com/blog/context-engineering)
+9. [How does context compaction work?](https://outcomeschool.com/blog/how-does-context-compaction-work)
+10. [How does the System Prompt work?](https://outcomeschool.com/blog/system-prompt)
 
 ---
 
@@ -2779,7 +2780,27 @@ We will cover the following:
 
 Let's get started: [How does Chain-of-Thought (CoT) Prompting work?](https://outcomeschool.com/blog/how-does-chain-of-thought-prompting-work)
 
-### 8.4 How does Tree of Thoughts work?
+### 8.4 How does Self-Consistency Prompting work?
+
+In this blog, we will learn about how Self-Consistency Prompting works. We will also see why a single answer from an LLM can be wrong, how self-consistency samples many different reasoning paths with Chain-of-Thought and temperature, how the majority vote picks the final answer, how to write it in code, and where it works well and where it fails.
+
+We will cover the following:
+
+- The problem with a single answer
+- What is Chain-of-Thought prompting?
+- What is temperature?
+- What is Self-Consistency Prompting?
+- How does Self-Consistency Prompting work?
+- A step-by-step example
+- Why does voting work?
+- Self-Consistency Prompting in code
+- How many answers should we sample?
+- Where it works well and where it fails
+- Greedy Chain-of-Thought vs Self-Consistency
+
+Let's get started: [How does Self-Consistency Prompting work?](https://outcomeschool.com/blog/self-consistency-prompting)
+
+### 8.5 How does Tree of Thoughts work?
 
 In this blog, we will learn about how Tree of Thoughts works. We will also see the problem with the single straight path of Chain of Thought, how Tree of Thoughts lets the model explore many reasoning paths, judge them, and go back from a bad step, and where it works well and where it fails.
 
@@ -2801,7 +2822,7 @@ We will cover the following:
 
 Let's get started: [How does Tree of Thoughts work?](https://outcomeschool.com/blog/how-does-tree-of-thoughts-work)
 
-### 8.5 How does Prompt Chaining work?
+### 8.6 How does Prompt Chaining work?
 
 In this blog, we will learn about how Prompt Chaining works. We will also see why we need it, how it works step by step by passing the output of one prompt into the next, and where it is used in the real world to solve bigger tasks reliably.
 
@@ -2820,7 +2841,7 @@ We will cover the following:
 
 Let's get started: [How does Prompt Chaining work?](https://outcomeschool.com/blog/how-does-prompt-chaining-work)
 
-### 8.6 How does Prompt Caching work?
+### 8.7 How does Prompt Caching work?
 
 In this blog, we will learn about how Prompt Caching works. We will also see why we need it, how it actually works inside a large language model, and where it is used in real systems like AI assistants and agents.
 
@@ -2839,7 +2860,7 @@ We will cover the following:
 
 Let's get started: [How does Prompt Caching work?](https://outcomeschool.com/blog/how-does-prompt-caching-work)
 
-### 8.7 What is Context Engineering?
+### 8.8 What is Context Engineering?
 
 In this blog, we will learn about Context Engineering - what it is, why it has become the most important skill for building reliable AI applications, how it differs from Prompt Engineering, the components that make up the context, common patterns like RAG, few-shot examples, tools, and memory, and the best practices and common mistakes to keep in mind.
 
@@ -2857,7 +2878,7 @@ We will cover the following:
 
 Let's get started: [What is Context Engineering?](https://outcomeschool.com/blog/context-engineering)
 
-### 8.8 How does context compaction work?
+### 8.9 How does context compaction work?
 
 In this blog, we will learn about how context compaction works in Large Language Models. We will also see why long conversations overflow the context window, how summarization shrinks the older messages without losing the important points, and where compaction is used in real AI agents.
 
@@ -2877,7 +2898,7 @@ We will cover the following:
 
 Let's get started: [How does context compaction work?](https://outcomeschool.com/blog/how-does-context-compaction-work)
 
-### 8.9 How does the System Prompt work?
+### 8.10 How does the System Prompt work?
 
 In this blog, we will learn about how the System Prompt works. We will also see the three roles in a chat with an LLM, how the system prompt is joined with our messages before the LLM reads them, why the LLM gives it extra importance, why it must be sent again on every request, how to write a good one, and where it works well and where it fails.
 
