@@ -171,7 +171,7 @@ Let's get started.
 | Module | Topic                                                                                                                                              | Lessons |
 | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
 | 0      | [Must Know](#module-0-must-know)                                                                                                                   | 1       |
-| 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 41      |
+| 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 42      |
 | 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 35      |
 | 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 18      |
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
@@ -287,6 +287,7 @@ By the end of this module, we will know how a model learns from data, how we mea
 39. [How does domain adaptation work?](https://outcomeschool.com/blog/domain-adaptation)
 40. [How does a Hidden Markov Model work?](https://outcomeschool.com/blog/hidden-markov-model-hmm)
 41. [How does the ARIMA model forecast a time series?](https://outcomeschool.com/blog/arima-time-series-forecasting)
+42. [How does Causal Inference work?](https://outcomeschool.com/blog/causal-inference)
 
 ---
 
@@ -1010,6 +1011,22 @@ We will cover the following:
 - When to use ARIMA
 
 Let's get started: [How does the ARIMA model forecast a time series?](https://outcomeschool.com/blog/arima-time-series-forecasting)
+
+### 1.42 How does Causal Inference work?
+
+In this blog, we will learn about how Causal Inference works. We will also see what a counterfactual is, why we can never observe it directly, how a randomized experiment estimates it, how we control for confounders when we cannot run an experiment, and where causal inference is used.
+
+We will cover the following:
+
+- What is causal inference?
+- The idea of a counterfactual
+- The fundamental problem
+- The gold standard: a randomized experiment
+- When we cannot run an experiment
+- Controlling for confounders
+- Where causal inference is used
+
+Let's get started: [How does Causal Inference work?](https://outcomeschool.com/blog/causal-inference)
 
 **Videos and more resources for Module 1:**
 
