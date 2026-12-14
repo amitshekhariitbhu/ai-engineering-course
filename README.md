@@ -177,7 +177,7 @@ Let's get started.
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
 | 5      | [Modern LLM Architecture](#module-5-modern-llm-architecture)                                                                                       | 13      |
 | 6      | [Types of Language Models](#module-6-types-of-language-models)                                                                                     | 6       |
-| 7      | [Training, Fine-Tuning, and Alignment](#module-7-training-fine-tuning-and-alignment)                                                               | 23      |
+| 7      | [Training, Fine-Tuning, and Alignment](#module-7-training-fine-tuning-and-alignment)                                                               | 24      |
 | 8      | [Prompt Engineering and Context Engineering](#module-8-prompt-engineering-and-context-engineering)                                                 | 10      |
 | 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 24      |
 | 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 21      |
@@ -2726,26 +2726,27 @@ By the end of this module, we will know when to fine-tune, how LoRA makes it che
 1. [How does Pretraining work?](https://outcomeschool.com/blog/llm-pretraining)
 2. [What are the Chinchilla scaling laws?](https://outcomeschool.com/blog/chinchilla-scaling-laws)
 3. [How does Model Collapse work?](https://outcomeschool.com/blog/model-collapse)
-4. [How does fine-tuning work?](https://outcomeschool.com/blog/how-does-fine-tuning-work)
-5. [How does Instruction Tuning work?](https://outcomeschool.com/blog/instruction-tuning)
-6. [What is LoRA (Low-Rank Adaptation) and How Does It Fine-Tune LLMs?](https://outcomeschool.com/blog/lora-low-rank-adaptation-of-llms)
-7. [How does QLoRA fine-tune on one GPU?](https://outcomeschool.com/blog/quantized-low-rank-adaptation-qlora)
-8. [How does Prefix Tuning work?](https://outcomeschool.com/blog/how-does-prefix-tuning-work)
-9. [How does Knowledge Distillation work?](https://outcomeschool.com/blog/how-does-knowledge-distillation-work)
-10. [How does Model Merging work?](https://outcomeschool.com/blog/model-merging)
-11. [What is Continual Learning in LLMs? Solving Catastrophic Forgetting](https://outcomeschool.com/blog/continual-learning-in-llms)
-12. [What is Deep RL from Human Preferences? The Paper That Started RLHF](https://outcomeschool.com/blog/decoding-deep-rl-from-human-preferences)
-13. [What is InstructGPT? How GPT-3 Learned to Follow Instructions](https://outcomeschool.com/blog/decoding-instructgpt)
-14. [What is RLHF? Reinforcement Learning from Human Feedback Explained](https://outcomeschool.com/blog/reinforcement-learning-from-human-feedback-rlhf)
-15. [What is a Reward Model and How Is It Trained?](https://outcomeschool.com/blog/reward-model)
-16. [What is Proximal Policy Optimization (PPO) and How Does It Work?](https://outcomeschool.com/blog/proximal-policy-optimization-ppo)
-17. [What is Direct Preference Optimization (DPO) and How Does It Work?](https://outcomeschool.com/blog/direct-preference-optimization-dpo)
-18. [What is Group Relative Policy Optimization (GRPO) and How Does It Work?](https://outcomeschool.com/blog/group-relative-policy-optimization-grpo)
-19. [What is Reward Hacking in Reinforcement Learning and How Do We Prevent It?](https://outcomeschool.com/blog/reward-hacking)
-20. [What is RLAIF? Reinforcement Learning from AI Feedback Explained](https://outcomeschool.com/blog/reinforcement-learning-from-ai-feedback-rlaif)
-21. [What is Reinforcement Learning with Verifiable Rewards (RLVR)?](https://outcomeschool.com/blog/reinforcement-learning-with-verifiable-rewards-rlvr)
-22. [How do Process Reward Models (PRMs) work?](https://outcomeschool.com/blog/process-reward-model-prm)
-23. [What is AI alignment?](https://outcomeschool.com/blog/ai-alignment)
+4. [How does Synthetic Data train LLMs?](https://outcomeschool.com/blog/synthetic-data-for-llms)
+5. [How does fine-tuning work?](https://outcomeschool.com/blog/how-does-fine-tuning-work)
+6. [How does Instruction Tuning work?](https://outcomeschool.com/blog/instruction-tuning)
+7. [What is LoRA (Low-Rank Adaptation) and How Does It Fine-Tune LLMs?](https://outcomeschool.com/blog/lora-low-rank-adaptation-of-llms)
+8. [How does QLoRA fine-tune on one GPU?](https://outcomeschool.com/blog/quantized-low-rank-adaptation-qlora)
+9. [How does Prefix Tuning work?](https://outcomeschool.com/blog/how-does-prefix-tuning-work)
+10. [How does Knowledge Distillation work?](https://outcomeschool.com/blog/how-does-knowledge-distillation-work)
+11. [How does Model Merging work?](https://outcomeschool.com/blog/model-merging)
+12. [What is Continual Learning in LLMs? Solving Catastrophic Forgetting](https://outcomeschool.com/blog/continual-learning-in-llms)
+13. [What is Deep RL from Human Preferences? The Paper That Started RLHF](https://outcomeschool.com/blog/decoding-deep-rl-from-human-preferences)
+14. [What is InstructGPT? How GPT-3 Learned to Follow Instructions](https://outcomeschool.com/blog/decoding-instructgpt)
+15. [What is RLHF? Reinforcement Learning from Human Feedback Explained](https://outcomeschool.com/blog/reinforcement-learning-from-human-feedback-rlhf)
+16. [What is a Reward Model and How Is It Trained?](https://outcomeschool.com/blog/reward-model)
+17. [What is Proximal Policy Optimization (PPO) and How Does It Work?](https://outcomeschool.com/blog/proximal-policy-optimization-ppo)
+18. [What is Direct Preference Optimization (DPO) and How Does It Work?](https://outcomeschool.com/blog/direct-preference-optimization-dpo)
+19. [What is Group Relative Policy Optimization (GRPO) and How Does It Work?](https://outcomeschool.com/blog/group-relative-policy-optimization-grpo)
+20. [What is Reward Hacking in Reinforcement Learning and How Do We Prevent It?](https://outcomeschool.com/blog/reward-hacking)
+21. [What is RLAIF? Reinforcement Learning from AI Feedback Explained](https://outcomeschool.com/blog/reinforcement-learning-from-ai-feedback-rlaif)
+22. [What is Reinforcement Learning with Verifiable Rewards (RLVR)?](https://outcomeschool.com/blog/reinforcement-learning-with-verifiable-rewards-rlvr)
+23. [How do Process Reward Models (PRMs) work?](https://outcomeschool.com/blog/process-reward-model-prm)
+24. [What is AI alignment?](https://outcomeschool.com/blog/ai-alignment)
 
 ---
 
@@ -2809,7 +2810,24 @@ We will cover the following:
 
 Let's get started: [How does Model Collapse work?](https://outcomeschool.com/blog/model-collapse)
 
-### 7.4 How does fine-tuning work?
+### 7.4 How does Synthetic Data train LLMs?
+
+In this blog, we will learn about how Synthetic Data trains LLMs, training data that an AI model generates instead of people writing it. We will also see why real data is not enough for LLMs, how a teacher model generates Synthetic Data, how we keep only the good data, how Synthetic Data teaches an LLM to follow instructions, reason, and prefer better answers, what model collapse is, and where it works well and where it fails.
+
+We will cover the following:
+
+- Why do LLMs need so much data?
+- The problem with real data
+- What is Synthetic Data?
+- How is Synthetic Data generated?
+- How do we keep only the good data?
+- How does Synthetic Data train LLMs?
+- Model collapse
+- Advantages and disadvantages
+
+Let's get started: [How does Synthetic Data train LLMs?](https://outcomeschool.com/blog/synthetic-data-for-llms)
+
+### 7.5 How does fine-tuning work?
 
 In this blog, we will learn about how Fine-tuning works. We will also see why we need it, how it works step by step with a simple example, how full fine-tuning and LoRA differ and when to use which one based on our use case.
 
@@ -2826,7 +2844,7 @@ We will cover the following:
 
 Let's get started: [How does fine-tuning work?](https://outcomeschool.com/blog/how-does-fine-tuning-work)
 
-### 7.5 How does Instruction Tuning work?
+### 7.6 How does Instruction Tuning work?
 
 In this blog, we will learn about how instruction tuning works. We will also see what problem a base model has, what an instruction dataset looks like and where it comes from, how the examples are formatted with a chat template, how the actual training happens step by step, why the model learns only from the answer part, and how it fits with the other training stages of an LLM.
 
@@ -2849,7 +2867,7 @@ We will cover the following:
 
 Let's get started: [How does Instruction Tuning work?](https://outcomeschool.com/blog/instruction-tuning)
 
-### 7.6 What is LoRA (Low-Rank Adaptation) and How Does It Fine-Tune LLMs?
+### 7.7 What is LoRA (Low-Rank Adaptation) and How Does It Fine-Tune LLMs?
 
 In this blog, we will learn about LoRA - Low-Rank Adaptation of Large Language Models.
 
@@ -2867,7 +2885,7 @@ We will cover the following:
 
 Let's get started: [What is LoRA (Low-Rank Adaptation) and How Does It Fine-Tune LLMs?](https://outcomeschool.com/blog/lora-low-rank-adaptation-of-llms)
 
-### 7.7 How does QLoRA fine-tune on one GPU?
+### 7.8 How does QLoRA fine-tune on one GPU?
 
 In this blog, we will learn about how QLoRA fine-tunes a large language model on one GPU. We will also see why full fine-tuning needs so much memory, how LoRA trains only small adapters, how quantization shrinks the model to 4-bit, the three tricks that QLoRA adds on top, a short code example, and where QLoRA works well and where it fails.
 
@@ -2889,7 +2907,7 @@ We will cover the following:
 
 Let's get started: [How does QLoRA fine-tune on one GPU?](https://outcomeschool.com/blog/quantized-low-rank-adaptation-qlora)
 
-### 7.8 How does Prefix Tuning work?
+### 7.9 How does Prefix Tuning work?
 
 In this blog, we will learn about Prefix Tuning, a cheap way to adapt a large language model to a new task without changing the model itself. It saves memory, saves money, and lets one big model serve many different tasks at once. We will also see why full fine-tuning is so expensive, how the prefix is added and trained without changing the model, how Prefix Tuning differs from full fine-tuning and prompt tuning and when to use which one based on our use case, where it falls short and how it compares with LoRA, and where it is used in the real world.
 
@@ -2913,7 +2931,7 @@ We will cover the following:
 
 Let's get started: [How does Prefix Tuning work?](https://outcomeschool.com/blog/how-does-prefix-tuning-work)
 
-### 7.9 How does Knowledge Distillation work?
+### 7.10 How does Knowledge Distillation work?
 
 In this blog, we will learn about how Knowledge Distillation works. We will also see why we need it, how a small model learns from a big model, and how this lets us run powerful AI on a phone, on an edge device, and at low cost.
 
@@ -2932,7 +2950,7 @@ We will cover the following:
 
 Let's get started: [How does Knowledge Distillation work?](https://outcomeschool.com/blog/how-does-knowledge-distillation-work)
 
-### 7.10 How does Model Merging work?
+### 7.11 How does Model Merging work?
 
 In this blog, we will learn about how model merging works. We will also see why we need it, how simple averaging works, how SLERP, TIES, and DARE combine the weights of different models, how they differ, and when to use which one.
 
@@ -2950,7 +2968,7 @@ We will cover the following:
 
 Let's get started: [How does Model Merging work?](https://outcomeschool.com/blog/model-merging)
 
-### 7.11 What is Continual Learning in LLMs? Solving Catastrophic Forgetting
+### 7.12 What is Continual Learning in LLMs? Solving Catastrophic Forgetting
 
 In this blog, we will learn about Continual Learning in LLMs. We will understand what it is, why we need it, the big problem of catastrophic forgetting, the approaches used to solve it, and where it is used in the real world.
 
@@ -2965,7 +2983,7 @@ We will cover the following:
 
 Let's get started: [What is Continual Learning in LLMs? Solving Catastrophic Forgetting](https://outcomeschool.com/blog/continual-learning-in-llms)
 
-### 7.12 What is Deep RL from Human Preferences? The Paper That Started RLHF
+### 7.13 What is Deep RL from Human Preferences? The Paper That Started RLHF
 
 In this blog, we are going to learn about Deep Reinforcement Learning from Human Preferences, the 2017 paper that started it all. It taught machines what we want by simply asking us to pick which of two behaviors looks better. This is the origin of RLHF, the technique behind ChatGPT.
 
@@ -2987,7 +3005,7 @@ We will cover the following:
 
 Let's get started: [What is Deep RL from Human Preferences? The Paper That Started RLHF](https://outcomeschool.com/blog/decoding-deep-rl-from-human-preferences)
 
-### 7.13 What is InstructGPT? How GPT-3 Learned to Follow Instructions
+### 7.14 What is InstructGPT? How GPT-3 Learned to Follow Instructions
 
 In this blog, we are going to learn about InstructGPT, the model that taught GPT-3 to actually follow our instructions, and the work that led directly to ChatGPT.
 
@@ -3009,7 +3027,7 @@ We will cover the following:
 
 Let's get started: [What is InstructGPT? How GPT-3 Learned to Follow Instructions](https://outcomeschool.com/blog/decoding-instructgpt)
 
-### 7.14 What is RLHF? Reinforcement Learning from Human Feedback Explained
+### 7.15 What is RLHF? Reinforcement Learning from Human Feedback Explained
 
 In this blog, we will learn about Reinforcement Learning from Human Feedback (RLHF), the training technique that turns a raw pre-trained LLM into a helpful, honest, and safe assistant by teaching it from human preferences.
 
@@ -3030,7 +3048,7 @@ We will cover the following:
 
 Let's get started: [What is RLHF? Reinforcement Learning from Human Feedback Explained](https://outcomeschool.com/blog/reinforcement-learning-from-human-feedback-rlhf)
 
-### 7.15 What is a Reward Model and How Is It Trained?
+### 7.16 What is a Reward Model and How Is It Trained?
 
 In this blog, we will learn about what a Reward Model is and how it is trained. We will also see why we need it, how its architecture turns text into one score, how human preference data is collected, how the pairwise loss trains it step by step, how it is used in RLHF and for Best-of-N, and where it fails.
 
@@ -3047,7 +3065,7 @@ We will cover the following:
 
 Let's get started: [What is a Reward Model and How Is It Trained?](https://outcomeschool.com/blog/reward-model)
 
-### 7.16 What is Proximal Policy Optimization (PPO) and How Does It Work?
+### 7.17 What is Proximal Policy Optimization (PPO) and How Does It Work?
 
 In this blog, we are going to learn about Proximal Policy Optimization (PPO). We will also see how PPO works step-by-step and how it is used in training Large Language Models with RLHF.
 
@@ -3066,7 +3084,7 @@ We will cover the following:
 
 Let's get started: [What is Proximal Policy Optimization (PPO) and How Does It Work?](https://outcomeschool.com/blog/proximal-policy-optimization-ppo)
 
-### 7.17 What is Direct Preference Optimization (DPO) and How Does It Work?
+### 7.18 What is Direct Preference Optimization (DPO) and How Does It Work?
 
 In this blog, we are going to learn about Direct Preference Optimization (DPO). We will also see how DPO works step-by-step and how it differs from RLHF (PPO).
 
@@ -3085,7 +3103,7 @@ We will cover the following:
 
 Let's get started: [What is Direct Preference Optimization (DPO) and How Does It Work?](https://outcomeschool.com/blog/direct-preference-optimization-dpo)
 
-### 7.18 What is Group Relative Policy Optimization (GRPO) and How Does It Work?
+### 7.19 What is Group Relative Policy Optimization (GRPO) and How Does It Work?
 
 In this blog, we are going to learn about Group Relative Policy Optimization (GRPO). We will also see how GRPO works step-by-step and when to use it based on our use case.
 
@@ -3104,7 +3122,7 @@ We will cover the following:
 
 Let's get started: [What is Group Relative Policy Optimization (GRPO) and How Does It Work?](https://outcomeschool.com/blog/group-relative-policy-optimization-grpo)
 
-### 7.19 What is Reward Hacking in Reinforcement Learning and How Do We Prevent It?
+### 7.20 What is Reward Hacking in Reinforcement Learning and How Do We Prevent It?
 
 In this blog, we will learn about reward hacking in reinforcement learning. We will also see why a reward is only a proxy for what we really want, how Goodhart's law explains the problem, real examples from games and LLMs, why reward hacking happens, and how we prevent it with methods like the KL penalty, better reward models, robust checks, and held-out evaluation.
 
@@ -3119,7 +3137,7 @@ We will cover the following:
 
 Let's get started: [What is Reward Hacking in Reinforcement Learning and How Do We Prevent It?](https://outcomeschool.com/blog/reward-hacking)
 
-### 7.20 What is RLAIF? Reinforcement Learning from AI Feedback Explained
+### 7.21 What is RLAIF? Reinforcement Learning from AI Feedback Explained
 
 In this blog, we will learn about RLAIF (Reinforcement Learning from AI Feedback), a way to train an LLM where another AI model, and not a human, decides which of two answers is better. We will also see how an AI labeler guided by written principles gives the preference labels, the full RLAIF pipeline step by step, direct RLAIF, its link to Constitutional AI, and where it works well and where it fails.
 
@@ -3139,7 +3157,7 @@ We will cover the following:
 
 Let's get started: [What is RLAIF? Reinforcement Learning from AI Feedback Explained](https://outcomeschool.com/blog/reinforcement-learning-from-ai-feedback-rlaif)
 
-### 7.21 What is Reinforcement Learning with Verifiable Rewards (RLVR)?
+### 7.22 What is Reinforcement Learning with Verifiable Rewards (RLVR)?
 
 In this blog, we will learn about Reinforcement Learning with Verifiable Rewards (RLVR), a way to train an LLM where a program checks the model's final answer and gives a reward of 1 if it is correct and 0 if it is wrong. We will also see the problem with learned reward models, what a verifier is, how the RLVR training loop works step by step, how GRPO compares answers within a group with a small worked example, how RLVR led to reasoning models, where it works well and where it fails, and how it differs from RLHF.
 
@@ -3156,7 +3174,7 @@ We will cover the following:
 
 Let's get started: [What is Reinforcement Learning with Verifiable Rewards (RLVR)?](https://outcomeschool.com/blog/reinforcement-learning-with-verifiable-rewards-rlvr)
 
-### 7.22 How do Process Reward Models (PRMs) work?
+### 7.23 How do Process Reward Models (PRMs) work?
 
 In this blog, we will learn about how Process Reward Models (PRMs) work, models that check every step of an LLM's reasoning and give each step a score, instead of only checking the final answer. We will also see what a reward model is, why checking only the final answer is not enough, how a PRM scores each step, how a PRM is trained with human labels and with automatic labels, how a PRM is used to pick better answers, guide the search, and train better LLMs, and where it works well and where it fails.
 
@@ -3173,7 +3191,7 @@ We will cover the following:
 
 Let's get started: [How do Process Reward Models (PRMs) work?](https://outcomeschool.com/blog/process-reward-model-prm)
 
-### 7.23 What is AI alignment?
+### 7.24 What is AI alignment?
 
 In this blog, we will learn about AI alignment, the work of making an AI model do what people actually want it to do, and not just what they literally told it to do. We will also see why it is so hard to describe what we want, how reward hacking happens, the difference between outer and inner alignment, how alignment is done today with RLHF and Constitutional AI, the side effects it brings, and how we check and decide what "aligned" means.
 
