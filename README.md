@@ -139,7 +139,7 @@ In this AI Engineering Course, we will learn:
 - **Agentic Engineering:** harness engineering, loop engineering, graph engineering, LangChain, LangGraph, Claude Code, and Cursor.
 - **LLM Inference Engineering:** prefill vs decode, KV cache, paged attention, continuous batching, speculative decoding, Medusa, EAGLE, quantization, pruning, GGUF, llama.cpp, Ollama, vLLM, SGLang, and TensorRT-LLM.
 - **Evaluation and Observability:** LLM evaluation, LLM as a judge, AI agent evaluation, and agent observability.
-- **AI Safety and Security:** guardrails, prompt injection, jailbreaking, watermarking, and data poisoning.
+- **AI Safety and Security:** guardrails, prompt injection, jailbreaking, watermarking, data poisoning, and AI agent security.
 - **Multimodal AI and Generative Models:** Vision Transformers, image embeddings, diffusion models, GANs, VAEs, and Super-Resolution.
 - **AI Infrastructure and System Design:** GPUs, CUDA kernels, TPUs, LPUs, NPUs, cloud vs on-device deployment, model serving, LLM routing, and system design.
 - **Voice AI Agents:** voice agent architecture, turn-taking, barge-in, latency budgets, streaming TTS, voice agent system prompts, function calling in voice agents, and structured inputs in voice agents.
@@ -184,7 +184,7 @@ Let's get started.
 | 11     | [Agentic Engineering and Agent Frameworks](#module-11-agentic-engineering-and-agent-frameworks)                                                    | 8       |
 | 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 20      |
 | 13     | [Evaluation and Observability](#module-13-evaluation-and-observability)                                                                            | 6       |
-| 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 5       |
+| 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 6       |
 | 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 14      |
 | 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 22      |
 | 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 25      |
@@ -5252,6 +5252,7 @@ By the end of this module, we will be able to defend an LLM application against 
 3. [What is jailbreaking in LLMs?](https://outcomeschool.com/blog/jailbreaking-in-llms)
 4. [How Does LLM Watermarking Work?](https://outcomeschool.com/blog/how-does-llm-watermarking-work)
 5. [What is data poisoning in AI?](https://outcomeschool.com/blog/data-poisoning)
+6. [How do we secure AI Agents? Tool Poisoning, Sandboxing, and Least Privilege Explained](https://outcomeschool.com/blog/ai-agent-security)
 
 ---
 
@@ -5363,6 +5364,23 @@ We will cover the following:
 - Data poisoning vs other attacks
 
 Let's get started: [What is data poisoning in AI?](https://outcomeschool.com/blog/data-poisoning)
+
+### 14.6 How do we secure AI Agents? Tool Poisoning, Sandboxing, and Least Privilege Explained
+
+In this blog, we will learn about how we secure AI Agents. We will also see what an AI Agent is and why it creates new security risks, what prompt injection is, how tool poisoning hides attacks inside tool descriptions, how least privilege and sandboxing limit the damage, when to ask a human for approval, and how all these defenses work together.
+
+We will cover the following:
+
+- What is an AI Agent?
+- Why do agents create new security risks?
+- What is prompt injection?
+- What is tool poisoning?
+- What is least privilege?
+- What is sandboxing?
+- Human approval for risky actions
+- Putting it all together
+
+Let's get started: [How do we secure AI Agents? Tool Poisoning, Sandboxing, and Least Privilege Explained](https://outcomeschool.com/blog/ai-agent-security)
 
 ---
 
