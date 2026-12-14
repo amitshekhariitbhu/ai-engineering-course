@@ -175,7 +175,7 @@ Let's get started.
 | 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 35      |
 | 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 18      |
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
-| 5      | [Modern LLM Architecture](#module-5-modern-llm-architecture)                                                                                       | 12      |
+| 5      | [Modern LLM Architecture](#module-5-modern-llm-architecture)                                                                                       | 13      |
 | 6      | [Types of Language Models](#module-6-types-of-language-models)                                                                                     | 5       |
 | 7      | [Training, Fine-Tuning, and Alignment](#module-7-training-fine-tuning-and-alignment)                                                               | 22      |
 | 8      | [Prompt Engineering and Context Engineering](#module-8-prompt-engineering-and-context-engineering)                                                 | 10      |
@@ -2311,10 +2311,11 @@ By the end of this module, we will be able to read the architecture section of a
 6. [How do Attention Sinks work?](https://outcomeschool.com/blog/how-do-attention-sinks-work)
 7. [How does Linear Attention work?](https://outcomeschool.com/blog/linear-attention)
 8. [How does Mamba work?](https://outcomeschool.com/blog/mamba)
-9. [What is Flash Attention and Why Is It So Fast?](https://outcomeschool.com/blog/decoding-flash-attention)
-10. [How does SwiGLU work?](https://outcomeschool.com/blog/swiglu)
-11. [Multi-Token Prediction (MTP)](https://outcomeschool.com/blog/multi-token-prediction-mtp)
-12. [What is DeepSeek-V4 and How Does It Work? Architecture Explained](https://outcomeschool.com/blog/decoding-deepseek-v4)
+9. [What is a Looped Transformer and How Does It Work?](https://outcomeschool.com/blog/looped-transformer)
+10. [What is Flash Attention and Why Is It So Fast?](https://outcomeschool.com/blog/decoding-flash-attention)
+11. [How does SwiGLU work?](https://outcomeschool.com/blog/swiglu)
+12. [Multi-Token Prediction (MTP)](https://outcomeschool.com/blog/multi-token-prediction-mtp)
+13. [What is DeepSeek-V4 and How Does It Work? Architecture Explained](https://outcomeschool.com/blog/decoding-deepseek-v4)
 
 ---
 
@@ -2472,7 +2473,25 @@ We will cover the following:
 
 Let's get started: [How does Mamba work?](https://outcomeschool.com/blog/mamba)
 
-### 5.9 What is Flash Attention and Why Is It So Fast?
+### 5.9 What is a Looped Transformer and How Does It Work?
+
+In this blog, we will learn about what a Looped Transformer is and how it works. We will also see how a normal Transformer works and why stacking more layers is costly, how looping the same layers gives the model more thinking steps, how the model keeps the original question in mind while looping, how it decides how many times to loop, how it thinks without writing words, and where it works well and where it fails.
+
+We will cover the following:
+
+- A quick look at how a normal Transformer works
+- The problem with stacking more and more layers
+- What is a Looped Transformer?
+- How does a Looped Transformer work?
+- Keeping the original question in mind
+- How many times should we loop?
+- Thinking without writing words
+- Advantages and disadvantages
+- Normal Transformer vs Looped Transformer
+
+Let's get started: [What is a Looped Transformer and How Does It Work?](https://outcomeschool.com/blog/looped-transformer)
+
+### 5.10 What is Flash Attention and Why Is It So Fast?
 
 In this blog, we will learn about Flash Attention by decoding it piece by piece - understanding why standard attention is slow, what makes Flash Attention fast, how it uses GPU memory cleverly, and why it is used in almost every modern Large Language Model (LLM).
 
@@ -2491,7 +2510,7 @@ We will cover the following:
 
 Let's get started: [What is Flash Attention and Why Is It So Fast?](https://outcomeschool.com/blog/decoding-flash-attention)
 
-### 5.10 How does SwiGLU work?
+### 5.11 How does SwiGLU work?
 
 In this blog, we will learn about how SwiGLU works. We will also see where it sits inside a Transformer, what an activation function is, how ReLU, Sigmoid, and Swish work, what a gate and a Gated Linear Unit are, how they join together to make SwiGLU, and why models like LLaMA use it.
 
@@ -2513,7 +2532,7 @@ We will cover the following:
 
 Let's get started: [How does SwiGLU work?](https://outcomeschool.com/blog/swiglu)
 
-### 5.11 Multi-Token Prediction (MTP)
+### 5.12 Multi-Token Prediction (MTP)
 
 In this blog, we will learn about Multi-Token Prediction (MTP), a way of training an LLM to guess several upcoming tokens at each position instead of only the very next token.
 
@@ -2532,7 +2551,7 @@ We will cover the following:
 
 Let's get started: [Multi-Token Prediction (MTP)](https://outcomeschool.com/blog/multi-token-prediction-mtp)
 
-### 5.12 What is DeepSeek-V4 and How Does It Work? Architecture Explained
+### 5.13 What is DeepSeek-V4 and How Does It Work? Architecture Explained
 
 In this blog, we will learn about DeepSeek-V4, the new family of open Mixture-of-Experts language models that natively supports a one-million-token context with dramatically lower inference cost.
 
