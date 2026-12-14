@@ -179,7 +179,7 @@ Let's get started.
 | 6      | [Types of Language Models](#module-6-types-of-language-models)                                                                                     | 6       |
 | 7      | [Training, Fine-Tuning, and Alignment](#module-7-training-fine-tuning-and-alignment)                                                               | 24      |
 | 8      | [Prompt Engineering and Context Engineering](#module-8-prompt-engineering-and-context-engineering)                                                 | 10      |
-| 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 24      |
+| 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 25      |
 | 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 21      |
 | 11     | [Agentic Engineering and Agent Frameworks](#module-11-agentic-engineering-and-agent-frameworks)                                                    | 8       |
 | 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 20      |
@@ -3500,6 +3500,7 @@ By the end of this module, we will be able to build a production-grade RAG pipel
 22. [What is Agentic RAG? How It Works and When to Use It](https://outcomeschool.com/blog/agentic-rag)
 23. [What is GraphRAG? How Knowledge Graphs Improve RAG](https://outcomeschool.com/blog/graphrag)
 24. [What is Vectorless RAG? RAG Without Embeddings or a Vector Database](https://outcomeschool.com/blog/vectorless-rag)
+25. [How does Text-to-SQL work with LLMs?](https://outcomeschool.com/blog/text-to-sql)
 
 ---
 
@@ -3994,6 +3995,23 @@ We will cover the following:
 - When to use which one
 
 Let's get started: [What is Vectorless RAG? RAG Without Embeddings or a Vector Database](https://outcomeschool.com/blog/vectorless-rag)
+
+### 9.25 How does Text-to-SQL work with LLMs?
+
+In this blog, we will learn about how Text-to-SQL works with LLMs. We will also see what a database and SQL are, how an LLM turns a question into SQL step by step, how we give the LLM the right tables from the database, how we check and fix the generated SQL, how we keep it safe, and where it works well and where it fails.
+
+We will cover the following:
+
+- What is a database and what is SQL?
+- What is Text-to-SQL?
+- How does Text-to-SQL work?
+- Why does the LLM need the schema?
+- Handling big databases
+- Checking and fixing the SQL
+- Keeping it safe
+- Advantages and disadvantages
+
+Let's get started: [How does Text-to-SQL work with LLMs?](https://outcomeschool.com/blog/text-to-sql)
 
 **Videos and more resources for Module 9:**
 
