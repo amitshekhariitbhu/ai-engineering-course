@@ -190,7 +190,7 @@ Let's get started.
 | 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 25      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
 | 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 37      |
-| 20     | [Frontier Ideas in AI](#module-20-frontier-ideas-in-ai)                                                                                            | 4       |
+| 20     | [Frontier Ideas in AI](#module-20-frontier-ideas-in-ai)                                                                                            | 5       |
 | 21     | [Prepare for AI Engineering Interviews](#module-21-prepare-for-ai-engineering-interviews)                                                          | 1       |
 
 ## AI Engineering Learning Path
@@ -7853,6 +7853,7 @@ By the end of this module, we will understand where AI research is heading next.
 2. [How do World Models work?](https://outcomeschool.com/blog/how-do-world-models-work)
 3. [What is Recursive Self-Improvement (RSI)?](https://outcomeschool.com/blog/what-is-recursive-self-improvement-rsi)
 4. [How does Mechanistic Interpretability work?](https://outcomeschool.com/blog/mechanistic-interpretability)
+5. [What are Sparse Autoencoders (SAEs)? How They Find Features Inside LLMs](https://outcomeschool.com/blog/sparse-autoencoder-sae)
 
 ---
 
@@ -7937,6 +7938,23 @@ We will cover the following:
 - Where it works well and where it fails
 
 Let's get started: [How does Mechanistic Interpretability work?](https://outcomeschool.com/blog/mechanistic-interpretability)
+
+### 20.5 What are Sparse Autoencoders (SAEs)? How They Find Features Inside LLMs
+
+In this blog, we will learn about Sparse Autoencoders (SAEs) and how they find features inside LLMs. We will also see what the numbers inside an LLM look like, why a single neuron does not mean a single idea, how an autoencoder becomes a feature finder when we make it sparse, how we label the features it finds, how we use those features to understand and steer an LLM, and where it works well and where it fails.
+
+We will cover the following:
+
+- What happens inside an LLM?
+- The problem: one neuron, many meanings
+- What is an Autoencoder?
+- What is a Sparse Autoencoder?
+- How does an SAE find features?
+- How do we know what a feature means?
+- What can we do with these features?
+- Advantages and disadvantages
+
+Let's get started: [What are Sparse Autoencoders (SAEs)? How They Find Features Inside LLMs](https://outcomeschool.com/blog/sparse-autoencoder-sae)
 
 ---
 
