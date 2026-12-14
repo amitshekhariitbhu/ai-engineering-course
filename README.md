@@ -185,7 +185,7 @@ Let's get started.
 | 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 20      |
 | 13     | [Evaluation and Observability](#module-13-evaluation-and-observability)                                                                            | 6       |
 | 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 5       |
-| 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 13      |
+| 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 14      |
 | 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 22      |
 | 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 25      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
@@ -5361,14 +5361,15 @@ By the end of this module, we will know how models see images and how they gener
 3. [How do Image Embeddings work?](https://outcomeschool.com/blog/how-do-image-embeddings-work)
 4. [How does CLIP work? Connecting Images and Text](https://outcomeschool.com/blog/contrastive-language-image-pretraining-clip)
 5. [How does a Vision-Language Model (VLM) work?](https://outcomeschool.com/blog/vision-language-model-vlm)
-6. [What are Diffusion Models and How Do They Generate Images?](https://outcomeschool.com/blog/diffusion-models)
-7. [How does flow matching train a generative model?](https://outcomeschool.com/blog/flow-matching)
-8. [What are Generative Adversarial Networks (GANs) and How Do They Work?](https://outcomeschool.com/blog/generative-adversarial-networks)
-9. [What are Variational Autoencoders (VAEs) and How Do They Work?](https://outcomeschool.com/blog/variational-autoencoders)
-10. [How does Super-Resolution work?](https://outcomeschool.com/blog/super-resolution)
-11. [How does text-to-video generation work?](https://outcomeschool.com/blog/text-to-video-generation)
-12. [How does NeRF (Neural Radiance Fields) work?](https://outcomeschool.com/blog/neural-radiance-fields-nerf)
-13. [How does deepfake detection spot AI-generated video?](https://outcomeschool.com/blog/deepfake-detection)
+6. [What are Vision-Language-Action (VLA) Models and How Do They Work?](https://outcomeschool.com/blog/vision-language-action-model-vla)
+7. [What are Diffusion Models and How Do They Generate Images?](https://outcomeschool.com/blog/diffusion-models)
+8. [How does flow matching train a generative model?](https://outcomeschool.com/blog/flow-matching)
+9. [What are Generative Adversarial Networks (GANs) and How Do They Work?](https://outcomeschool.com/blog/generative-adversarial-networks)
+10. [What are Variational Autoencoders (VAEs) and How Do They Work?](https://outcomeschool.com/blog/variational-autoencoders)
+11. [How does Super-Resolution work?](https://outcomeschool.com/blog/super-resolution)
+12. [How does text-to-video generation work?](https://outcomeschool.com/blog/text-to-video-generation)
+13. [How does NeRF (Neural Radiance Fields) work?](https://outcomeschool.com/blog/neural-radiance-fields-nerf)
+14. [How does deepfake detection spot AI-generated video?](https://outcomeschool.com/blog/deepfake-detection)
 
 ---
 
@@ -5467,7 +5468,25 @@ We will cover the following:
 
 Let's get started: [How does a Vision-Language Model (VLM) work?](https://outcomeschool.com/blog/vision-language-model-vlm)
 
-### 15.6 What are Diffusion Models and How Do They Generate Images?
+### 15.6 What are Vision-Language-Action (VLA) Models and How Do They Work?
+
+In this blog, we will learn about what Vision-Language-Action (VLA) models are and how they work. We will also see how robots were programmed before, how a VLA builds on top of a Vision-Language Model, how a VLA turns robot actions into tokens, how newer VLAs produce smooth and fast actions, how VLAs are trained, and where they work well and where they fail.
+
+We will cover the following:
+
+- How were robots programmed before?
+- From LLM to VLM to VLA
+- What is a Vision-Language-Action model?
+- What is an action?
+- How does a VLA work?
+- Turning actions into tokens
+- Faster and smoother actions
+- How is a VLA trained?
+- Advantages and disadvantages
+
+Let's get started: [What are Vision-Language-Action (VLA) Models and How Do They Work?](https://outcomeschool.com/blog/vision-language-action-model-vla)
+
+### 15.7 What are Diffusion Models and How Do They Generate Images?
 
 In this blog, we will learn about Diffusion Models. We will understand what they are, why we need them, how they work step by step, and how they generate amazing images like the ones we see in tools such as DALL-E, Stable Diffusion, and Midjourney.
 
@@ -5487,7 +5506,7 @@ We will cover the following:
 
 Let's get started: [What are Diffusion Models and How Do They Generate Images?](https://outcomeschool.com/blog/diffusion-models)
 
-### 15.7 How does flow matching train a generative model?
+### 15.8 How does flow matching train a generative model?
 
 In this blog, we will learn about how flow matching trains a generative model. We will also see what velocity and a flow mean, how a straight line between noise and data gives a simple training target, why training on single pairs still works, how we generate new samples with small steps, how flow matching compares with diffusion, and where it works well and where it fails.
 
@@ -5508,7 +5527,7 @@ We will cover the following:
 
 Let's get started: [How does flow matching train a generative model?](https://outcomeschool.com/blog/flow-matching)
 
-### 15.8 What are Generative Adversarial Networks (GANs) and How Do They Work?
+### 15.9 What are Generative Adversarial Networks (GANs) and How Do They Work?
 
 In this blog, we will learn about Generative Adversarial Networks (GANs), one of the most fascinating ideas in Machine Learning that can create brand new images, faces, and art that never existed before.
 
@@ -5527,7 +5546,7 @@ We will cover the following:
 
 Let's get started: [What are Generative Adversarial Networks (GANs) and How Do They Work?](https://outcomeschool.com/blog/generative-adversarial-networks)
 
-### 15.9 What are Variational Autoencoders (VAEs) and How Do They Work?
+### 15.10 What are Variational Autoencoders (VAEs) and How Do They Work?
 
 In this blog, we will learn about Variational Autoencoders. We will understand what they are, why we need them, how they work step by step, and how they are able to generate brand new data like images that never existed before.
 
@@ -5548,7 +5567,7 @@ Let's get started: [What are Variational Autoencoders (VAEs) and How Do They Wor
 
 ---
 
-### 15.10 How does Super-Resolution work?
+### 15.11 How does Super-Resolution work?
 
 In this blog, we will learn about how Super-Resolution works. We will see why we need it, why the simple approach of just stretching an image fails, how a Super-Resolution model is trained to add real detail, and where it is used in the real world.
 
@@ -5566,7 +5585,7 @@ We will cover the following:
 
 Let's get started: [How does Super-Resolution work?](https://outcomeschool.com/blog/super-resolution)
 
-### 15.11 How does text-to-video generation work?
+### 15.12 How does text-to-video generation work?
 
 In this blog, we will learn about how text-to-video generation works. We will also see what a video really is for a computer, how the model understands our sentence, why it works in a small compressed space instead of on raw pixels, how diffusion turns noise into a video, how the model keeps the frames consistent over time, and where it works well and where it fails.
 
@@ -5587,7 +5606,7 @@ We will cover the following:
 
 Let's get started: [How does text-to-video generation work?](https://outcomeschool.com/blog/text-to-video-generation)
 
-### 15.12 How does NeRF (Neural Radiance Fields) work?
+### 15.13 How does NeRF (Neural Radiance Fields) work?
 
 In this blog, we will learn about how NeRF (Neural Radiance Fields) works. We will also see the problem NeRF solves, what a radiance field is, what goes into and comes out of its neural network, how volume rendering turns these answers into an image, how NeRF learns from photos, and where it works well and where it fails.
 
@@ -5612,7 +5631,7 @@ We will cover the following:
 
 Let's get started: [How does NeRF (Neural Radiance Fields) work?](https://outcomeschool.com/blog/neural-radiance-fields-nerf)
 
-### 15.13 How does deepfake detection spot AI-generated video?
+### 15.14 How does deepfake detection spot AI-generated video?
 
 In this blog, we will learn about how deepfake detection spots AI-generated video. We will also see what a deepfake is, the clues that detectors look for, how a detector is trained, why deepfake detection is so hard, and where it is used.
 
