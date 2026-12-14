@@ -173,7 +173,7 @@ Let's get started.
 | 0      | [Must Know](#module-0-must-know)                                                                                                                   | 1       |
 | 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 42      |
 | 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 35      |
-| 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 18      |
+| 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 19      |
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
 | 5      | [Modern LLM Architecture](#module-5-modern-llm-architecture)                                                                                       | 13      |
 | 6      | [Types of Language Models](#module-6-types-of-language-models)                                                                                     | 6       |
@@ -1725,8 +1725,9 @@ By the end of this module, we will be able to draw the Transformer from memory a
 14. [What is Causal Masking in Attention and Why Do LLMs Need It?](https://outcomeschool.com/blog/causal-masking-in-attention)
 15. [What is Multi-Head Attention in Transformers and How Does It Work?](https://outcomeschool.com/blog/multi-head-attention-in-transformers)
 16. [What is Cross Attention in Transformers and How Does It Work?](https://outcomeschool.com/blog/cross-attention-in-transformers)
-17. [What is RoPE (Rotary Position Embedding)? The Math Behind It](https://outcomeschool.com/blog/math-behind-rope-rotary-position-embedding)
-18. [What is the Feed-Forward Network in LLMs and What Does It Do?](https://outcomeschool.com/blog/feed-forward-networks-in-llms)
+17. [What is Positional Encoding in Transformers? Sinusoidal, Learned, RoPE, and ALiBi Explained](https://outcomeschool.com/blog/positional-encoding-in-transformers)
+18. [What is RoPE (Rotary Position Embedding)? The Math Behind It](https://outcomeschool.com/blog/math-behind-rope-rotary-position-embedding)
+19. [What is the Feed-Forward Network in LLMs and What Does It Do?](https://outcomeschool.com/blog/feed-forward-networks-in-llms)
 
 ---
 
@@ -2028,7 +2029,24 @@ We will cover the following:
 
 Let's get started: [What is Cross Attention in Transformers and How Does It Work?](https://outcomeschool.com/blog/cross-attention-in-transformers)
 
-### 3.17 What is RoPE (Rotary Position Embedding)? The Math Behind It
+### 3.17 What is Positional Encoding in Transformers? Sinusoidal, Learned, RoPE, and ALiBi Explained
+
+In this blog, we will learn about Positional Encoding in Transformers. We will also see why a Transformer cannot see word order on its own, how Sinusoidal Positional Encoding uses waves to mark each position, how Learned Positional Encoding lets the model learn positions by itself, how RoPE rotates the query and the key to capture the distance between tokens, how ALiBi adds a penalty for distance, and when to use which one.
+
+We will cover the following:
+
+- Why does a Transformer need position information?
+- What is Positional Encoding?
+- Sinusoidal Positional Encoding
+- Learned Positional Encoding
+- Absolute vs Relative position
+- RoPE (Rotary Position Embedding)
+- ALiBi (Attention with Linear Biases)
+- Comparison of all four
+
+Let's get started: [What is Positional Encoding in Transformers? Sinusoidal, Learned, RoPE, and ALiBi Explained](https://outcomeschool.com/blog/positional-encoding-in-transformers)
+
+### 3.18 What is RoPE (Rotary Position Embedding)? The Math Behind It
 
 In this blog, we will learn about the math behind Rotary Position Embedding (RoPE) and why it is used in modern Large Language Models.
 
@@ -2047,7 +2065,7 @@ We will cover the following:
 
 Let's get started: [What is RoPE (Rotary Position Embedding)? The Math Behind It](https://outcomeschool.com/blog/math-behind-rope-rotary-position-embedding)
 
-### 3.18 What is the Feed-Forward Network in LLMs and What Does It Do?
+### 3.19 What is the Feed-Forward Network in LLMs and What Does It Do?
 
 In this blog, we will learn about Feed-Forward Networks in LLMs - understanding what they are, how they work inside the Transformer architecture, why every Transformer layer needs one, and what role they play in making Large Language Models so powerful.
 
