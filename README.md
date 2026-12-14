@@ -173,7 +173,7 @@ Let's get started.
 | 0      | [Must Know](#module-0-must-know)                                                                                                                   | 1       |
 | 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 42      |
 | 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 35      |
-| 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 19      |
+| 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 20      |
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
 | 5      | [Modern LLM Architecture](#module-5-modern-llm-architecture)                                                                                       | 13      |
 | 6      | [Types of Language Models](#module-6-types-of-language-models)                                                                                     | 6       |
@@ -1727,7 +1727,8 @@ By the end of this module, we will be able to draw the Transformer from memory a
 16. [What is Cross Attention in Transformers and How Does It Work?](https://outcomeschool.com/blog/cross-attention-in-transformers)
 17. [What is Positional Encoding in Transformers? Sinusoidal, Learned, RoPE, and ALiBi Explained](https://outcomeschool.com/blog/positional-encoding-in-transformers)
 18. [What is RoPE (Rotary Position Embedding)? The Math Behind It](https://outcomeschool.com/blog/math-behind-rope-rotary-position-embedding)
-19. [What is the Feed-Forward Network in LLMs and What Does It Do?](https://outcomeschool.com/blog/feed-forward-networks-in-llms)
+19. [How do LLMs extend their Context Window? Position Interpolation and YaRN Explained](https://outcomeschool.com/blog/context-window-extension)
+20. [What is the Feed-Forward Network in LLMs and What Does It Do?](https://outcomeschool.com/blog/feed-forward-networks-in-llms)
 
 ---
 
@@ -2065,7 +2066,25 @@ We will cover the following:
 
 Let's get started: [What is RoPE (Rotary Position Embedding)? The Math Behind It](https://outcomeschool.com/blog/math-behind-rope-rotary-position-embedding)
 
-### 3.19 What is the Feed-Forward Network in LLMs and What Does It Do?
+### 3.19 How do LLMs extend their Context Window? Position Interpolation and YaRN Explained
+
+In this blog, we will learn about how LLMs extend their Context Window. We will also see what a Context Window is, why we cannot just give longer text to a model, how RoPE marks positions and why it breaks on long text, how Position Interpolation squeezes positions into the known range, how NTK-aware scaling and YaRN improve on it by treating fast and slow parts differently, and where each approach works well and where it fails.
+
+We will cover the following:
+
+- What is a Context Window?
+- Why not just train on long text?
+- A quick look at RoPE
+- Why does a model fail on longer text?
+- Approach 1: Just use bigger positions
+- Approach 2: Position Interpolation
+- Approach 3: NTK-aware scaling
+- Approach 4: YaRN
+- Comparison of all approaches
+
+Let's get started: [How do LLMs extend their Context Window? Position Interpolation and YaRN Explained](https://outcomeschool.com/blog/context-window-extension)
+
+### 3.20 What is the Feed-Forward Network in LLMs and What Does It Do?
 
 In this blog, we will learn about Feed-Forward Networks in LLMs - understanding what they are, how they work inside the Transformer architecture, why every Transformer layer needs one, and what role they play in making Large Language Models so powerful.
 
