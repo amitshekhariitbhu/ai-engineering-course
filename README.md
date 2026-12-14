@@ -177,7 +177,7 @@ Let's get started.
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
 | 5      | [Modern LLM Architecture](#module-5-modern-llm-architecture)                                                                                       | 13      |
 | 6      | [Types of Language Models](#module-6-types-of-language-models)                                                                                     | 6       |
-| 7      | [Training, Fine-Tuning, and Alignment](#module-7-training-fine-tuning-and-alignment)                                                               | 22      |
+| 7      | [Training, Fine-Tuning, and Alignment](#module-7-training-fine-tuning-and-alignment)                                                               | 23      |
 | 8      | [Prompt Engineering and Context Engineering](#module-8-prompt-engineering-and-context-engineering)                                                 | 10      |
 | 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 24      |
 | 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 21      |
@@ -2744,7 +2744,8 @@ By the end of this module, we will know when to fine-tune, how LoRA makes it che
 19. [What is Reward Hacking in Reinforcement Learning and How Do We Prevent It?](https://outcomeschool.com/blog/reward-hacking)
 20. [What is RLAIF? Reinforcement Learning from AI Feedback Explained](https://outcomeschool.com/blog/reinforcement-learning-from-ai-feedback-rlaif)
 21. [What is Reinforcement Learning with Verifiable Rewards (RLVR)?](https://outcomeschool.com/blog/reinforcement-learning-with-verifiable-rewards-rlvr)
-22. [What is AI alignment?](https://outcomeschool.com/blog/ai-alignment)
+22. [How do Process Reward Models (PRMs) work?](https://outcomeschool.com/blog/process-reward-model-prm)
+23. [What is AI alignment?](https://outcomeschool.com/blog/ai-alignment)
 
 ---
 
@@ -3155,7 +3156,24 @@ We will cover the following:
 
 Let's get started: [What is Reinforcement Learning with Verifiable Rewards (RLVR)?](https://outcomeschool.com/blog/reinforcement-learning-with-verifiable-rewards-rlvr)
 
-### 7.22 What is AI alignment?
+### 7.22 How do Process Reward Models (PRMs) work?
+
+In this blog, we will learn about how Process Reward Models (PRMs) work, models that check every step of an LLM's reasoning and give each step a score, instead of only checking the final answer. We will also see what a reward model is, why checking only the final answer is not enough, how a PRM scores each step, how a PRM is trained with human labels and with automatic labels, how a PRM is used to pick better answers, guide the search, and train better LLMs, and where it works well and where it fails.
+
+We will cover the following:
+
+- What is a reward model?
+- Outcome Reward Model and its problem
+- What is a Process Reward Model?
+- How does a PRM score each step?
+- How is a PRM trained?
+- How is a PRM used?
+- Outcome Reward Model vs Process Reward Model
+- Advantages and disadvantages
+
+Let's get started: [How do Process Reward Models (PRMs) work?](https://outcomeschool.com/blog/process-reward-model-prm)
+
+### 7.23 What is AI alignment?
 
 In this blog, we will learn about AI alignment, the work of making an AI model do what people actually want it to do, and not just what they literally told it to do. We will also see why it is so hard to describe what we want, how reward hacking happens, the difference between outer and inner alignment, how alignment is done today with RLHF and Constitutional AI, the side effects it brings, and how we check and decide what "aligned" means.
 
