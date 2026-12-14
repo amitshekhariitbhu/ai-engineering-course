@@ -131,7 +131,7 @@ In this AI Engineering Course, we will learn:
 - **The Transformer architecture:** tokenization, BPE, embeddings, self attention, the math behind Q, K, and V, multi-head attention, causal masking, RoPE, and the feed-forward network.
 - **How LLMs generate text:** temperature, top-k and top-p sampling, greedy decoding and beam search, logprobs, constrained decoding, token streaming, the context window, and the lost in the middle problem.
 - **Modern LLM architecture:** Mixture of Experts (MoE), Grouped Query Attention (GQA), Multi-Head Latent Attention (MLA), sliding window attention, attention sinks, linear attention, Mamba, Flash Attention, SwiGLU, Multi-Token Prediction (MTP), and DeepSeek-V4.
-- **Types of language models:** SLMs, Large Reasoning Models, Recursive Language Models, Diffusion Language Models, and System One Models.
+- **Types of language models:** SLMs, Large Reasoning Models, test-time compute, Recursive Language Models, Diffusion Language Models, and System One Models.
 - **Fine-tuning and alignment:** fine-tuning, instruction tuning, LoRA, prefix tuning, knowledge distillation, model merging, continual learning, RLHF, InstructGPT, PPO, DPO, and GRPO.
 - **Prompt Engineering and Context Engineering:** in-context learning, chain-of-thought, self-consistency, tree of thoughts, prompt chaining, prompt caching, context compaction, and system prompts.
 - **RAG and Vector Search:** vector databases, ANN search, HNSW, Product Quantization, semantic search, inverted index, BM25, hybrid search, rerankers, ColBERT, chunking, Contextual Retrieval, HyDE, query rewriting, multi-query retrieval, caching, Agentic RAG, GraphRAG, and Vectorless RAG.
@@ -176,7 +176,7 @@ Let's get started.
 | 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 18      |
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
 | 5      | [Modern LLM Architecture](#module-5-modern-llm-architecture)                                                                                       | 13      |
-| 6      | [Types of Language Models](#module-6-types-of-language-models)                                                                                     | 5       |
+| 6      | [Types of Language Models](#module-6-types-of-language-models)                                                                                     | 6       |
 | 7      | [Training, Fine-Tuning, and Alignment](#module-7-training-fine-tuning-and-alignment)                                                               | 22      |
 | 8      | [Prompt Engineering and Context Engineering](#module-8-prompt-engineering-and-context-engineering)                                                 | 10      |
 | 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 24      |
@@ -2583,9 +2583,10 @@ By the end of this module, we will know which type of model to pick for a given 
 
 1. [What are Small Language Models (SLMs) and When Should We Use Them?](https://outcomeschool.com/blog/small-language-models-slms)
 2. [What are Large Reasoning Models (LRMs) and How Are They Different from LLMs?](https://outcomeschool.com/blog/large-reasoning-models)
-3. [What are Recursive Language Models (RLMs) and How Do They Work?](https://outcomeschool.com/blog/recursive-language-models)
-4. [How do Diffusion Language Models (DLMs) work?](https://outcomeschool.com/blog/how-do-diffusion-language-models-dlms-work)
-5. [Jev and System One Models Explained](https://outcomeschool.com/blog/jev-and-system-one-models-explained)
+3. [What is Test-Time Compute? How LLMs Think Longer to Get Better Answers](https://outcomeschool.com/blog/test-time-compute)
+4. [What are Recursive Language Models (RLMs) and How Do They Work?](https://outcomeschool.com/blog/recursive-language-models)
+5. [How do Diffusion Language Models (DLMs) work?](https://outcomeschool.com/blog/how-do-diffusion-language-models-dlms-work)
+6. [Jev and System One Models Explained](https://outcomeschool.com/blog/jev-and-system-one-models-explained)
 
 ---
 
@@ -2630,7 +2631,26 @@ We will cover the following:
 
 Let's get started: [What are Large Reasoning Models (LRMs) and How Are They Different from LLMs?](https://outcomeschool.com/blog/large-reasoning-models)
 
-### 6.3 What are Recursive Language Models (RLMs) and How Do They Work?
+### 6.3 What is Test-Time Compute? How LLMs Think Longer to Get Better Answers
+
+In this blog, we will learn about Test-Time Compute, the extra computing work an LLM does at the moment we ask it a question, so that it can think longer and give a better answer. We will also see how an LLM thinks longer by writing its reasoning, trying many answers, and fixing its own answer, and how reasoning models are trained to think longer.
+
+We will cover the following:
+
+- Training time vs test time
+- The problem with a fixed effort for every question
+- What is Test-Time Compute?
+- Way 1: Thinking step by step
+- Way 2: Trying many answers and taking a vote
+- Way 3: Trying many answers and letting a judge pick the best
+- Way 4: Checking and fixing its own answer
+- How reasoning models learn to think longer
+- Scaling Test-Time Compute
+- Advantages and disadvantages
+
+Let's get started: [What is Test-Time Compute? How LLMs Think Longer to Get Better Answers](https://outcomeschool.com/blog/test-time-compute)
+
+### 6.4 What are Recursive Language Models (RLMs) and How Do They Work?
 
 In this blog, we will learn about **Recursive Language Models (RLMs)**, a new way of using language models to handle very large inputs that do not fit in the model's context window.
 
@@ -2651,7 +2671,7 @@ We will cover the following:
 
 Let's get started: [What are Recursive Language Models (RLMs) and How Do They Work?](https://outcomeschool.com/blog/recursive-language-models)
 
-### 6.4 How do Diffusion Language Models (DLMs) work?
+### 6.5 How do Diffusion Language Models (DLMs) work?
 
 In this blog, we will learn about Diffusion Language Models (DLMs), a new way to make models write text. They promise to generate words in a different way than the LLMs we use today, and that too much faster in many cases.
 
@@ -2673,7 +2693,7 @@ We will cover the following:
 
 Let's get started: [How do Diffusion Language Models (DLMs) work?](https://outcomeschool.com/blog/how-do-diffusion-language-models-dlms-work)
 
-### 6.5 Jev and System One Models Explained
+### 6.6 Jev and System One Models Explained
 
 In this blog, we will learn about Jev and System One Models, a new kind of AI model that does not write text at all but only makes fast decisions that our software can use directly. We will also see what System One and System Two thinking mean, why using a normal LLM for small decisions is slow and unreliable, how Jev answers many questions in a single pass instead of one word at a time, what a typed answer is, how the probability attached to every answer is made honest, why Jev cannot hallucinate, and where it works well and where it fails.
 
