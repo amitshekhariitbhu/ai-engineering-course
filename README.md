@@ -178,7 +178,7 @@ Let's get started.
 | 5      | [Modern LLM Architecture](#module-5-modern-llm-architecture)                                                                                       | 13      |
 | 6      | [Types of Language Models](#module-6-types-of-language-models)                                                                                     | 6       |
 | 7      | [Training, Fine-Tuning, and Alignment](#module-7-training-fine-tuning-and-alignment)                                                               | 25      |
-| 8      | [Prompt Engineering and Context Engineering](#module-8-prompt-engineering-and-context-engineering)                                                 | 10      |
+| 8      | [Prompt Engineering and Context Engineering](#module-8-prompt-engineering-and-context-engineering)                                                 | 11      |
 | 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 25      |
 | 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 26      |
 | 11     | [Agentic Engineering and Agent Frameworks](#module-11-agentic-engineering-and-agent-frameworks)                                                    | 9       |
@@ -3287,8 +3287,9 @@ By the end of this module, we will be able to design prompts and contexts that m
 6. [How does Prompt Chaining work?](https://outcomeschool.com/blog/how-does-prompt-chaining-work)
 7. [How does Prompt Caching work?](https://outcomeschool.com/blog/how-does-prompt-caching-work)
 8. [What is Context Engineering?](https://outcomeschool.com/blog/context-engineering)
-9. [How does context compaction work?](https://outcomeschool.com/blog/how-does-context-compaction-work)
-10. [How does the System Prompt work?](https://outcomeschool.com/blog/system-prompt)
+9. [Prompt Engineering vs Context Engineering](https://outcomeschool.com/blog/prompt-engineering-vs-context-engineering)
+10. [How does context compaction work?](https://outcomeschool.com/blog/how-does-context-compaction-work)
+11. [How does the System Prompt work?](https://outcomeschool.com/blog/system-prompt)
 
 ---
 
@@ -3445,7 +3446,23 @@ We will cover the following:
 
 Let's get started: [What is Context Engineering?](https://outcomeschool.com/blog/context-engineering)
 
-### 8.9 How does context compaction work?
+### 8.9 Prompt Engineering vs Context Engineering
+
+In this blog, we will learn about Prompt Engineering vs Context Engineering. We will also see what the context of an LLM is, what Prompt Engineering is with an example, why a good prompt alone is not enough, what Context Engineering is and its common techniques, how both differ from each other, and when to focus on which one.
+
+We will cover the following:
+
+- What is the context of an LLM?
+- What is Prompt Engineering?
+- Why a good prompt is not enough
+- What is Context Engineering?
+- Techniques of Context Engineering
+- Prompt Engineering vs Context Engineering
+- When to focus on which one
+
+Let's get started: [Prompt Engineering vs Context Engineering](https://outcomeschool.com/blog/prompt-engineering-vs-context-engineering)
+
+### 8.10 How does context compaction work?
 
 In this blog, we will learn about how context compaction works in Large Language Models. We will also see why long conversations overflow the context window, how summarization shrinks the older messages without losing the important points, and where compaction is used in real AI agents.
 
@@ -3465,7 +3482,7 @@ We will cover the following:
 
 Let's get started: [How does context compaction work?](https://outcomeschool.com/blog/how-does-context-compaction-work)
 
-### 8.10 How does the System Prompt work?
+### 8.11 How does the System Prompt work?
 
 In this blog, we will learn about how the System Prompt works. We will also see the three roles in a chat with an LLM, how the system prompt is joined with our messages before the LLM reads them, why the LLM gives it extra importance, why it must be sent again on every request, how to write a good one, and where it works well and where it fails.
 
