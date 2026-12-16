@@ -180,7 +180,7 @@ Let's get started.
 | 7      | [Training, Fine-Tuning, and Alignment](#module-7-training-fine-tuning-and-alignment)                                                               | 25      |
 | 8      | [Prompt Engineering and Context Engineering](#module-8-prompt-engineering-and-context-engineering)                                                 | 11      |
 | 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 26      |
-| 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 27      |
+| 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 28      |
 | 11     | [Agentic Engineering and Agent Frameworks](#module-11-agentic-engineering-and-agent-frameworks)                                                    | 9       |
 | 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 20      |
 | 13     | [Evaluation and Observability](#module-13-evaluation-and-observability)                                                                            | 6       |
@@ -4121,28 +4121,29 @@ By the end of this module, we will be able to design a single agent, give it too
 3. [LLM vs AI Agent](https://outcomeschool.com/blog/llm-vs-ai-agent)
 4. [AI Agent vs Chatbot](https://outcomeschool.com/blog/ai-agent-vs-chatbot)
 5. [AI Agent vs Agentic AI](https://outcomeschool.com/blog/ai-agent-vs-agentic-ai)
-6. [How does Function Calling work in LLMs?](https://outcomeschool.com/blog/how-does-function-calling-work-in-llms)
-7. [What is an AI Agent Loop?](https://outcomeschool.com/blog/ai-agent-loop)
-8. [What is a ReAct Agent? How It Thinks and Acts, Explained](https://outcomeschool.com/blog/react-agent)
-9. [What is a Plan-and-Execute Agent and How Does It Work?](https://outcomeschool.com/blog/plan-and-execute-agent)
-10. [What is a Reflection Agent? How It Generates, Critiques, and Revises](https://outcomeschool.com/blog/reflection-agent)
-11. [How Does AI Agent Memory Work? The Memory Stack Explained](https://outcomeschool.com/blog/ai-agent-memory)
-12. [How does ChatGPT remember you?](https://outcomeschool.com/blog/how-does-chatgpt-remember-you)
-13. [What is MCP (Model Context Protocol)?](https://outcomeschool.com/blog/what-is-mcp-model-context-protocol)
-14. [MCP vs API](https://outcomeschool.com/blog/mcp-vs-api)
-15. [What is an MCP Server and How Do You Build One?](https://outcomeschool.com/blog/mcp-server)
-16. [What are Agent Skills?](https://outcomeschool.com/blog/what-are-agent-skills)
-17. [What is OKF (Open Knowledge Format)?](https://outcomeschool.com/blog/what-is-okf-open-knowledge-format)
-18. [What are Multi-Agent Systems and When Should We Use Them?](https://outcomeschool.com/blog/multi-agent-systems)
-19. [What are AI SubAgents? Why We Need Them and How They Work](https://outcomeschool.com/blog/ai-subagents)
-20. [How AI Agents Communicate](https://outcomeschool.com/blog/how-ai-agents-communicate)
-21. [How does the Agent-to-Agent (A2A) Protocol work?](https://outcomeschool.com/blog/agent-to-agent-protocol-a2a)
-22. [What is AI Orchestration? How It Works and the Common Patterns](https://outcomeschool.com/blog/ai-orchestration)
-23. [What is Sakana Fugu? The Technical Report Explained](https://outcomeschool.com/blog/decoding-sakana-fugu)
-24. [How do Computer-Use Agents work?](https://outcomeschool.com/blog/how-do-computer-use-agents-work)
-25. [How do Browser Agents work?](https://outcomeschool.com/blog/how-do-browser-agents-work)
-26. [How do Human-in-the-Loop agents work?](https://outcomeschool.com/blog/human-in-the-loop-agents)
-27. [How does a deep research agent work?](https://outcomeschool.com/blog/deep-research-agent)
+6. [What is an Agentic Workflow? AI Agent vs Workflow Explained](https://outcomeschool.com/blog/agentic-workflow)
+7. [How does Function Calling work in LLMs?](https://outcomeschool.com/blog/how-does-function-calling-work-in-llms)
+8. [What is an AI Agent Loop?](https://outcomeschool.com/blog/ai-agent-loop)
+9. [What is a ReAct Agent? How It Thinks and Acts, Explained](https://outcomeschool.com/blog/react-agent)
+10. [What is a Plan-and-Execute Agent and How Does It Work?](https://outcomeschool.com/blog/plan-and-execute-agent)
+11. [What is a Reflection Agent? How It Generates, Critiques, and Revises](https://outcomeschool.com/blog/reflection-agent)
+12. [How Does AI Agent Memory Work? The Memory Stack Explained](https://outcomeschool.com/blog/ai-agent-memory)
+13. [How does ChatGPT remember you?](https://outcomeschool.com/blog/how-does-chatgpt-remember-you)
+14. [What is MCP (Model Context Protocol)?](https://outcomeschool.com/blog/what-is-mcp-model-context-protocol)
+15. [MCP vs API](https://outcomeschool.com/blog/mcp-vs-api)
+16. [What is an MCP Server and How Do You Build One?](https://outcomeschool.com/blog/mcp-server)
+17. [What are Agent Skills?](https://outcomeschool.com/blog/what-are-agent-skills)
+18. [What is OKF (Open Knowledge Format)?](https://outcomeschool.com/blog/what-is-okf-open-knowledge-format)
+19. [What are Multi-Agent Systems and When Should We Use Them?](https://outcomeschool.com/blog/multi-agent-systems)
+20. [What are AI SubAgents? Why We Need Them and How They Work](https://outcomeschool.com/blog/ai-subagents)
+21. [How AI Agents Communicate](https://outcomeschool.com/blog/how-ai-agents-communicate)
+22. [How does the Agent-to-Agent (A2A) Protocol work?](https://outcomeschool.com/blog/agent-to-agent-protocol-a2a)
+23. [What is AI Orchestration? How It Works and the Common Patterns](https://outcomeschool.com/blog/ai-orchestration)
+24. [What is Sakana Fugu? The Technical Report Explained](https://outcomeschool.com/blog/decoding-sakana-fugu)
+25. [How do Computer-Use Agents work?](https://outcomeschool.com/blog/how-do-computer-use-agents-work)
+26. [How do Browser Agents work?](https://outcomeschool.com/blog/how-do-browser-agents-work)
+27. [How do Human-in-the-Loop agents work?](https://outcomeschool.com/blog/human-in-the-loop-agents)
+28. [How does a deep research agent work?](https://outcomeschool.com/blog/deep-research-agent)
 
 ---
 
@@ -4231,7 +4232,23 @@ We will cover the following:
 
 Let's get started: [AI Agent vs Agentic AI](https://outcomeschool.com/blog/ai-agent-vs-agentic-ai)
 
-### 10.6 How does Function Calling work in LLMs?
+### 10.6 What is an Agentic Workflow? AI Agent vs Workflow Explained
+
+In this blog, we will learn about the Agentic Workflow. We will also see how a single LLM call differs from a multi-step system, what a workflow is, what an AI Agent is, the common workflow patterns, how AI Agent vs Workflow differ, and when to use which one.
+
+We will cover the following:
+
+- From a single LLM call to many steps
+- What is an Agentic Workflow?
+- What is a Workflow?
+- Common workflow patterns
+- What is an AI Agent?
+- AI Agent vs Workflow
+- When to use which one?
+
+Let's get started: [What is an Agentic Workflow? AI Agent vs Workflow Explained](https://outcomeschool.com/blog/agentic-workflow)
+
+### 10.7 How does Function Calling work in LLMs?
 
 In this blog, we will learn about how Function Calling works in LLMs. We will see what it is, why we need it, the key insight behind it, and how it powers AI agents and assistants step by step.
 
@@ -4250,7 +4267,7 @@ We will cover the following:
 
 Let's get started: [How does Function Calling work in LLMs?](https://outcomeschool.com/blog/how-does-function-calling-work-in-llms)
 
-### 10.7 What is an AI Agent Loop?
+### 10.8 What is an AI Agent Loop?
 
 In this blog, we will learn about the AI Agent Loop - what it is, why an AI Agent needs it, the think-act-observe cycle that powers it, how the loop knows when to stop, and the common ways the loop fails.
 
@@ -4269,7 +4286,7 @@ We will cover the following:
 
 Let's get started: [What is an AI Agent Loop?](https://outcomeschool.com/blog/ai-agent-loop)
 
-### 10.8 What is a ReAct Agent? How It Thinks and Acts, Explained
+### 10.9 What is a ReAct Agent? How It Thinks and Acts, Explained
 
 In this blog, we will learn about the ReAct Agent - what it is, how it is built, its anatomy, how it thinks and acts, and how to handle its common failure modes.
 
@@ -4287,7 +4304,7 @@ We will cover the following:
 
 Let's get started: [What is a ReAct Agent? How It Thinks and Acts, Explained](https://outcomeschool.com/blog/react-agent)
 
-### 10.9 What is a Plan-and-Execute Agent and How Does It Work?
+### 10.10 What is a Plan-and-Execute Agent and How Does It Work?
 
 In this blog, we will learn about the Plan-and-Execute Agent - what it is, its anatomy, how it plans and runs the steps, how it differs from a ReAct Agent, and how to handle its common failure modes.
 
@@ -4304,7 +4321,7 @@ We will cover the following:
 
 Let's get started: [What is a Plan-and-Execute Agent and How Does It Work?](https://outcomeschool.com/blog/plan-and-execute-agent)
 
-### 10.10 What is a Reflection Agent? How It Generates, Critiques, and Revises
+### 10.11 What is a Reflection Agent? How It Generates, Critiques, and Revises
 
 In this blog, we will learn about the Reflection Agent - what it is, how it is built, its anatomy, how it generates, critiques, and revises its own work, and how to handle its common failure modes.
 
@@ -4321,7 +4338,7 @@ We will cover the following:
 
 Let's get started: [What is a Reflection Agent? How It Generates, Critiques, and Revises](https://outcomeschool.com/blog/reflection-agent)
 
-### 10.11 How Does AI Agent Memory Work? The Memory Stack Explained
+### 10.12 How Does AI Agent Memory Work? The Memory Stack Explained
 
 In this blog, we will learn about AI Agent Memory - why agents need it, the memory stack, the four core operations (write, read, update, forget), how memory flows at runtime, and the common mistakes.
 
@@ -4338,7 +4355,7 @@ We will cover the following:
 
 Let's get started: [How Does AI Agent Memory Work? The Memory Stack Explained](https://outcomeschool.com/blog/ai-agent-memory)
 
-### 10.12 How does ChatGPT remember you?
+### 10.13 How does ChatGPT remember you?
 
 In this blog, we will learn how ChatGPT remembers us across chats even though the model itself remembers nothing. We will see why LLMs forget by default, how saved memories, chat history, and Custom Instructions work, and how these memories are added to the prompt before every reply.
 
@@ -4359,7 +4376,7 @@ We will cover the following:
 
 Let's get started: [How does ChatGPT remember you?](https://outcomeschool.com/blog/how-does-chatgpt-remember-you)
 
-### 10.13 What is MCP (Model Context Protocol)?
+### 10.14 What is MCP (Model Context Protocol)?
 
 In this blog, we will learn about MCP (Model Context Protocol). We will also see the problem it solves, the pieces it is made of, how a request travels from the AI model all the way to a tool and back, and what we must be careful about while using it.
 
@@ -4380,7 +4397,7 @@ We will cover the following:
 
 Let's get started: [What is MCP (Model Context Protocol)?](https://outcomeschool.com/blog/what-is-mcp-model-context-protocol)
 
-### 10.14 MCP vs API
+### 10.15 MCP vs API
 
 In this blog, we will learn about MCP vs API. We will also see what an API is, what MCP is, why we need MCP when we already have APIs, how an MCP server wraps an API with code, how MCP and API differ from each other, and when to use which one.
 
@@ -4395,7 +4412,7 @@ We will cover the following:
 
 Let's get started: [MCP vs API](https://outcomeschool.com/blog/mcp-vs-api)
 
-### 10.15 What is an MCP Server and How Do You Build One?
+### 10.16 What is an MCP Server and How Do You Build One?
 
 In this blog, we will learn about MCP Servers and how to build one. We will also see the problem that MCP solves, how the host, the client, and the server work together, what tools, resources, and prompts are, what happens step by step when the LLM uses a tool, and how to build, test, and connect our own MCP Server in Python.
 
@@ -4412,7 +4429,7 @@ We will cover the following:
 
 Let's get started: [What is an MCP Server and How Do You Build One?](https://outcomeschool.com/blog/mcp-server)
 
-### 10.16 What are Agent Skills?
+### 10.17 What are Agent Skills?
 
 In this blog, we will learn about Agent Skills. We will also see why we need them, what is inside a Skill, how the description makes an agent pick up the right Skill by itself, how progressive disclosure keeps the context window free, how Agent Skills differ from MCP, and how we can create our own Skill.
 
@@ -4434,7 +4451,7 @@ We will cover the following:
 
 Let's get started: [What are Agent Skills?](https://outcomeschool.com/blog/what-are-agent-skills)
 
-### 10.17 What is OKF (Open Knowledge Format)?
+### 10.18 What is OKF (Open Knowledge Format)?
 
 In this blog, we will learn about OKF (Open Knowledge Format). We will also see why the knowledge about our data stays scattered across many places, how OKF writes that knowledge down as a folder of plain markdown files which any AI agent or any tool can read, and where it fits along with [MCP](https://outcomeschool.com/blog/what-is-mcp-model-context-protocol) and [Agent Skills](https://outcomeschool.com/blog/what-are-agent-skills) in the real world.
 
@@ -4454,7 +4471,7 @@ We will cover the following:
 
 Let's get started: [What is OKF (Open Knowledge Format)?](https://outcomeschool.com/blog/what-is-okf-open-knowledge-format)
 
-### 10.18 What are Multi-Agent Systems and When Should We Use Them?
+### 10.19 What are Multi-Agent Systems and When Should We Use Them?
 
 In this blog, we will learn about Multi-Agent Systems - what they are, the three pillars that hold them together, the common agent roles, how agents communicate and coordinate, the trade-offs, and when to use them.
 
@@ -4473,7 +4490,7 @@ We will cover the following:
 
 Let's get started: [What are Multi-Agent Systems and When Should We Use Them?](https://outcomeschool.com/blog/multi-agent-systems)
 
-### 10.19 What are AI SubAgents? Why We Need Them and How They Work
+### 10.20 What are AI SubAgents? Why We Need Them and How They Work
 
 In this blog, we will learn about AI SubAgents. We will understand what they are, why we need them, how they work, and how to use them to build AI systems that can handle big and complex tasks.
 
@@ -4490,7 +4507,7 @@ We will cover the following:
 
 Let's get started: [What are AI SubAgents? Why We Need Them and How They Work](https://outcomeschool.com/blog/ai-subagents)
 
-### 10.20 How AI Agents Communicate
+### 10.21 How AI Agents Communicate
 
 In this blog, we will learn about how AI agents communicate. We will understand why agents need to communicate, the main ways they talk to each other, the message format, and the protocols that make agents work together to finish complex tasks.
 
@@ -4512,7 +4529,7 @@ We will cover the following:
 
 Let's get started: [How AI Agents Communicate](https://outcomeschool.com/blog/how-ai-agents-communicate)
 
-### 10.21 How does the Agent-to-Agent (A2A) Protocol work?
+### 10.22 How does the Agent-to-Agent (A2A) Protocol work?
 
 In this blog, we will learn about how the Agent-to-Agent (A2A) Protocol works. We will also see why agents from different companies need a common language, how an agent describes itself with an Agent Card, how one agent sends work to another as a Task, how long-running work is handled with streaming and push notifications, how A2A is different from MCP, and where it works well and where it fails.
 
@@ -4532,7 +4549,7 @@ We will cover the following:
 
 Let's get started: [How does the Agent-to-Agent (A2A) Protocol work?](https://outcomeschool.com/blog/agent-to-agent-protocol-a2a)
 
-### 10.22 What is AI Orchestration? How It Works and the Common Patterns
+### 10.23 What is AI Orchestration? How It Works and the Common Patterns
 
 In this blog, we will learn about AI Orchestration. We will understand what it is, why we need it, how it is different from [AI Agents](https://outcomeschool.com/blog/ai-agent), and the common patterns we use to coordinate multiple LLMs, tools, and steps together to build real AI products.
 
@@ -4555,7 +4572,7 @@ We will cover the following:
 
 Let's get started: [What is AI Orchestration? How It Works and the Common Patterns](https://outcomeschool.com/blog/ai-orchestration)
 
-### 10.23 What is Sakana Fugu? The Technical Report Explained
+### 10.24 What is Sakana Fugu? The Technical Report Explained
 
 In this blog, we are going to learn about Sakana Fugu, a family of AI models that work like a conductor for a team of other AI models.
 
@@ -4578,7 +4595,7 @@ We will cover the following:
 
 Let's get started: [What is Sakana Fugu? The Technical Report Explained](https://outcomeschool.com/blog/decoding-sakana-fugu)
 
-### 10.24 How do Computer-Use Agents work?
+### 10.25 How do Computer-Use Agents work?
 
 In this blog, we will learn about how computer-use agents work.
 
@@ -4598,7 +4615,7 @@ We will cover the following:
 
 Let's get started: [How do Computer-Use Agents work?](https://outcomeschool.com/blog/how-do-computer-use-agents-work)
 
-### 10.25 How do Browser Agents work?
+### 10.26 How do Browser Agents work?
 
 In this blog, we will learn about how browser agents work. We will also see how a browser agent sees a web page, how it takes actions, and how the observe-think-act loop completes a task from start to finish.
 
@@ -4619,7 +4636,7 @@ We will cover the following:
 
 Let's get started: [How do Browser Agents work?](https://outcomeschool.com/blog/how-do-browser-agents-work)
 
-### 10.26 How do Human-in-the-Loop agents work?
+### 10.27 How do Human-in-the-Loop agents work?
 
 In this blog, we will learn about how Human-in-the-Loop agents work. We will also see why a fully automatic agent is risky, the points where a human can step in, how an agent pauses and continues after the human replies, how to decide which actions need a human, and where this approach works well and where it slows us down.
 
@@ -4637,7 +4654,7 @@ We will cover the following:
 
 Let's get started: [How do Human-in-the-Loop agents work?](https://outcomeschool.com/blog/human-in-the-loop-agents)
 
-### 10.27 How does a deep research agent work?
+### 10.28 How does a deep research agent work?
 
 In this blog, we will learn about how a deep research agent works. We will also see why a normal LLM answer is not enough for big questions, how the agent plans, searches, reads, takes notes, and finds gaps in a loop, how many helper agents can research in parallel, how the final report with sources is written, and where deep research works well and where it fails.
 
