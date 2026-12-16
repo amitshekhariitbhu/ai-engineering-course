@@ -181,7 +181,7 @@ Let's get started.
 | 8      | [Prompt Engineering and Context Engineering](#module-8-prompt-engineering-and-context-engineering)                                                 | 10      |
 | 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 25      |
 | 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 26      |
-| 11     | [Agentic Engineering and Agent Frameworks](#module-11-agentic-engineering-and-agent-frameworks)                                                    | 8       |
+| 11     | [Agentic Engineering and Agent Frameworks](#module-11-agentic-engineering-and-agent-frameworks)                                                    | 9       |
 | 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 20      |
 | 13     | [Evaluation and Observability](#module-13-evaluation-and-observability)                                                                            | 6       |
 | 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 6       |
@@ -4589,8 +4589,9 @@ By the end of this module, we will know how to engineer the harness, the loop, a
 4. [AI Is Only as Good as Our Definition of Done](https://outcomeschool.com/blog/ai-is-only-as-good-as-our-definition-of-done)
 5. [How does LangChain work?](https://outcomeschool.com/blog/how-does-langchain-work)
 6. [How does LangGraph work?](https://outcomeschool.com/blog/how-does-langgraph-work)
-7. [How does Claude Code work?](https://outcomeschool.com/blog/how-does-claude-code-work)
-8. [How does Cursor work?](https://outcomeschool.com/blog/how-does-cursor-work)
+7. [LangChain vs LangGraph vs LangSmith](https://outcomeschool.com/blog/langchain-vs-langgraph-vs-langsmith)
+8. [How does Claude Code work?](https://outcomeschool.com/blog/how-does-claude-code-work)
+9. [How does Cursor work?](https://outcomeschool.com/blog/how-does-cursor-work)
 
 ---
 
@@ -4709,7 +4710,23 @@ We will cover the following:
 
 Let's get started: [How does LangGraph work?](https://outcomeschool.com/blog/how-does-langgraph-work)
 
-### 11.7 How does Claude Code work?
+### 11.7 LangChain vs LangGraph vs LangSmith
+
+In this blog, we will learn about LangChain vs LangGraph vs LangSmith. We will also see the problem each one solves, how LangChain connects the building blocks, how LangGraph controls an agent with nodes, edges, and state, how LangSmith shows us what is happening inside, how the three work together, and when to use which one.
+
+We will cover the following:
+
+- The problem: building an LLM application from scratch
+- What is LangChain?
+- What is LangGraph?
+- What is LangSmith?
+- How do the three work together?
+- LangChain vs LangGraph vs LangSmith
+- When to use which one
+
+Let's get started: [LangChain vs LangGraph vs LangSmith](https://outcomeschool.com/blog/langchain-vs-langgraph-vs-langsmith)
+
+### 11.8 How does Claude Code work?
 
 In this blog, we will learn about how Claude Code works. We will also see what Claude Code is, why a normal AI chatbot is not enough, how the agent loop drives it, what tools give it its eyes and hands, how it searches a big project and verifies its own work, and how CLAUDE.md, permissions, plan mode, subagents, and hooks fit together.
 
@@ -4729,7 +4746,7 @@ We will cover the following:
 
 Let's get started: [How does Claude Code work?](https://outcomeschool.com/blog/how-does-claude-code-work)
 
-### 11.8 How does Cursor work?
+### 11.9 How does Cursor work?
 
 In this blog, we will learn about how Cursor works. We will also see what Cursor is, why it is a code editor with an AI brain on top, how it indexes our codebase into embeddings and searches it by meaning, how Tab autocomplete, Chat, and Agent mode work, how Cursor applies changes through a diff, why it uses different models for different jobs, and how it tries to keep our code private.
 
