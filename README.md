@@ -176,7 +176,7 @@ Let's get started.
 | 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 21      |
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
 | 5      | [Modern LLM Architecture](#module-5-modern-llm-architecture)                                                                                       | 13      |
-| 6      | [Types of Language Models](#module-6-types-of-language-models)                                                                                     | 6       |
+| 6      | [Types of Language Models](#module-6-types-of-language-models)                                                                                     | 7       |
 | 7      | [Training, Fine-Tuning, and Alignment](#module-7-training-fine-tuning-and-alignment)                                                               | 25      |
 | 8      | [Prompt Engineering and Context Engineering](#module-8-prompt-engineering-and-context-engineering)                                                 | 11      |
 | 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 26      |
@@ -2641,6 +2641,7 @@ By the end of this module, we will know which type of model to pick for a given 
 4. [What are Recursive Language Models (RLMs) and How Do They Work?](https://outcomeschool.com/blog/recursive-language-models)
 5. [How do Diffusion Language Models (DLMs) work?](https://outcomeschool.com/blog/how-do-diffusion-language-models-dlms-work)
 6. [Jev and System One Models Explained](https://outcomeschool.com/blog/jev-and-system-one-models-explained)
+7. [Open-Source LLM vs Closed LLM](https://outcomeschool.com/blog/open-source-llm-vs-closed-llm)
 
 ---
 
@@ -2766,6 +2767,21 @@ We will cover the following:
 - When to Use Which One
 
 Let's get started: [Jev and System One Models Explained](https://outcomeschool.com/blog/jev-and-system-one-models-explained)
+
+### 6.7 Open-Source LLM vs Closed LLM
+
+In this blog, we will learn about Open-Source LLM vs Closed LLM. We will also see what the weights of a model are, how we use each type of LLM, what open-weight means, how they differ in cost, privacy, control, and quality, and when to use which one.
+
+We will cover the following:
+
+- What are the weights of an LLM?
+- What is an Open-Source LLM?
+- What is a Closed LLM?
+- Open-weight vs truly open-source
+- Open-Source LLM vs Closed LLM
+- When to use which one?
+
+Let's get started: [Open-Source LLM vs Closed LLM](https://outcomeschool.com/blog/open-source-llm-vs-closed-llm)
 
 ---
 
