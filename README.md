@@ -180,7 +180,7 @@ Let's get started.
 | 7      | [Training, Fine-Tuning, and Alignment](#module-7-training-fine-tuning-and-alignment)                                                               | 25      |
 | 8      | [Prompt Engineering and Context Engineering](#module-8-prompt-engineering-and-context-engineering)                                                 | 11      |
 | 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 27      |
-| 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 30      |
+| 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 31      |
 | 11     | [Agentic Engineering and Agent Frameworks](#module-11-agentic-engineering-and-agent-frameworks)                                                    | 9       |
 | 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 20      |
 | 13     | [Evaluation and Observability](#module-13-evaluation-and-observability)                                                                            | 6       |
@@ -4174,12 +4174,13 @@ By the end of this module, we will be able to design a single agent, give it too
 22. [What are AI SubAgents? Why We Need Them and How They Work](https://outcomeschool.com/blog/ai-subagents)
 23. [How AI Agents Communicate](https://outcomeschool.com/blog/how-ai-agents-communicate)
 24. [How does the Agent-to-Agent (A2A) Protocol work?](https://outcomeschool.com/blog/agent-to-agent-protocol-a2a)
-25. [What is AI Orchestration? How It Works and the Common Patterns](https://outcomeschool.com/blog/ai-orchestration)
-26. [What is Sakana Fugu? The Technical Report Explained](https://outcomeschool.com/blog/decoding-sakana-fugu)
-27. [How do Computer-Use Agents work?](https://outcomeschool.com/blog/how-do-computer-use-agents-work)
-28. [How do Browser Agents work?](https://outcomeschool.com/blog/how-do-browser-agents-work)
-29. [How do Human-in-the-Loop agents work?](https://outcomeschool.com/blog/human-in-the-loop-agents)
-30. [How does a deep research agent work?](https://outcomeschool.com/blog/deep-research-agent)
+25. [MCP vs A2A](https://outcomeschool.com/blog/mcp-vs-a2a)
+26. [What is AI Orchestration? How It Works and the Common Patterns](https://outcomeschool.com/blog/ai-orchestration)
+27. [What is Sakana Fugu? The Technical Report Explained](https://outcomeschool.com/blog/decoding-sakana-fugu)
+28. [How do Computer-Use Agents work?](https://outcomeschool.com/blog/how-do-computer-use-agents-work)
+29. [How do Browser Agents work?](https://outcomeschool.com/blog/how-do-browser-agents-work)
+30. [How do Human-in-the-Loop agents work?](https://outcomeschool.com/blog/human-in-the-loop-agents)
+31. [How does a deep research agent work?](https://outcomeschool.com/blog/deep-research-agent)
 
 ---
 
@@ -4618,7 +4619,24 @@ We will cover the following:
 
 Let's get started: [How does the Agent-to-Agent (A2A) Protocol work?](https://outcomeschool.com/blog/agent-to-agent-protocol-a2a)
 
-### 10.25 What is AI Orchestration? How It Works and the Common Patterns
+### 10.25 MCP vs A2A
+
+In this blog, we will learn about MCP vs A2A. We will also see what MCP is and how an agent uses tools through it, what A2A is and how one agent hands over a task to another agent, the same travel assistant built with both, how they differ from each other, and when to use which one.
+
+We will cover the following:
+
+- Tools vs Agents
+- What is MCP?
+- How does MCP work?
+- What is A2A?
+- How does A2A work?
+- The same travel assistant with both
+- MCP vs A2A
+- When to use which one?
+
+Let's get started: [MCP vs A2A](https://outcomeschool.com/blog/mcp-vs-a2a)
+
+### 10.26 What is AI Orchestration? How It Works and the Common Patterns
 
 In this blog, we will learn about AI Orchestration. We will understand what it is, why we need it, how it is different from [AI Agents](https://outcomeschool.com/blog/ai-agent), and the common patterns we use to coordinate multiple LLMs, tools, and steps together to build real AI products.
 
@@ -4641,7 +4659,7 @@ We will cover the following:
 
 Let's get started: [What is AI Orchestration? How It Works and the Common Patterns](https://outcomeschool.com/blog/ai-orchestration)
 
-### 10.26 What is Sakana Fugu? The Technical Report Explained
+### 10.27 What is Sakana Fugu? The Technical Report Explained
 
 In this blog, we are going to learn about Sakana Fugu, a family of AI models that work like a conductor for a team of other AI models.
 
@@ -4664,7 +4682,7 @@ We will cover the following:
 
 Let's get started: [What is Sakana Fugu? The Technical Report Explained](https://outcomeschool.com/blog/decoding-sakana-fugu)
 
-### 10.27 How do Computer-Use Agents work?
+### 10.28 How do Computer-Use Agents work?
 
 In this blog, we will learn about how computer-use agents work.
 
@@ -4684,7 +4702,7 @@ We will cover the following:
 
 Let's get started: [How do Computer-Use Agents work?](https://outcomeschool.com/blog/how-do-computer-use-agents-work)
 
-### 10.28 How do Browser Agents work?
+### 10.29 How do Browser Agents work?
 
 In this blog, we will learn about how browser agents work. We will also see how a browser agent sees a web page, how it takes actions, and how the observe-think-act loop completes a task from start to finish.
 
@@ -4705,7 +4723,7 @@ We will cover the following:
 
 Let's get started: [How do Browser Agents work?](https://outcomeschool.com/blog/how-do-browser-agents-work)
 
-### 10.29 How do Human-in-the-Loop agents work?
+### 10.30 How do Human-in-the-Loop agents work?
 
 In this blog, we will learn about how Human-in-the-Loop agents work. We will also see why a fully automatic agent is risky, the points where a human can step in, how an agent pauses and continues after the human replies, how to decide which actions need a human, and where this approach works well and where it slows us down.
 
@@ -4723,7 +4741,7 @@ We will cover the following:
 
 Let's get started: [How do Human-in-the-Loop agents work?](https://outcomeschool.com/blog/human-in-the-loop-agents)
 
-### 10.30 How does a deep research agent work?
+### 10.31 How does a deep research agent work?
 
 In this blog, we will learn about how a deep research agent works. We will also see why a normal LLM answer is not enough for big questions, how the agent plans, searches, reads, takes notes, and finds gaps in a loop, how many helper agents can research in parallel, how the final report with sources is written, and where deep research works well and where it fails.
 
