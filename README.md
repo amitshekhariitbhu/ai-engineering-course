@@ -179,7 +179,7 @@ Let's get started.
 | 6      | [Types of Language Models](#module-6-types-of-language-models)                                                                                     | 7       |
 | 7      | [Training, Fine-Tuning, and Alignment](#module-7-training-fine-tuning-and-alignment)                                                               | 25      |
 | 8      | [Prompt Engineering and Context Engineering](#module-8-prompt-engineering-and-context-engineering)                                                 | 11      |
-| 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 26      |
+| 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 27      |
 | 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 28      |
 | 11     | [Agentic Engineering and Agent Frameworks](#module-11-agentic-engineering-and-agent-frameworks)                                                    | 9       |
 | 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 20      |
@@ -3583,10 +3583,11 @@ By the end of this module, we will be able to build a production-grade RAG pipel
 20. [How do Query Rewriting and Multi-Query Retrieval work?](https://outcomeschool.com/blog/how-do-query-rewriting-and-multi-query-retrieval-work)
 21. [How does an Embedding Cache work?](https://outcomeschool.com/blog/how-does-an-embedding-cache-work)
 22. [How does Semantic Caching work?](https://outcomeschool.com/blog/how-does-semantic-caching-work)
-23. [What is Agentic RAG? How It Works and When to Use It](https://outcomeschool.com/blog/agentic-rag)
-24. [What is GraphRAG? How Knowledge Graphs Improve RAG](https://outcomeschool.com/blog/graphrag)
-25. [What is Vectorless RAG? RAG Without Embeddings or a Vector Database](https://outcomeschool.com/blog/vectorless-rag)
-26. [How does Text-to-SQL work with LLMs?](https://outcomeschool.com/blog/text-to-sql)
+23. [RAG vs CAG](https://outcomeschool.com/blog/rag-vs-cag)
+24. [What is Agentic RAG? How It Works and When to Use It](https://outcomeschool.com/blog/agentic-rag)
+25. [What is GraphRAG? How Knowledge Graphs Improve RAG](https://outcomeschool.com/blog/graphrag)
+26. [What is Vectorless RAG? RAG Without Embeddings or a Vector Database](https://outcomeschool.com/blog/vectorless-rag)
+27. [How does Text-to-SQL work with LLMs?](https://outcomeschool.com/blog/text-to-sql)
 
 ---
 
@@ -4036,7 +4037,23 @@ We will cover the following:
 
 Let's get started: [How does Semantic Caching work?](https://outcomeschool.com/blog/how-does-semantic-caching-work)
 
-### 9.23 What is Agentic RAG? How It Works and When to Use It
+### 9.23 RAG vs CAG
+
+In this blog, we will learn about RAG vs CAG. We will also see how RAG answers from our documents, what the KV Cache is, how CAG uses it to skip the search, the same assistant built with both, how they differ from each other, and when to use which one.
+
+We will cover the following:
+
+- The problem both solve
+- What is RAG?
+- What is the KV Cache?
+- What is CAG?
+- The same assistant with both
+- RAG vs CAG
+- When to use which one?
+
+Let's get started: [RAG vs CAG](https://outcomeschool.com/blog/rag-vs-cag)
+
+### 9.24 What is Agentic RAG? How It Works and When to Use It
 
 In this blog, we will learn about Agentic RAG - what it is, why standard RAG falls short, the agentic RAG loop, the three building blocks, the common patterns, when to use it, and the limitations to keep in mind.
 
@@ -4060,7 +4077,7 @@ Let's get started: [What is Agentic RAG? How It Works and When to Use It](https:
 
 Watch the video: [Agentic RAG Explained](https://www.youtube.com/watch?v=6nSegpuWJVw)
 
-### 9.24 What is GraphRAG? How Knowledge Graphs Improve RAG
+### 9.25 What is GraphRAG? How Knowledge Graphs Improve RAG
 
 In this blog, we will learn about GraphRAG and how it improves retrieval by using a knowledge graph along with [vector search](https://outcomeschool.com/blog/how-does-a-vector-database-work).
 
@@ -4078,7 +4095,7 @@ We will cover the following:
 
 Let's get started: [What is GraphRAG? How Knowledge Graphs Improve RAG](https://outcomeschool.com/blog/graphrag)
 
-### 9.25 What is Vectorless RAG? RAG Without Embeddings or a Vector Database
+### 9.26 What is Vectorless RAG? RAG Without Embeddings or a Vector Database
 
 In this blog, we will learn about Vectorless RAG, a way of answering questions from our own documents without converting those documents into numbers and without using any vector database. We will also see how the normal RAG works, why the vector part creates problems, how a Vectorless RAG system reads a document the way a human reads a book, how the tree structure and the search happen step by step, what the advantages and disadvantages are, and when to use which one.
 
@@ -4099,7 +4116,7 @@ We will cover the following:
 
 Let's get started: [What is Vectorless RAG? RAG Without Embeddings or a Vector Database](https://outcomeschool.com/blog/vectorless-rag)
 
-### 9.26 How does Text-to-SQL work with LLMs?
+### 9.27 How does Text-to-SQL work with LLMs?
 
 In this blog, we will learn about how Text-to-SQL works with LLMs. We will also see what a database and SQL are, how an LLM turns a question into SQL step by step, how we give the LLM the right tables from the database, how we check and fix the generated SQL, how we keep it safe, and where it works well and where it fails.
 
