@@ -180,7 +180,7 @@ Let's get started.
 | 7      | [Training, Fine-Tuning, and Alignment](#module-7-training-fine-tuning-and-alignment)                                                               | 25      |
 | 8      | [Prompt Engineering and Context Engineering](#module-8-prompt-engineering-and-context-engineering)                                                 | 11      |
 | 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 27      |
-| 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 28      |
+| 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 29      |
 | 11     | [Agentic Engineering and Agent Frameworks](#module-11-agentic-engineering-and-agent-frameworks)                                                    | 9       |
 | 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 20      |
 | 13     | [Evaluation and Observability](#module-13-evaluation-and-observability)                                                                            | 6       |
@@ -4166,18 +4166,19 @@ By the end of this module, we will be able to design a single agent, give it too
 14. [What is MCP (Model Context Protocol)?](https://outcomeschool.com/blog/what-is-mcp-model-context-protocol)
 15. [MCP vs API](https://outcomeschool.com/blog/mcp-vs-api)
 16. [What is an MCP Server and How Do You Build One?](https://outcomeschool.com/blog/mcp-server)
-17. [What are Agent Skills?](https://outcomeschool.com/blog/what-are-agent-skills)
-18. [What is OKF (Open Knowledge Format)?](https://outcomeschool.com/blog/what-is-okf-open-knowledge-format)
-19. [What are Multi-Agent Systems and When Should We Use Them?](https://outcomeschool.com/blog/multi-agent-systems)
-20. [What are AI SubAgents? Why We Need Them and How They Work](https://outcomeschool.com/blog/ai-subagents)
-21. [How AI Agents Communicate](https://outcomeschool.com/blog/how-ai-agents-communicate)
-22. [How does the Agent-to-Agent (A2A) Protocol work?](https://outcomeschool.com/blog/agent-to-agent-protocol-a2a)
-23. [What is AI Orchestration? How It Works and the Common Patterns](https://outcomeschool.com/blog/ai-orchestration)
-24. [What is Sakana Fugu? The Technical Report Explained](https://outcomeschool.com/blog/decoding-sakana-fugu)
-25. [How do Computer-Use Agents work?](https://outcomeschool.com/blog/how-do-computer-use-agents-work)
-26. [How do Browser Agents work?](https://outcomeschool.com/blog/how-do-browser-agents-work)
-27. [How do Human-in-the-Loop agents work?](https://outcomeschool.com/blog/human-in-the-loop-agents)
-28. [How does a deep research agent work?](https://outcomeschool.com/blog/deep-research-agent)
+17. [MCP vs CLI](https://outcomeschool.com/blog/mcp-vs-cli)
+18. [What are Agent Skills?](https://outcomeschool.com/blog/what-are-agent-skills)
+19. [What is OKF (Open Knowledge Format)?](https://outcomeschool.com/blog/what-is-okf-open-knowledge-format)
+20. [What are Multi-Agent Systems and When Should We Use Them?](https://outcomeschool.com/blog/multi-agent-systems)
+21. [What are AI SubAgents? Why We Need Them and How They Work](https://outcomeschool.com/blog/ai-subagents)
+22. [How AI Agents Communicate](https://outcomeschool.com/blog/how-ai-agents-communicate)
+23. [How does the Agent-to-Agent (A2A) Protocol work?](https://outcomeschool.com/blog/agent-to-agent-protocol-a2a)
+24. [What is AI Orchestration? How It Works and the Common Patterns](https://outcomeschool.com/blog/ai-orchestration)
+25. [What is Sakana Fugu? The Technical Report Explained](https://outcomeschool.com/blog/decoding-sakana-fugu)
+26. [How do Computer-Use Agents work?](https://outcomeschool.com/blog/how-do-computer-use-agents-work)
+27. [How do Browser Agents work?](https://outcomeschool.com/blog/how-do-browser-agents-work)
+28. [How do Human-in-the-Loop agents work?](https://outcomeschool.com/blog/human-in-the-loop-agents)
+29. [How does a deep research agent work?](https://outcomeschool.com/blog/deep-research-agent)
 
 ---
 
@@ -4463,7 +4464,24 @@ We will cover the following:
 
 Let's get started: [What is an MCP Server and How Do You Build One?](https://outcomeschool.com/blog/mcp-server)
 
-### 10.17 What are Agent Skills?
+### 10.17 MCP vs CLI
+
+In this blog, we will learn about MCP vs CLI. We will also see what each one is, how an AI agent uses tools through MCP, how an AI agent uses tools through a CLI, the same task done both ways, how they differ from each other, and when to use which one.
+
+We will cover the following:
+
+- How does an AI agent use tools?
+- What is a CLI?
+- How does an AI agent use a CLI?
+- What is MCP?
+- How does an AI agent use MCP?
+- The same task done both ways
+- MCP vs CLI
+- When to use which one?
+
+Let's get started: [MCP vs CLI](https://outcomeschool.com/blog/mcp-vs-cli)
+
+### 10.18 What are Agent Skills?
 
 In this blog, we will learn about Agent Skills. We will also see why we need them, what is inside a Skill, how the description makes an agent pick up the right Skill by itself, how progressive disclosure keeps the context window free, how Agent Skills differ from MCP, and how we can create our own Skill.
 
@@ -4485,7 +4503,7 @@ We will cover the following:
 
 Let's get started: [What are Agent Skills?](https://outcomeschool.com/blog/what-are-agent-skills)
 
-### 10.18 What is OKF (Open Knowledge Format)?
+### 10.19 What is OKF (Open Knowledge Format)?
 
 In this blog, we will learn about OKF (Open Knowledge Format). We will also see why the knowledge about our data stays scattered across many places, how OKF writes that knowledge down as a folder of plain markdown files which any AI agent or any tool can read, and where it fits along with [MCP](https://outcomeschool.com/blog/what-is-mcp-model-context-protocol) and [Agent Skills](https://outcomeschool.com/blog/what-are-agent-skills) in the real world.
 
@@ -4505,7 +4523,7 @@ We will cover the following:
 
 Let's get started: [What is OKF (Open Knowledge Format)?](https://outcomeschool.com/blog/what-is-okf-open-knowledge-format)
 
-### 10.19 What are Multi-Agent Systems and When Should We Use Them?
+### 10.20 What are Multi-Agent Systems and When Should We Use Them?
 
 In this blog, we will learn about Multi-Agent Systems - what they are, the three pillars that hold them together, the common agent roles, how agents communicate and coordinate, the trade-offs, and when to use them.
 
@@ -4524,7 +4542,7 @@ We will cover the following:
 
 Let's get started: [What are Multi-Agent Systems and When Should We Use Them?](https://outcomeschool.com/blog/multi-agent-systems)
 
-### 10.20 What are AI SubAgents? Why We Need Them and How They Work
+### 10.21 What are AI SubAgents? Why We Need Them and How They Work
 
 In this blog, we will learn about AI SubAgents. We will understand what they are, why we need them, how they work, and how to use them to build AI systems that can handle big and complex tasks.
 
@@ -4541,7 +4559,7 @@ We will cover the following:
 
 Let's get started: [What are AI SubAgents? Why We Need Them and How They Work](https://outcomeschool.com/blog/ai-subagents)
 
-### 10.21 How AI Agents Communicate
+### 10.22 How AI Agents Communicate
 
 In this blog, we will learn about how AI agents communicate. We will understand why agents need to communicate, the main ways they talk to each other, the message format, and the protocols that make agents work together to finish complex tasks.
 
@@ -4563,7 +4581,7 @@ We will cover the following:
 
 Let's get started: [How AI Agents Communicate](https://outcomeschool.com/blog/how-ai-agents-communicate)
 
-### 10.22 How does the Agent-to-Agent (A2A) Protocol work?
+### 10.23 How does the Agent-to-Agent (A2A) Protocol work?
 
 In this blog, we will learn about how the Agent-to-Agent (A2A) Protocol works. We will also see why agents from different companies need a common language, how an agent describes itself with an Agent Card, how one agent sends work to another as a Task, how long-running work is handled with streaming and push notifications, how A2A is different from MCP, and where it works well and where it fails.
 
@@ -4583,7 +4601,7 @@ We will cover the following:
 
 Let's get started: [How does the Agent-to-Agent (A2A) Protocol work?](https://outcomeschool.com/blog/agent-to-agent-protocol-a2a)
 
-### 10.23 What is AI Orchestration? How It Works and the Common Patterns
+### 10.24 What is AI Orchestration? How It Works and the Common Patterns
 
 In this blog, we will learn about AI Orchestration. We will understand what it is, why we need it, how it is different from [AI Agents](https://outcomeschool.com/blog/ai-agent), and the common patterns we use to coordinate multiple LLMs, tools, and steps together to build real AI products.
 
@@ -4606,7 +4624,7 @@ We will cover the following:
 
 Let's get started: [What is AI Orchestration? How It Works and the Common Patterns](https://outcomeschool.com/blog/ai-orchestration)
 
-### 10.24 What is Sakana Fugu? The Technical Report Explained
+### 10.25 What is Sakana Fugu? The Technical Report Explained
 
 In this blog, we are going to learn about Sakana Fugu, a family of AI models that work like a conductor for a team of other AI models.
 
@@ -4629,7 +4647,7 @@ We will cover the following:
 
 Let's get started: [What is Sakana Fugu? The Technical Report Explained](https://outcomeschool.com/blog/decoding-sakana-fugu)
 
-### 10.25 How do Computer-Use Agents work?
+### 10.26 How do Computer-Use Agents work?
 
 In this blog, we will learn about how computer-use agents work.
 
@@ -4649,7 +4667,7 @@ We will cover the following:
 
 Let's get started: [How do Computer-Use Agents work?](https://outcomeschool.com/blog/how-do-computer-use-agents-work)
 
-### 10.26 How do Browser Agents work?
+### 10.27 How do Browser Agents work?
 
 In this blog, we will learn about how browser agents work. We will also see how a browser agent sees a web page, how it takes actions, and how the observe-think-act loop completes a task from start to finish.
 
@@ -4670,7 +4688,7 @@ We will cover the following:
 
 Let's get started: [How do Browser Agents work?](https://outcomeschool.com/blog/how-do-browser-agents-work)
 
-### 10.27 How do Human-in-the-Loop agents work?
+### 10.28 How do Human-in-the-Loop agents work?
 
 In this blog, we will learn about how Human-in-the-Loop agents work. We will also see why a fully automatic agent is risky, the points where a human can step in, how an agent pauses and continues after the human replies, how to decide which actions need a human, and where this approach works well and where it slows us down.
 
@@ -4688,7 +4706,7 @@ We will cover the following:
 
 Let's get started: [How do Human-in-the-Loop agents work?](https://outcomeschool.com/blog/human-in-the-loop-agents)
 
-### 10.28 How does a deep research agent work?
+### 10.29 How does a deep research agent work?
 
 In this blog, we will learn about how a deep research agent works. We will also see why a normal LLM answer is not enough for big questions, how the agent plans, searches, reads, takes notes, and finds gaps in a loop, how many helper agents can research in parallel, how the final report with sources is written, and where deep research works well and where it fails.
 
