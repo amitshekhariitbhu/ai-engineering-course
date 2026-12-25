@@ -182,7 +182,7 @@ Let's get started.
 | 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 27      |
 | 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 31      |
 | 11     | [Agentic Engineering and Agent Frameworks](#module-11-agentic-engineering-and-agent-frameworks)                                                    | 9       |
-| 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 22      |
+| 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 23      |
 | 13     | [Evaluation and Observability](#module-13-evaluation-and-observability)                                                                            | 6       |
 | 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 6       |
 | 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 14      |
@@ -4989,8 +4989,9 @@ By the end of this module, we will understand TTFT, TPOT, and throughput, and kn
 18. [How does llama.cpp run LLMs on everyday hardware?](https://outcomeschool.com/blog/how-does-llama-cpp-run-llms-on-everyday-hardware)
 19. [How does Ollama work?](https://outcomeschool.com/blog/how-does-ollama-work)
 20. [How does vLLM work?](https://outcomeschool.com/blog/how-does-vllm-work)
-21. [How does SGLang work?](https://outcomeschool.com/blog/how-does-sglang-work)
-22. [How does TensorRT-LLM work?](https://outcomeschool.com/blog/how-does-tensorrt-llm-work)
+21. [How Many Users Can One GPU Serve with vLLM?](https://outcomeschool.com/blog/vllm-concurrent-users)
+22. [How does SGLang work?](https://outcomeschool.com/blog/how-does-sglang-work)
+23. [How does TensorRT-LLM work?](https://outcomeschool.com/blog/how-does-tensorrt-llm-work)
 
 ---
 
@@ -5381,7 +5382,24 @@ We will cover the following:
 
 Let's get started: [How does vLLM work?](https://outcomeschool.com/blog/how-does-vllm-work)
 
-### 12.21 How does SGLang work?
+### 12.21 How Many Users Can One GPU Serve with vLLM?
+
+In this blog, we will learn about how many users one GPU can serve with vLLM. We will also see how vLLM serves many users together, how to calculate the limit from the GPU memory, how the speed for each user puts a second limit, how to convert online users into active requests, how to measure the real number, and how to serve more users on the same GPU.
+
+We will cover the following:
+
+- Online users vs active requests
+- How does vLLM serve many users together?
+- Limit 1: The GPU memory
+- Limit 2: The speed for each user
+- From online users to active requests
+- How to find the real number
+- What happens when we cross the limit?
+- How to serve more users on the same GPU
+
+Let's get started: [How Many Users Can One GPU Serve with vLLM?](https://outcomeschool.com/blog/vllm-concurrent-users)
+
+### 12.22 How does SGLang work?
 
 In this blog, we will learn about how SGLang works. We will also see what problem it solves, how it makes serving large language models faster, and the clever ideas that make it special.
 
@@ -5402,7 +5420,7 @@ We will cover the following:
 
 Let's get started: [How does SGLang work?](https://outcomeschool.com/blog/how-does-sglang-work)
 
-### 12.22 How does TensorRT-LLM work?
+### 12.23 How does TensorRT-LLM work?
 
 In this blog, we will learn about how TensorRT-LLM works, NVIDIA's own engine that squeezes the highest possible speed out of an NVIDIA GPU when it runs a large language model. We will also see what inference means, what a GPU kernel is, why a normal model run wastes a lot of the GPU's time, how TensorRT-LLM prepares the model ahead of time instead of figuring things out on the fly, how kernel fusion, quantization, the paged KV cache, in-flight batching, CUDA graphs, and speculative decoding each add speed, how one model is spread across many GPUs, and where it works well and where it fails.
 
