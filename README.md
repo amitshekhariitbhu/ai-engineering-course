@@ -182,7 +182,7 @@ Let's get started.
 | 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 27      |
 | 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 31      |
 | 11     | [Agentic Engineering and Agent Frameworks](#module-11-agentic-engineering-and-agent-frameworks)                                                    | 9       |
-| 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 23      |
+| 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 24      |
 | 13     | [Evaluation and Observability](#module-13-evaluation-and-observability)                                                                            | 6       |
 | 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 6       |
 | 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 14      |
@@ -4990,8 +4990,9 @@ By the end of this module, we will understand TTFT, TPOT, and throughput, and kn
 19. [How does Ollama work?](https://outcomeschool.com/blog/how-does-ollama-work)
 20. [How does vLLM work?](https://outcomeschool.com/blog/how-does-vllm-work)
 21. [How Many Users Can One GPU Serve with vLLM?](https://outcomeschool.com/blog/vllm-concurrent-users)
-22. [How does SGLang work?](https://outcomeschool.com/blog/how-does-sglang-work)
-23. [How does TensorRT-LLM work?](https://outcomeschool.com/blog/how-does-tensorrt-llm-work)
+22. [How Do You Fix CUDA Out of Memory in vLLM?](https://outcomeschool.com/blog/cuda-out-of-memory-in-vllm)
+23. [How does SGLang work?](https://outcomeschool.com/blog/how-does-sglang-work)
+24. [How does TensorRT-LLM work?](https://outcomeschool.com/blog/how-does-tensorrt-llm-work)
 
 ---
 
@@ -5399,7 +5400,25 @@ We will cover the following:
 
 Let's get started: [How Many Users Can One GPU Serve with vLLM?](https://outcomeschool.com/blog/vllm-concurrent-users)
 
-### 12.22 How does SGLang work?
+### 12.22 How Do You Fix CUDA Out of Memory in vLLM?
+
+In this blog, we will learn about how to fix CUDA out of memory in vLLM. We will also see where the GPU memory goes when vLLM runs, how to find the moment of the error from the logs, how to fix the error at each moment, what `--gpu-memory-utilization` really does, and in which order we must try the fixes.
+
+We will cover the following:
+
+- Where does the GPU memory go in vLLM?
+- Step 1: Check who is using the GPU
+- Step 2: Find when the error comes
+- Case 1: The error comes while loading the model
+- Case 2: The error comes while creating the KV cache
+- Case 3: The error comes during the warmup
+- Case 4: The error comes while serving the requests
+- What does --gpu-memory-utilization really do?
+- In which order must we try the fixes?
+
+Let's get started: [How Do You Fix CUDA Out of Memory in vLLM?](https://outcomeschool.com/blog/cuda-out-of-memory-in-vllm)
+
+### 12.23 How does SGLang work?
 
 In this blog, we will learn about how SGLang works. We will also see what problem it solves, how it makes serving large language models faster, and the clever ideas that make it special.
 
@@ -5420,7 +5439,7 @@ We will cover the following:
 
 Let's get started: [How does SGLang work?](https://outcomeschool.com/blog/how-does-sglang-work)
 
-### 12.23 How does TensorRT-LLM work?
+### 12.24 How does TensorRT-LLM work?
 
 In this blog, we will learn about how TensorRT-LLM works, NVIDIA's own engine that squeezes the highest possible speed out of an NVIDIA GPU when it runs a large language model. We will also see what inference means, what a GPU kernel is, why a normal model run wastes a lot of the GPU's time, how TensorRT-LLM prepares the model ahead of time instead of figuring things out on the fly, how kernel fusion, quantization, the paged KV cache, in-flight batching, CUDA graphs, and speculative decoding each add speed, how one model is spread across many GPUs, and where it works well and where it fails.
 
