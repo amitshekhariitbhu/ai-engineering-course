@@ -186,7 +186,7 @@ Let's get started.
 | 13     | [Evaluation and Observability](#module-13-evaluation-and-observability)                                                                            | 6       |
 | 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 6       |
 | 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 14      |
-| 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 23      |
+| 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 24      |
 | 17     | [Voice AI Agents: Architecture, Turn-Taking, and Interruptions](#module-17-voice-ai-agents-architecture-turn-taking-and-interruptions)             | 25      |
 | 18     | [Voice AI Agents: Latency, Audio, and Telephony](#module-18-voice-ai-agents-latency-audio-and-telephony)                                           | 21      |
 | 19     | [Voice AI Agents: Conversation Design, Speech Models, and Production](#module-19-voice-ai-agents-conversation-design-speech-models-and-production) | 37      |
@@ -6100,9 +6100,10 @@ By the end of this module, we will be able to design an AI system end to end, fr
 18. [What is LLM Routing? How to Send Each Query to the Right LLM](https://outcomeschool.com/blog/llm-routing)
 19. [How does an LLM Gateway work?](https://outcomeschool.com/blog/llm-gateway)
 20. [How to Deploy an LLM in Production?](https://outcomeschool.com/blog/llm-deployment-in-production)
-21. [What is System Design?](https://outcomeschool.com/blog/system-design)
-22. [HTTP Request vs HTTP Long-Polling vs WebSocket vs Server-Sent Events](https://outcomeschool.com/blog/http-request-long-polling-websocket-sse)
-23. [How do Voice And Video Call Work?](https://outcomeschool.com/blog/voice-and-video-call)
+21. [Self-Hosted LLM vs API: When Does Self-Hosting Become Cheaper?](https://outcomeschool.com/blog/self-hosted-llm-vs-api)
+22. [What is System Design?](https://outcomeschool.com/blog/system-design)
+23. [HTTP Request vs HTTP Long-Polling vs WebSocket vs Server-Sent Events](https://outcomeschool.com/blog/http-request-long-polling-websocket-sse)
+24. [How do Voice And Video Call Work?](https://outcomeschool.com/blog/voice-and-video-call)
 
 ---
 
@@ -6485,9 +6486,28 @@ We will cover the following:
 
 Let's get started: [How to Deploy an LLM in Production?](https://outcomeschool.com/blog/llm-deployment-in-production)
 
+### 16.21 Self-Hosted LLM vs API: When Does Self-Hosting Become Cheaper?
+
+In this blog, we will learn about Self-Hosted LLM vs API and when self-hosting becomes cheaper. We will also see how each one charges us, how to find the number of requests where both cost the same, why an idle GPU makes the tokens expensive, how to check if one GPU can handle our traffic, and when to use which one.
+
+We will cover the following:
+
+- How does an API charge us?
+- How does self-hosting charge us?
+- The break-even point
+- A calculator in Python
+- The API price changes everything
+- The problem of the idle GPU
+- Can our GPU handle the traffic?
+- Reasons other than the cost
+- Self-Hosted LLM vs API
+- When to use which one?
+
+Let's get started: [Self-Hosted LLM vs API: When Does Self-Hosting Become Cheaper?](https://outcomeschool.com/blog/self-hosted-llm-vs-api)
+
 **Supporting lessons for AI System Design:**
 
-### 16.21 What is System Design?
+### 16.22 What is System Design?
 
 In this blog, we will learn what is System Design.
 
@@ -6499,7 +6519,7 @@ We will cover the following:
 
 Let's get started: [What is System Design?](https://outcomeschool.com/blog/system-design)
 
-### 16.22 HTTP Request vs HTTP Long-Polling vs WebSocket vs Server-Sent Events
+### 16.23 HTTP Request vs HTTP Long-Polling vs WebSocket vs Server-Sent Events
 
 In this blog, we are going to learn the **HTTP Request** vs **Http Long-Polling** vs **WebSocket** vs **Server-Sent Events(SSE)**.
 
@@ -6513,7 +6533,7 @@ We will cover the following:
 
 Let's get started: [HTTP Request vs HTTP Long-Polling vs WebSocket vs Server-Sent Events](https://outcomeschool.com/blog/http-request-long-polling-websocket-sse)
 
-### 16.23 How do Voice And Video Call Work?
+### 16.24 How do Voice And Video Call Work?
 
 This blog is all about how voice and video call works on a high level.
 
