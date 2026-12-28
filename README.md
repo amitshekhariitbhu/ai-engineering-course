@@ -136,7 +136,7 @@ In this AI Engineering Course, we will learn:
 - **Prompt Engineering and Context Engineering:** in-context learning, chain-of-thought, self-consistency, tree of thoughts, prompt chaining, prompt caching, context compaction, and system prompts.
 - **RAG and Vector Search:** vector databases, ANN search, HNSW, Product Quantization, semantic search, inverted index, BM25, hybrid search, rerankers, ColBERT, chunking, Contextual Retrieval, HyDE, query rewriting, multi-query retrieval, caching, Agentic RAG, GraphRAG, and Vectorless RAG.
 - **AI Agents:** function calling, the agent loop, ReAct, Plan-and-Execute, Reflection, memory, MCP, Agent Skills, multi-agent systems, SubAgents, orchestration, computer-use agents, browser agents, human-in-the-loop agents, and deep research agents.
-- **Agentic Engineering:** harness engineering, loop engineering, graph engineering, spec-driven development, LangChain, LangGraph, Claude Code, and Cursor.
+- **Agentic Engineering:** harness engineering, loop engineering, graph engineering, spec-driven development, LangChain, LangGraph, durable execution, Claude Code, and Cursor.
 - **LLM Inference Engineering:** prefill vs decode, KV cache, paged attention, continuous batching, speculative decoding, Medusa, EAGLE, quantization, pruning, GGUF, llama.cpp, Ollama, vLLM, SGLang, and TensorRT-LLM.
 - **Evaluation and Observability:** LLM evaluation, LLM as a judge, AI agent evaluation, and agent observability.
 - **AI Safety and Security:** guardrails, prompt injection, jailbreaking, watermarking, data poisoning, and AI agent security.
@@ -181,7 +181,7 @@ Let's get started.
 | 8      | [Prompt Engineering and Context Engineering](#module-8-prompt-engineering-and-context-engineering)                                                 | 11      |
 | 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 27      |
 | 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 31      |
-| 11     | [Agentic Engineering and Agent Frameworks](#module-11-agentic-engineering-and-agent-frameworks)                                                    | 10      |
+| 11     | [Agentic Engineering and Agent Frameworks](#module-11-agentic-engineering-and-agent-frameworks)                                                    | 11      |
 | 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 24      |
 | 13     | [Evaluation and Observability](#module-13-evaluation-and-observability)                                                                            | 6       |
 | 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 6       |
@@ -4781,8 +4781,9 @@ By the end of this module, we will know how to engineer the harness, the loop, a
 6. [How does LangChain work?](https://outcomeschool.com/blog/how-does-langchain-work)
 7. [How does LangGraph work?](https://outcomeschool.com/blog/how-does-langgraph-work)
 8. [LangChain vs LangGraph vs LangSmith](https://outcomeschool.com/blog/langchain-vs-langgraph-vs-langsmith)
-9. [How does Claude Code work?](https://outcomeschool.com/blog/how-does-claude-code-work)
-10. [How does Cursor work?](https://outcomeschool.com/blog/how-does-cursor-work)
+9. [What is Durable Execution for AI Agents?](https://outcomeschool.com/blog/durable-execution-for-ai-agents)
+10. [How does Claude Code work?](https://outcomeschool.com/blog/how-does-claude-code-work)
+11. [How does Cursor work?](https://outcomeschool.com/blog/how-does-cursor-work)
 
 ---
 
@@ -4936,7 +4937,27 @@ We will cover the following:
 
 Let's get started: [LangChain vs LangGraph vs LangSmith](https://outcomeschool.com/blog/langchain-vs-langgraph-vs-langsmith)
 
-### 11.9 How does Claude Code work?
+### 11.9 What is Durable Execution for AI Agents?
+
+In this blog, we will learn about durable execution for AI agents. We will also see why agents lose their work when they crash, how durable execution saves and replays the steps with a small Python example, how it handles retries and long waits, why a step must be safe to run twice, and when to use it.
+
+We will cover the following:
+
+- The problem: a crash in the middle
+- What is durable execution?
+- How does durable execution work?
+- Let's build a small version in Python
+- Why must the workflow code be deterministic?
+- Retries: handling a step that fails
+- Why must a step be safe to run twice?
+- Waiting for a human without holding a server
+- Durable execution vs saving the chat history
+- Tools for durable execution
+- When to use durable execution
+
+Let's get started: [What is Durable Execution for AI Agents?](https://outcomeschool.com/blog/durable-execution-for-ai-agents)
+
+### 11.10 How does Claude Code work?
 
 In this blog, we will learn about how Claude Code works. We will also see what Claude Code is, why a normal AI chatbot is not enough, how the agent loop drives it, what tools give it its eyes and hands, how it searches a big project and verifies its own work, and how CLAUDE.md, permissions, plan mode, subagents, and hooks fit together.
 
@@ -4956,7 +4977,7 @@ We will cover the following:
 
 Let's get started: [How does Claude Code work?](https://outcomeschool.com/blog/how-does-claude-code-work)
 
-### 11.10 How does Cursor work?
+### 11.11 How does Cursor work?
 
 In this blog, we will learn about how Cursor works. We will also see what Cursor is, why it is a code editor with an AI brain on top, how it indexes our codebase into embeddings and searches it by meaning, how Tab autocomplete, Chat, and Agent mode work, how Cursor applies changes through a diff, why it uses different models for different jobs, and how it tries to keep our code private.
 
