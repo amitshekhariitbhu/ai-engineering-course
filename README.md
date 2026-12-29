@@ -129,7 +129,7 @@ In this AI Engineering Course, we will learn:
 - **Machine Learning foundations:** supervised, unsupervised, and reinforcement learning, loss functions, regularization, precision and recall.
 - **Deep Learning:** gradient descent, backpropagation, cross-entropy, dropout, normalization, CNNs, RNNs, Graph Neural Networks, PyTorch, and TensorFlow.
 - **The Transformer architecture:** tokenization, BPE, embeddings, self attention, the math behind Q, K, and V, multi-head attention, causal masking, RoPE, and the feed-forward network.
-- **How LLMs generate text:** temperature, top-k and top-p sampling, greedy decoding and beam search, logprobs, constrained decoding, token streaming, the context window, and the lost in the middle problem.
+- **How LLMs generate text:** temperature, top-k and top-p sampling, greedy decoding and beam search, logprobs, constrained decoding, structured outputs, token streaming, the context window, and the lost in the middle problem.
 - **Modern LLM architecture:** Mixture of Experts (MoE), Grouped Query Attention (GQA), Multi-Head Latent Attention (MLA), sliding window attention, attention sinks, linear attention, Mamba, Flash Attention, SwiGLU, Multi-Token Prediction (MTP), and DeepSeek-V4.
 - **Types of language models:** SLMs, Large Reasoning Models, test-time compute, Recursive Language Models, Diffusion Language Models, and System One Models.
 - **Fine-tuning and alignment:** fine-tuning, instruction tuning, LoRA, prefix tuning, knowledge distillation, model merging, continual learning, RLHF, InstructGPT, PPO, DPO, and GRPO.
@@ -174,7 +174,7 @@ Let's get started.
 | 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 42      |
 | 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 35      |
 | 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 22      |
-| 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 10      |
+| 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 11      |
 | 5      | [Modern LLM Architecture](#module-5-modern-llm-architecture)                                                                                       | 13      |
 | 6      | [Types of Language Models](#module-6-types-of-language-models)                                                                                     | 7       |
 | 7      | [Training, Fine-Tuning, and Alignment](#module-7-training-fine-tuning-and-alignment)                                                               | 25      |
@@ -2162,10 +2162,11 @@ By the end of this module, we will know exactly what happens between the prompt 
 4. [What are Log Probabilities (Logprobs) in LLMs?](https://outcomeschool.com/blog/logprobs-in-llms)
 5. [Stop Tokens in LLMs](https://outcomeschool.com/blog/stop-tokens-in-llms)
 6. [How does Constrained Decoding work?](https://outcomeschool.com/blog/constrained-decoding)
-7. [How does Token Streaming work?](https://outcomeschool.com/blog/how-does-token-streaming-work)
-8. [How does the Context Window work?](https://outcomeschool.com/blog/context-window)
-9. [What is the Lost in the Middle Problem in LLMs and How to Fix It?](https://outcomeschool.com/blog/lost-in-the-middle-problem-in-llms)
-10. [Why Do LLMs Hallucinate? The Token-Level Explanation](https://outcomeschool.com/blog/why-do-llms-hallucinate-the-token-level-explanation)
+7. [What are Structured Outputs in LLMs and How Do They Work?](https://outcomeschool.com/blog/structured-outputs-in-llms)
+8. [How does Token Streaming work?](https://outcomeschool.com/blog/how-does-token-streaming-work)
+9. [How does the Context Window work?](https://outcomeschool.com/blog/context-window)
+10. [What is the Lost in the Middle Problem in LLMs and How to Fix It?](https://outcomeschool.com/blog/lost-in-the-middle-problem-in-llms)
+11. [Why Do LLMs Hallucinate? The Token-Level Explanation](https://outcomeschool.com/blog/why-do-llms-hallucinate-the-token-level-explanation)
 
 ---
 
@@ -2284,7 +2285,27 @@ We will cover the following:
 
 Let's get started: [How does Constrained Decoding work?](https://outcomeschool.com/blog/constrained-decoding)
 
-### 4.7 How does Token Streaming work?
+### 4.7 What are Structured Outputs in LLMs and How Do They Work?
+
+In this blog, we will learn about structured outputs in LLMs. We will also see why asking for JSON in the prompt is not enough, how a schema describes the format, how constrained decoding enforces it token by token with a small Python example, how to use structured outputs in our code, and what they do not guarantee.
+
+We will cover the following:
+
+- The problem: our code cannot read free text
+- What are structured outputs?
+- What is a schema?
+- How do structured outputs work?
+- An example with real numbers
+- Why is it fast enough?
+- How to use structured outputs in our code
+- Structured outputs in tool calling
+- What structured outputs do not guarantee
+- Best practices
+- When to use structured outputs
+
+Let's get started: [What are Structured Outputs in LLMs and How Do They Work?](https://outcomeschool.com/blog/structured-outputs-in-llms)
+
+### 4.8 How does Token Streaming work?
 
 In this blog, we will learn about how Token Streaming works. We will also see why we need it, how the server and the browser talk to each other to make it happen, and where it is used in real systems like ChatGPT and Claude.
 
@@ -2303,7 +2324,7 @@ We will cover the following:
 
 Let's get started: [How does Token Streaming work?](https://outcomeschool.com/blog/how-does-token-streaming-work)
 
-### 4.8 How does the Context Window work?
+### 4.9 How does the Context Window work?
 
 In this blog, we will learn about how the Context Window works in Large Language Models. We will also see why we need it, what tokens are, how the model reads everything inside it, what happens when it gets full, how to manage it, and the common mistakes we must avoid.
 
@@ -2320,7 +2341,7 @@ We will cover the following:
 
 Let's get started: [How does the Context Window work?](https://outcomeschool.com/blog/context-window)
 
-### 4.9 What is the Lost in the Middle Problem in LLMs and How to Fix It?
+### 4.10 What is the Lost in the Middle Problem in LLMs and How to Fix It?
 
 In this blog, we will learn about the Lost in the Middle problem in LLMs, the strange behaviour where a model reads a very long text, uses the beginning and the end very well, and quietly ignores whatever is sitting in the middle. We will also see what a context window really means, how the accuracy forms a U-shaped curve, why the middle gets forgotten, how this silently breaks RAG systems and long conversations, how we can test our own model for it, and what we can do to fix it.
 
@@ -2340,7 +2361,7 @@ Let's get started: [What is the Lost in the Middle Problem in LLMs and How to Fi
 
 Watch the video: [Why is the context window limited in LLMs?](https://www.youtube.com/watch?v=CGIhxIaOg3M)
 
-### 4.10 Why Do LLMs Hallucinate? The Token-Level Explanation
+### 4.11 Why Do LLMs Hallucinate? The Token-Level Explanation
 
 In this blog, we will learn about why LLMs hallucinate, explained at the level of a single token. We will also see what a hallucination really is, how an LLM picks one token at a time with no step for checking whether something is true, why the tokens that carry facts are the risky ones, how a sharp guess differs from a flat guess, the six reasons hallucinations happen, and how we can reduce them at the token level.
 
