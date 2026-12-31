@@ -134,7 +134,7 @@ In this AI Engineering Course, we will learn:
 - **Types of language models:** SLMs, Large Reasoning Models, test-time compute, Recursive Language Models, Diffusion Language Models, and System One Models.
 - **Fine-tuning and alignment:** fine-tuning, instruction tuning, LoRA, prefix tuning, knowledge distillation, model merging, continual learning, RLHF, InstructGPT, PPO, DPO, and GRPO.
 - **Prompt Engineering and Context Engineering:** in-context learning, chain-of-thought, self-consistency, tree of thoughts, prompt chaining, prompt caching, context compaction, and system prompts.
-- **RAG and Vector Search:** vector databases, ANN search, HNSW, Product Quantization, semantic search, inverted index, BM25, hybrid search, rerankers, ColBERT, chunking, Contextual Retrieval, HyDE, query rewriting, multi-query retrieval, caching, Agentic RAG, GraphRAG, and Vectorless RAG.
+- **RAG and Vector Search:** vector databases, ANN search, HNSW, Product Quantization, semantic search, inverted index, BM25, hybrid search, rerankers, ColBERT, chunking, Contextual Retrieval, HyDE, query rewriting, multi-query retrieval, caching, Agentic RAG, GraphRAG, Vectorless RAG, and Multimodal RAG.
 - **AI Agents:** function calling, the agent loop, ReAct, Plan-and-Execute, Reflection, memory, MCP, Agent Skills, multi-agent systems, SubAgents, orchestration, computer-use agents, browser agents, human-in-the-loop agents, and deep research agents.
 - **Agentic Engineering:** harness engineering, loop engineering, graph engineering, spec-driven development, LangChain, LangGraph, durable execution, Claude Code, and Cursor.
 - **LLM Inference Engineering:** prefill vs decode, KV cache, paged attention, continuous batching, speculative decoding, Medusa, EAGLE, quantization, pruning, GGUF, llama.cpp, Ollama, vLLM, SGLang, and TensorRT-LLM.
@@ -179,7 +179,7 @@ Let's get started.
 | 6      | [Types of Language Models](#module-6-types-of-language-models)                                                                                     | 7       |
 | 7      | [Training, Fine-Tuning, and Alignment](#module-7-training-fine-tuning-and-alignment)                                                               | 25      |
 | 8      | [Prompt Engineering and Context Engineering](#module-8-prompt-engineering-and-context-engineering)                                                 | 11      |
-| 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 27      |
+| 9      | [Vector Search and Retrieval-Augmented Generation (RAG)](#module-9-vector-search-and-retrieval-augmented-generation-rag)                           | 28      |
 | 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 31      |
 | 11     | [Agentic Engineering and Agent Frameworks](#module-11-agentic-engineering-and-agent-frameworks)                                                    | 11      |
 | 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 24      |
@@ -3608,7 +3608,8 @@ By the end of this module, we will be able to build a production-grade RAG pipel
 24. [What is Agentic RAG? How It Works and When to Use It](https://outcomeschool.com/blog/agentic-rag)
 25. [What is GraphRAG? How Knowledge Graphs Improve RAG](https://outcomeschool.com/blog/graphrag)
 26. [What is Vectorless RAG? RAG Without Embeddings or a Vector Database](https://outcomeschool.com/blog/vectorless-rag)
-27. [How does Text-to-SQL work with LLMs?](https://outcomeschool.com/blog/text-to-sql)
+27. [What is Multimodal RAG and How Does It Work?](https://outcomeschool.com/blog/multimodal-rag)
+28. [How does Text-to-SQL work with LLMs?](https://outcomeschool.com/blog/text-to-sql)
 
 ---
 
@@ -4137,7 +4138,28 @@ We will cover the following:
 
 Let's get started: [What is Vectorless RAG? RAG Without Embeddings or a Vector Database](https://outcomeschool.com/blog/vectorless-rag)
 
-### 9.27 How does Text-to-SQL work with LLMs?
+### 9.27 What is Multimodal RAG and How Does It Work?
+
+In this blog, we will learn about Multimodal RAG. We will also see what text-only RAG misses, how Multimodal RAG works step by step, the three ways of making images searchable, how to choose between them, a small Python example, how to evaluate it, and where it fails.
+
+We will cover the following:
+
+- What does text-only RAG miss?
+- What is Multimodal RAG?
+- How does Multimodal RAG work?
+- Approach 1: Describe the image in text
+- Approach 2: Put images and text in the same space
+- Approach 3: Search the page as a picture
+- Which approach to choose?
+- A small example in Python
+- How to handle tables and charts
+- How to evaluate it
+- Where does Multimodal RAG fail?
+- When to use Multimodal RAG
+
+Let's get started: [What is Multimodal RAG and How Does It Work?](https://outcomeschool.com/blog/multimodal-rag)
+
+### 9.28 How does Text-to-SQL work with LLMs?
 
 In this blog, we will learn about how Text-to-SQL works with LLMs. We will also see what a database and SQL are, how an LLM turns a question into SQL step by step, how we give the LLM the right tables from the database, how we check and fix the generated SQL, how we keep it safe, and where it works well and where it fails.
 
@@ -8671,7 +8693,7 @@ Yes. Module 10 and Module 11 of this AI Engineering Course cover AI Agents in de
 
 ### Does this AI Engineering Course cover RAG?
 
-Yes. Module 9 of this AI Engineering Course covers RAG from the basics to the advanced: embedding models, Matryoshka Representation Learning, vector databases, ANN search, HNSW, Product Quantization, semantic search, inverted index, BM25, hybrid search, rerankers, ColBERT, chunking strategies, Contextual Retrieval, HyDE, query rewriting, multi-query retrieval, embedding cache, semantic caching, Agentic RAG, GraphRAG, and Vectorless RAG.
+Yes. Module 9 of this AI Engineering Course covers RAG from the basics to the advanced: embedding models, Matryoshka Representation Learning, vector databases, ANN search, HNSW, Product Quantization, semantic search, inverted index, BM25, hybrid search, rerankers, ColBERT, chunking strategies, Contextual Retrieval, HyDE, query rewriting, multi-query retrieval, embedding cache, semantic caching, Agentic RAG, GraphRAG, Vectorless RAG, and Multimodal RAG.
 
 ### Does this AI Engineering Course cover LLM Inference Optimization?
 
