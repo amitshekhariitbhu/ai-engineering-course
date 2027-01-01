@@ -173,7 +173,7 @@ Let's get started.
 | 0      | [Must Know](#module-0-must-know)                                                                                                                   | 1       |
 | 1      | [Machine Learning Foundations](#module-1-machine-learning-foundations)                                                                             | 42      |
 | 2      | [Deep Learning and Neural Networks](#module-2-deep-learning-and-neural-networks)                                                                   | 35      |
-| 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 22      |
+| 3      | [Generative AI and the Transformer Architecture](#module-3-generative-ai-and-the-transformer-architecture)                                         | 23      |
 | 4      | [How LLMs Generate Text](#module-4-how-llms-generate-text)                                                                                         | 11      |
 | 5      | [Modern LLM Architecture](#module-5-modern-llm-architecture)                                                                                       | 13      |
 | 6      | [Types of Language Models](#module-6-types-of-language-models)                                                                                     | 7       |
@@ -1710,27 +1710,28 @@ By the end of this module, we will be able to draw the Transformer from memory a
 **Lessons in this module:**
 
 1. [What is Generative AI?](https://outcomeschool.com/blog/what-is-generative-ai)
-2. [How does an LLM work?](https://outcomeschool.com/blog/large-language-model-llm)
-3. [How does ChatGPT work in Simple Terms?](https://outcomeschool.com/blog/chatgpt)
-4. [What are Autoregressive Models?](https://outcomeschool.com/blog/autoregressive-models)
-5. [Tokenization in LLMs](https://outcomeschool.com/blog/tokenization-in-llms)
-6. [What is Byte Pair Encoding (BPE) in LLMs?](https://outcomeschool.com/blog/bpe-in-llms)
-7. [What are Embeddings?](https://outcomeschool.com/blog/what-are-embeddings)
-8. [Embeddings vs Vectors](https://outcomeschool.com/blog/embeddings-vs-vectors)
-9. [How does Word2Vec work?](https://outcomeschool.com/blog/word2vec)
-10. [How do RNNs and Transformers differ?](https://outcomeschool.com/blog/how-do-rnns-and-transformers-differ)
-11. [How Does the Transformer Architecture Work?](https://outcomeschool.com/blog/decoding-transformer-architecture)
-12. [Encoder vs Decoder in Transformers](https://outcomeschool.com/blog/encoder-vs-decoder-in-transformers)
-13. [What is Self Attention in Transformers and How Does It Work?](https://outcomeschool.com/blog/self-attention-in-transformers)
-14. [How Does Attention Work? The Math Behind Q, K, and V Step by Step](https://outcomeschool.com/blog/math-behind-attention-qkv)
-15. [Why Do We Scale Attention by √dₖ? The Math Behind the Scaling Factor](https://outcomeschool.com/blog/scaling-dot-product-attention)
-16. [What is Causal Masking in Attention and Why Do LLMs Need It?](https://outcomeschool.com/blog/causal-masking-in-attention)
-17. [What is Multi-Head Attention in Transformers and How Does It Work?](https://outcomeschool.com/blog/multi-head-attention-in-transformers)
-18. [What is Cross Attention in Transformers and How Does It Work?](https://outcomeschool.com/blog/cross-attention-in-transformers)
-19. [What is Positional Encoding in Transformers? Sinusoidal, Learned, RoPE, and ALiBi Explained](https://outcomeschool.com/blog/positional-encoding-in-transformers)
-20. [What is RoPE (Rotary Position Embedding)? The Math Behind It](https://outcomeschool.com/blog/math-behind-rope-rotary-position-embedding)
-21. [How do LLMs extend their Context Window? Position Interpolation and YaRN Explained](https://outcomeschool.com/blog/context-window-extension)
-22. [What is the Feed-Forward Network in LLMs and What Does It Do?](https://outcomeschool.com/blog/feed-forward-networks-in-llms)
+2. [What is a Foundation Model?](https://outcomeschool.com/blog/foundation-model)
+3. [How does an LLM work?](https://outcomeschool.com/blog/large-language-model-llm)
+4. [How does ChatGPT work in Simple Terms?](https://outcomeschool.com/blog/chatgpt)
+5. [What are Autoregressive Models?](https://outcomeschool.com/blog/autoregressive-models)
+6. [Tokenization in LLMs](https://outcomeschool.com/blog/tokenization-in-llms)
+7. [What is Byte Pair Encoding (BPE) in LLMs?](https://outcomeschool.com/blog/bpe-in-llms)
+8. [What are Embeddings?](https://outcomeschool.com/blog/what-are-embeddings)
+9. [Embeddings vs Vectors](https://outcomeschool.com/blog/embeddings-vs-vectors)
+10. [How does Word2Vec work?](https://outcomeschool.com/blog/word2vec)
+11. [How do RNNs and Transformers differ?](https://outcomeschool.com/blog/how-do-rnns-and-transformers-differ)
+12. [How Does the Transformer Architecture Work?](https://outcomeschool.com/blog/decoding-transformer-architecture)
+13. [Encoder vs Decoder in Transformers](https://outcomeschool.com/blog/encoder-vs-decoder-in-transformers)
+14. [What is Self Attention in Transformers and How Does It Work?](https://outcomeschool.com/blog/self-attention-in-transformers)
+15. [How Does Attention Work? The Math Behind Q, K, and V Step by Step](https://outcomeschool.com/blog/math-behind-attention-qkv)
+16. [Why Do We Scale Attention by √dₖ? The Math Behind the Scaling Factor](https://outcomeschool.com/blog/scaling-dot-product-attention)
+17. [What is Causal Masking in Attention and Why Do LLMs Need It?](https://outcomeschool.com/blog/causal-masking-in-attention)
+18. [What is Multi-Head Attention in Transformers and How Does It Work?](https://outcomeschool.com/blog/multi-head-attention-in-transformers)
+19. [What is Cross Attention in Transformers and How Does It Work?](https://outcomeschool.com/blog/cross-attention-in-transformers)
+20. [What is Positional Encoding in Transformers? Sinusoidal, Learned, RoPE, and ALiBi Explained](https://outcomeschool.com/blog/positional-encoding-in-transformers)
+21. [What is RoPE (Rotary Position Embedding)? The Math Behind It](https://outcomeschool.com/blog/math-behind-rope-rotary-position-embedding)
+22. [How do LLMs extend their Context Window? Position Interpolation and YaRN Explained](https://outcomeschool.com/blog/context-window-extension)
+23. [What is the Feed-Forward Network in LLMs and What Does It Do?](https://outcomeschool.com/blog/feed-forward-networks-in-llms)
 
 ---
 
@@ -1755,7 +1756,25 @@ We will cover the following:
 
 Let's get started: [What is Generative AI?](https://outcomeschool.com/blog/what-is-generative-ai)
 
-### 3.2 How does an LLM work?
+### 3.2 What is a Foundation Model?
+
+In this blog, we will learn about what a foundation model is. We will also see how AI models were built before it, how a foundation model is trained, how we adapt it to our own task, its different types, how it differs from an LLM, and its benefits and risks.
+
+We will cover the following:
+
+- How were AI models built before?
+- What is a foundation model?
+- How is a foundation model trained?
+- How do we adapt a foundation model to our task?
+- Types of foundation models
+- Foundation model vs LLM
+- Benefits of foundation models
+- Risks and limitations
+- Do we always need a foundation model?
+
+Let's get started: [What is a Foundation Model?](https://outcomeschool.com/blog/foundation-model)
+
+### 3.3 How does an LLM work?
 
 In this blog, we will learn about how an LLM works. We will also see how text is turned into tokens and embeddings, how the Transformer and attention work, how an LLM generates an answer word by word, how it is trained, what the context window and hallucination are, and where it is used in the real world.
 
@@ -1776,7 +1795,7 @@ We will cover the following:
 
 Let's get started: [How does an LLM work?](https://outcomeschool.com/blog/large-language-model-llm)
 
-### 3.3 How does ChatGPT work in Simple Terms?
+### 3.4 How does ChatGPT work in Simple Terms?
 
 In this blog, we will learn about how ChatGPT works in simple terms. We will also see what a token is, how it predicts the next token, how it was trained in three stages, what happens step by step when we send a message, how it remembers our conversation, and why it sometimes gives wrong answers.
 
@@ -1792,7 +1811,7 @@ We will cover the following:
 
 Let's get started: [How does ChatGPT work in Simple Terms?](https://outcomeschool.com/blog/chatgpt)
 
-### 3.4 What are Autoregressive Models?
+### 3.5 What are Autoregressive Models?
 
 In this blog, we will learn about Autoregressive Models, the family of models that generate one piece at a time by predicting the next step from the past.
 
@@ -1812,7 +1831,7 @@ We will cover the following:
 
 Let's get started: [What are Autoregressive Models?](https://outcomeschool.com/blog/autoregressive-models)
 
-### 3.5 Tokenization in LLMs
+### 3.6 Tokenization in LLMs
 
 In this blog, we will learn about Tokenization in LLMs, the very first step that turns our text into numbers before a Large Language Model can process it. We will also see what a token is, the three approaches to break text into tokens, how BPE works, how tokens are decoded back to text, and how tokenization affects LLMs in practice.
 
@@ -1836,7 +1855,7 @@ Let's get started: [Tokenization in LLMs](https://outcomeschool.com/blog/tokeniz
 
 Watch the video: [Tokenization in Large Language Models (LLMs)](https://www.youtube.com/watch?v=sK2s9I84EVI)
 
-### 3.6 What is Byte Pair Encoding (BPE) in LLMs?
+### 3.7 What is Byte Pair Encoding (BPE) in LLMs?
 
 In this blog, we will learn about **BPE (Byte Pair Encoding)** - the tokenization algorithm used by most modern Large Language Models (LLMs) to break text into smaller pieces before processing it.
 
@@ -1851,7 +1870,7 @@ We will cover the following:
 
 Let's get started: [What is Byte Pair Encoding (BPE) in LLMs?](https://outcomeschool.com/blog/bpe-in-llms)
 
-### 3.7 What are Embeddings?
+### 3.8 What are Embeddings?
 
 In this blog, we will learn about Embeddings, one of the most important ideas behind modern AI like search engines, recommendations, and chatbots. We will also see why a computer cannot compare meaning on its own, how an embedding turns meaning into numbers so that similar things sit close together, how we measure that closeness, and where we use embeddings in the real world.
 
@@ -1873,7 +1892,7 @@ Let's get started: [What are Embeddings?](https://outcomeschool.com/blog/what-ar
 
 Watch the video: [Embeddings in Machine Learning](https://www.youtube.com/watch?v=LedXW6xl21s)
 
-### 3.8 Embeddings vs Vectors
+### 3.9 Embeddings vs Vectors
 
 In this blog, we will learn about Embeddings vs Vectors. We will also see what a vector is with simple examples, why a plain vector does not capture meaning, what an embedding is, how a model creates it, how we compare two embeddings, and why people often use both words for the same thing.
 
@@ -1889,7 +1908,7 @@ We will cover the following:
 
 Let's get started: [Embeddings vs Vectors](https://outcomeschool.com/blog/embeddings-vs-vectors)
 
-### 3.9 How does Word2Vec work?
+### 3.10 How does Word2Vec work?
 
 In this blog, we will learn about how Word2Vec works. We will also see why we need Word2Vec, how a computer turns a word into a vector, how it learns these vectors through CBOW and Skip-gram, how word math works, what its limitations are, and where it is used in the real world.
 
@@ -1910,7 +1929,7 @@ We will cover the following:
 
 Let's get started: [How does Word2Vec work?](https://outcomeschool.com/blog/word2vec)
 
-### 3.10 How do RNNs and Transformers differ?
+### 3.11 How do RNNs and Transformers differ?
 
 In this blog, we will learn about how RNNs and Transformers differ. These are the two main ways a computer reads a sequence like a sentence, and we will learn why one of them reads word by word, why the other reads everything at once, and when to use which one.
 
@@ -1928,7 +1947,7 @@ We will cover the following:
 
 Let's get started: [How do RNNs and Transformers differ?](https://outcomeschool.com/blog/how-do-rnns-and-transformers-differ)
 
-### 3.11 How Does the Transformer Architecture Work?
+### 3.12 How Does the Transformer Architecture Work?
 
 In this blog, we will learn about the Transformer architecture by decoding it piece by piece - understanding what each component does, how they work together, and why this architecture powers every modern Large Language Model (LLM).
 
@@ -1946,7 +1965,7 @@ We will cover the following:
 
 Let's get started: [How Does the Transformer Architecture Work?](https://outcomeschool.com/blog/decoding-transformer-architecture)
 
-### 3.12 Encoder vs Decoder in Transformers
+### 3.13 Encoder vs Decoder in Transformers
 
 In this blog, we will learn about Encoder vs Decoder in Transformers, the two building blocks behind almost every modern AI model that works with language. We will also see how the Encoder and the Decoder differ from each other, how each one works with simple examples, why one of them reads in both directions while the other one looks only backward, what the three types of Transformers are, and when to use which one.
 
@@ -1964,7 +1983,7 @@ We will cover the following:
 
 Let's get started: [Encoder vs Decoder in Transformers](https://outcomeschool.com/blog/encoder-vs-decoder-in-transformers)
 
-### 3.13 What is Self Attention in Transformers and How Does It Work?
+### 3.14 What is Self Attention in Transformers and How Does It Work?
 
 In this blog, we will learn about Self Attention in Transformers. We will understand what it is, how it works step by step, and why it is the heart of modern Large Language Models like BERT and GPT.
 
@@ -1981,7 +2000,7 @@ We will cover the following:
 
 Let's get started: [What is Self Attention in Transformers and How Does It Work?](https://outcomeschool.com/blog/self-attention-in-transformers)
 
-### 3.14 How Does Attention Work? The Math Behind Q, K, and V Step by Step
+### 3.15 How Does Attention Work? The Math Behind Q, K, and V Step by Step
 
 In this blog, we will learn about the math behind Attention: Query(Q), Key(K), and Value(V) with a step-by-step numeric example.
 
@@ -2000,7 +2019,7 @@ Let's get started: [How Does Attention Work? The Math Behind Q, K, and V Step by
 
 Watch the video: [Softmax Activation Function in Machine Learning](https://www.youtube.com/watch?v=2Zx6x01WwWM)
 
-### 3.15 Why Do We Scale Attention by √dₖ? The Math Behind the Scaling Factor
+### 3.16 Why Do We Scale Attention by √dₖ? The Math Behind the Scaling Factor
 
 In this blog, we will learn about why we scale the dot product attention by √dₖ in the Transformer architecture with a step-by-step numeric example.
 
@@ -2018,7 +2037,7 @@ We will cover the following:
 
 Let's get started: [Why Do We Scale Attention by √dₖ? The Math Behind the Scaling Factor](https://outcomeschool.com/blog/scaling-dot-product-attention)
 
-### 3.16 What is Causal Masking in Attention and Why Do LLMs Need It?
+### 3.17 What is Causal Masking in Attention and Why Do LLMs Need It?
 
 In this blog, we will learn about **causal masking in attention**.
 
@@ -2031,7 +2050,7 @@ We will cover the following:
 
 Let's get started: [What is Causal Masking in Attention and Why Do LLMs Need It?](https://outcomeschool.com/blog/causal-masking-in-attention)
 
-### 3.17 What is Multi-Head Attention in Transformers and How Does It Work?
+### 3.18 What is Multi-Head Attention in Transformers and How Does It Work?
 
 In this blog, we will learn about Multi-Head Attention in Transformers. We will understand what it is, how it works step by step, and why it gives Transformers their power to understand language so well.
 
@@ -2047,7 +2066,7 @@ We will cover the following:
 
 Let's get started: [What is Multi-Head Attention in Transformers and How Does It Work?](https://outcomeschool.com/blog/multi-head-attention-in-transformers)
 
-### 3.18 What is Cross Attention in Transformers and How Does It Work?
+### 3.19 What is Cross Attention in Transformers and How Does It Work?
 
 In this blog, we will learn about Cross Attention in Transformers. We will understand what it is, how it works step by step, how it is different from Self Attention, and where it is used.
 
@@ -2064,7 +2083,7 @@ We will cover the following:
 
 Let's get started: [What is Cross Attention in Transformers and How Does It Work?](https://outcomeschool.com/blog/cross-attention-in-transformers)
 
-### 3.19 What is Positional Encoding in Transformers? Sinusoidal, Learned, RoPE, and ALiBi Explained
+### 3.20 What is Positional Encoding in Transformers? Sinusoidal, Learned, RoPE, and ALiBi Explained
 
 In this blog, we will learn about Positional Encoding in Transformers. We will also see why a Transformer cannot see word order on its own, how Sinusoidal Positional Encoding uses waves to mark each position, how Learned Positional Encoding lets the model learn positions by itself, how RoPE rotates the query and the key to capture the distance between tokens, how ALiBi adds a penalty for distance, and when to use which one.
 
@@ -2081,7 +2100,7 @@ We will cover the following:
 
 Let's get started: [What is Positional Encoding in Transformers? Sinusoidal, Learned, RoPE, and ALiBi Explained](https://outcomeschool.com/blog/positional-encoding-in-transformers)
 
-### 3.20 What is RoPE (Rotary Position Embedding)? The Math Behind It
+### 3.21 What is RoPE (Rotary Position Embedding)? The Math Behind It
 
 In this blog, we will learn about the math behind Rotary Position Embedding (RoPE) and why it is used in modern Large Language Models.
 
@@ -2100,7 +2119,7 @@ We will cover the following:
 
 Let's get started: [What is RoPE (Rotary Position Embedding)? The Math Behind It](https://outcomeschool.com/blog/math-behind-rope-rotary-position-embedding)
 
-### 3.21 How do LLMs extend their Context Window? Position Interpolation and YaRN Explained
+### 3.22 How do LLMs extend their Context Window? Position Interpolation and YaRN Explained
 
 In this blog, we will learn about how LLMs extend their Context Window. We will also see what a Context Window is, why we cannot just give longer text to a model, how RoPE marks positions and why it breaks on long text, how Position Interpolation squeezes positions into the known range, how NTK-aware scaling and YaRN improve on it by treating fast and slow parts differently, and where each approach works well and where it fails.
 
@@ -2118,7 +2137,7 @@ We will cover the following:
 
 Let's get started: [How do LLMs extend their Context Window? Position Interpolation and YaRN Explained](https://outcomeschool.com/blog/context-window-extension)
 
-### 3.22 What is the Feed-Forward Network in LLMs and What Does It Do?
+### 3.23 What is the Feed-Forward Network in LLMs and What Does It Do?
 
 In this blog, we will learn about Feed-Forward Networks in LLMs - understanding what they are, how they work inside the Transformer architecture, why every Transformer layer needs one, and what role they play in making Large Language Models so powerful.
 
