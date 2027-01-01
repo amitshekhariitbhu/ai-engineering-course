@@ -183,7 +183,7 @@ Let's get started.
 | 10     | [AI Agents and Agentic Systems](#module-10-ai-agents-and-agentic-systems)                                                                          | 31      |
 | 11     | [Agentic Engineering and Agent Frameworks](#module-11-agentic-engineering-and-agent-frameworks)                                                    | 11      |
 | 12     | [LLM Inference Engineering](#module-12-llm-inference-engineering)                                                                                  | 24      |
-| 13     | [Evaluation and Observability](#module-13-evaluation-and-observability)                                                                            | 6       |
+| 13     | [Evaluation and Observability](#module-13-evaluation-and-observability)                                                                            | 7       |
 | 14     | [AI Safety and Security](#module-14-ai-safety-and-security)                                                                                        | 6       |
 | 15     | [Multimodal AI and Generative Models](#module-15-multimodal-ai-and-generative-models)                                                              | 14      |
 | 16     | [AI Infrastructure, Deployment, and System Design](#module-16-ai-infrastructure-deployment-and-system-design)                                      | 24      |
@@ -5593,7 +5593,8 @@ By the end of this module, we will be able to build an evaluation suite and trac
 3. [What is LLM as a Judge? How to Use an LLM to Evaluate LLM Outputs](https://outcomeschool.com/blog/llm-as-a-judge)
 4. [How do you evaluate a RAG system?](https://outcomeschool.com/blog/rag-evaluation)
 5. [How to Evaluate AI Agents? Metrics, Methods, and Best Practices](https://outcomeschool.com/blog/ai-agent-evaluation)
-6. [What is AI Agent Observability? Traces, Spans, and Metrics Explained](https://outcomeschool.com/blog/ai-agent-observability)
+6. [What is SWE-bench and How Does It Work?](https://outcomeschool.com/blog/swe-bench)
+7. [What is AI Agent Observability? Traces, Spans, and Metrics Explained](https://outcomeschool.com/blog/ai-agent-observability)
 
 ---
 
@@ -5696,7 +5697,25 @@ We will cover the following:
 
 Let's get started: [How to Evaluate AI Agents? Metrics, Methods, and Best Practices](https://outcomeschool.com/blog/ai-agent-evaluation)
 
-### 13.6 What is AI Agent Observability? Traces, Spans, and Metrics Explained
+### 13.6 What is SWE-bench and How Does It Work?
+
+In this blog, we will learn about SWE-bench. We will also see how its tasks are built from GitHub, how one task looks, how the tests decide pass or fail, how to read a score, the different versions such as Verified and Pro, and its limitations.
+
+We will cover the following:
+
+- Why do we need SWE-bench?
+- What is SWE-bench?
+- How are the tasks built?
+- How does one task look?
+- How does the evaluation work?
+- A score belongs to the model and its scaffold
+- The different versions of SWE-bench
+- Limitations of SWE-bench
+- How to use SWE-bench scores
+
+Let's get started: [What is SWE-bench and How Does It Work?](https://outcomeschool.com/blog/swe-bench)
+
+### 13.7 What is AI Agent Observability? Traces, Spans, and Metrics Explained
 
 In this blog, we will learn about AI Agent Observability. We will also see why we need it, how it is different from normal software monitoring, what we must observe inside an agent, the key concepts like traces and spans, the metrics we must track, the tools we can use, and the best practices to follow.
 
